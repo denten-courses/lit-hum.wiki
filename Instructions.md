@@ -12,7 +12,7 @@
 
 7. For your final project I will also ask you to write a synthesis summary which attempts to unify the quotes and the examples into a coherent whole. 
 
-8. You are welcome to contribute to other people's pages as well or to work collaboratively on a dictionary entry. The GitHub system will keep track of who has done what work. Think of yourself as the editor/moderator ultimately responsible for the quality of your contribution.
+8. You are welcome to contribute to other people's pages as well or to work collaboratively on a wiki entry. The GitHub system will keep track of who has done what work. Think of yourself as the editor/moderator ultimately responsible for the quality of your contribution.
 
 9. Email me or ask on Piazza if you have any questions.
 
