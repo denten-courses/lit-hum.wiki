@@ -43,6 +43,6 @@ of reading and interpretation?
 
 10. We will use these Wiki pages to create the Reading Cultures website with appropriate attributions to the class.
 
-11. The history of your edits will look like [this](https://github.com/denten-courses/metaphor-media/wiki/Instructions/_history).
+11. The history of your edits will look like [this](https://github.com/denten-courses/lit-hum/wiki/Instructions/_compare/ee8562302d0d106d168731f9141ff0030f730f55...1451f30c42da5300a724def412ee958656635f54).
 
 14. The midterm Reading Cultures assignment is due by **March 30**.
