@@ -1,8 +1,8 @@
-## Social Books: Communities of Interpretation
+## Reading Cultures
 
 [[Instructions]] on how to contribute.
 
-Text and its interpretation. 
+Text and its interpretation in the social setting.
 
 1. How many books / manuscripts published?
 
