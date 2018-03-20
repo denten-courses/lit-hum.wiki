@@ -13,11 +13,12 @@
 ```
 ## A. Synthesis
 
-3-5 paragraphs synthesizing the material in the following sections.
+5-7 paragraphs synthesizing the material in the following sections. Do this part 
+last, in the second stage of the project, after the midterm.
 
 ## B. Social Context
 
-Who was reading and how? In this section we will rely on **secondary sources** 
+Who was reading and how? In this section we will rely on 3-5 **secondary sources** 
 (jStore, Google Books, Butler Library) to create a sense of the social context 
 within which our texts circulated. This query should be driven by questions such 
 as: How many books / manuscripts were published in this period? What were the 
@@ -32,6 +33,8 @@ What can the **primary sources** tell us about the practices and techniques
 of reading and interpretation?
 
 ```
+
+7. For the midterm it is enough to begin your research and add appropriate quotations from primary and secondary sources. For the final you are expected to synthesize the material into a concise encyclopedia entry.
 
 6. Cite using Chicago Manual of Style.
 
