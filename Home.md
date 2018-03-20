@@ -5,7 +5,7 @@
 - [[Gospel of Luke]] (~100 CE)
 - [[Gospel of John]] (~100 CE)
 - Augustine's [[Confessions]], Books I-III, VI-VII, X-XI (400 CE)
-- [[Arabian Nights]], Prologue, "The Story of the Three Apples."
+- [[Arabian Nights]], Prologue, "The Story of the Three Apples." @mehrdaddariush
 - [[A Hundred and One Nights]] (900 - 1200 CE), "The Story of a Hundred and one Nights," "The Story of the Prince and Seven Viziers," "The Tale of the Ebony Horse," "The Story of the Vizier Ibn Abi l-Qamar and 'Abd al-Malik ibn Marwan."
 Week 4
 - Ibn Tufayl's Hayy Ibn Yaqzan: [[A Philosophical Tale]] (~1200)
