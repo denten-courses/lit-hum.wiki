@@ -13,7 +13,7 @@ Week 4
 - [[The Decameron]] (~1350 CE) by Giovanni Boccaccio.
 - Book I in [[The Horrible and Terrifying Deeds and Words of the Very Renowned Pantagruel King of the Dipsodes, Son of the Great Giant Gargantua]] (1532) by François Rabelais.
 - Part I in [[Don Quixote]] (1605) by Miguel de Cervantes. @michellechan98
-- William Shakespeare, [[Macbeth]] (~1606 CE)
+- William Shakespeare, [[Macbeth]] (~1606 CE)@doria-chen
 - Voltaire, [[Candide]] (~1759)
 - [[Frankenstein by Mary Shelley]] (1818)
 - [[Wuthering Heights]], Emily Brontë (1845)
