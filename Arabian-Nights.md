@@ -1,0 +1,1 @@
+Muhsin al-Musawi's book, _The Islamic Context of the One Thousand and One Nights_, is a good starting point. Available in Butler Islamic Studies room.
