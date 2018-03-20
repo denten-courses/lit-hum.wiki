@@ -2,7 +2,7 @@
 
 2. Navigate to the course [Wiki](https://github.com/denten-courses/lit-hum/wiki).
 
-3. You should be at the [[Home]] page. Sign in and click the edit button on the homepage. Add your name (github id) next to the text entry.
+3. You should be at the [[Home]] page. Sign in and click the edit button on the homepage. Add your name (github id) next to the text you would like to adopt for this assignment.
 
 4. When doing major changes write a small message explaining your edits and click Save Page.
 
@@ -13,12 +13,12 @@
 ```
 ## A. Synthesis
 
-3-5 paragraphs syntehsizing the material in the following sections.
+3-5 paragraphs synthesizing the material in the following sections.
 
 ## B. Social Context
 
 Who was reading and how? In this section we will rely on **secondary sources** 
-(jStore, Google Books, Butler Library) to create sense of the social context 
+(jStore, Google Books, Butler Library) to create a sense of the social context 
 within which our texts circulated. This query should be driven by questions such 
 as: How many books / manuscripts were published in this period? What were the 
 literacy rates? Who (age, gender, class) reads? Where and how? What were the 
@@ -45,4 +45,4 @@ of reading and interpretation?
 
 11. The history of your edits will look like [this](https://github.com/denten-courses/lit-hum/wiki/Instructions/_compare/ee8562302d0d106d168731f9141ff0030f730f55...1451f30c42da5300a724def412ee958656635f54).
 
-14. The midterm Reading Cultures assignment is due by **March 30**.
+14. The midterm Reading Cultures assignment is due by **March 30**. The final is due on **April 30** with a chance for revisions by May 6.
