@@ -1,4 +1,2 @@
 ## Reading Culture
-
-*trevor
-*Hello Multiverse 
+Hello Multiverse 
