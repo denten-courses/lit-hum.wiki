@@ -17,7 +17,7 @@
 | 1606        |  Shakespeare's [[Macbeth]]                 | @doria-chen                     |   
 | 1759        |  Voltaire, [[Candide]]                     |                                 |
 | 1818        | [[Frankenstein]]                           |                                 |
-| 1845        | [[Wuthering Heights]], Emily Brontë        |                                 |
+| 1845        | [[Wuthering Heights]], Emily Brontë        | @shellstar                      |
 | ~1900       | [[Chekhov's Short Stories]]                |                                 |
 | 1894        | [[Short Stories by Kate Chopin]]           |                                 |
 | 1915        | [[Kafka's Metamorphosis]]                  | @milesvant                      |
