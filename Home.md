@@ -12,7 +12,7 @@
 | ~1200 CE    | Ibn Tufayl's [[A Philosophical Tale]]      |                                 |
 | 1260-1270   | [[The Prophet's Biography]], Ibn al-Nafis  |                                 |
 | ~1350       | [[The Decameron]] by Giovanni Boccaccio    | @xperalta                       |
-| 1532        | [[Gargantua and Pantagruel]],  Rabelais    |                                 |
+| 1532        | [[Gargantua and Pantagruel]],  Rabelais    | @SolomonFountain                |
 | 1605        | [[Don Quixote]] by Miguel de Cervantes     | @michellechan98,  @libernicole  |
 | 1606        |  Shakespeare's [[Macbeth]]                 | @doria-chen                     |   
 | 1759        |  Voltaire, [[Candide]]                     |                                 |
