@@ -16,7 +16,7 @@
 | 1605        | [[Don Quixote]] by Miguel de Cervantes     | @michellechan98,  @libernicole  |
 | 1606        |  Shakespeare's [[Macbeth]]                 | @doria-chen                     |   
 | 1759        |  Voltaire, [[Candide]]                     |                                 |
-| 1818        | [[Frankenstein]]                           |  @samanthazinman                               |
+| 1818        | [[Frankenstein]]                           |  @samanthazinman, @J-Flow                               |
 | 1845        | [[Wuthering Heights]], Emily Brontë        |                                 |
 | ~1900       | [[Chekhov's Short Stories]]                |                                 |
 | 1894        | [[Short Stories by Kate Chopin]]           | @shellstar123                   |
