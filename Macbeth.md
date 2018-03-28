@@ -8,6 +8,13 @@
 Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997.
 
 ### Staging/Performance
- > The theaters in which _Macbeth_ and other Shakespeare plays were performed in were large polygonal buildings that had several levels. The stage was relatively bare, but costumes "were probably elaborate, particularly for the royal characters" (119). Lighting on stage "relied again on audience's imagination," but darkness "would have been created primarily by the language" and "torches to indicate night" (119). The actors consisted of "about nine to twelve men," meaning large casts required actors to double up on parts. Since all actors were men, women played by young men or boys "whose voices had not yet changed" (119).
+ > The theaters in which _Macbeth_ and other Shakespeare plays were performed in were large polygonal buildings with multiple levels and often uncovered ceilings. The stage was relatively bare, but costumes "were probably elaborate, particularly for the royal characters" (119). Lighting on stage "relied again on audience's imagination," but darkness "would have been created primarily by the language" and "torches to indicate night" (119). The actors consisted of "about nine to twelve men," meaning large casts required actors to double up on parts. Since all actors were men, women played by young men or boys "whose voices had not yet changed" (119).
 
 Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997.
+
+### Social/Historical Background
+
+> _Macbeth_ was written during the transitional period between the reigns of Queen Elizabeth of England and King James of Scotland who succeeded Queen Elizabeth in the early 1600s, as she had no heir. The name "Great Britain " was proclaimed in October 1604, new coins "stamped with 'symbols of both nations'" introduced in November 1604, and a new flag combining English and Scottish crosses introduced in April 1606. _Macbeth_ emerged during this "transformative" period of creating a "communal identity" (381). _Macbeth_ reflects many of these elements, and has even been argued to be a "Scottish play...diplomatically designed to reflect James's own carefully fashioned image"(381).
+
+Sharon Alker, and Holly Faith Nelson. ""Macbeth", the Jacobean Scot, and the Politics of the Union." Studies in English Literature, 1500-1900 47, no. 2 (2007): 379-401. http://www.jstor.org/stable/4625116.
+
