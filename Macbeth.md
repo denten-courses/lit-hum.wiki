@@ -30,4 +30,5 @@ Sharon Alker, and Holly Faith Nelson. "Macbeth", the Jacobean Scot, and the Poli
 
 Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997.
 > In addition to such themes, lines from _Macbeth_ such as "but that this blow/might be the be all and end all here" (I.vii.4-5) and "Of dire combustion and confused events/New hatch'd to the woeful time" (II.iii.63-64) are ore likely to be heard "in the mouth of an Englishman of the year 1605 rather than of a Scot in the year 1040"(228), with the gloomy rhetoric echoed around England. Including the King, who had given a speech about how "not only for the destruction of my Person, nor of my Wife and Posteritie onely, but of the whole Body of the State in generall...therfe wretches thought to haue blowen up in a manner the whole world of this Island" (228-229), suggesting the potential end-all for England with the blow.
+
 Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company, 1948.
