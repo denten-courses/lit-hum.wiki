@@ -18,7 +18,7 @@
 | 1759        |  Voltaire, [[Candide]]                     |                                 |
 | 1818        | [[Frankenstein]]                           |  @samanthazinman, @J-Flow                               |
 | 1845        | [[Wuthering Heights]], Emily Brontë        |                                 |
-| ~1900       | [[Chekhov's Short Stories]]                |                                 |
+| ~1900       | [[Chekhov's Short Stories]]                | @francesca18                                |
 | 1894        | [[Short Stories by Kate Chopin]]           | @shellstar123                   |
 | 1915        | [[Kafka's Metamorphosis]]                  | @milesvant @swiftwya                      |
 | 1934        | [[The Ways of White Folks]] by Langston Hughes  |                            |
