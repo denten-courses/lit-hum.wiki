@@ -98,7 +98,7 @@ Macbeth's interpretation/reaction to the prophecy:
 >
 > **Two truths are told**
 >
-> **As happy prologues to the swelling act
+> **As happy prologues to the swelling act**
 >
 > **Of the imperial theme.**—I thank you, gentlemen.
 >
