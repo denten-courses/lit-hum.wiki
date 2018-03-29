@@ -186,9 +186,9 @@ Macbeth's Interpretation/Reaction:
 Lady Macbeth Reading the Letter and Interpreting the Prophecy:
 (I.v.1-33)
 
-_Enter Macbeth’s Wife, alone, with a letter._
+> _Enter Macbeth’s Wife, alone, with a letter._
 
-LADY MACBETH > _[reading the letter] They met me in the_
+> LADY MACBETH > _[reading the letter] They met me in the_
 
 > _day of success, and I have learned by the perfect’st_
 
