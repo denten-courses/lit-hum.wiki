@@ -89,7 +89,7 @@ continued prophecy to Banquo:
 >
 > Banquo and Macbeth, all hail!
 
-The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's set fate or just a tale that motivates Macbeth to reach for the throne of his free will. The ambiguity of the situation presents the prophecy a story rather than the truth.
+The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's set fate or just a tale that motivates Macbeth to reach for the throne of his free will. The ambiguity of the situation presents the prophecy a story rather than the truth. This instance of storytelling illustrates a story's impact and reach, despite having a small original audience.
 
 Macbeth's interpretation/reaction to the prophecy:
 (I.iii.140-155)
