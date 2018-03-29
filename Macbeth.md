@@ -209,11 +209,11 @@ Lady Macbeth Reading the Letter and Interpreting the Prophecy:
 > _king that shalt be.” This have I thought good to deliver_
 
 > _thee, my dearest partner of greatness, that thou_
-
+> 
 > _might’st not lose the dues of rejoicing by being ignorant_
-
+> 
 > _of what greatness is promised thee. Lay it to thy_
-
+> 
 > _heart, and farewell._
 
 > Glamis thou art, and Cawdor, and shalt be
