@@ -13,6 +13,7 @@ practices of reading? Excerpt whole passages here with appropriate citations.
 Frankenstien was written in 1817 in London, England and first published in 1818. 
 
 How many books / manuscripts were published in this period?
+500 copies in Frankenstein's first print run: 
 "Lackington & Co.'s handwritten account of expenses for printing and publishing Frankenstein in January 1818 indicates that of the 500 copies printed, 459 (wi were given gratis to the author [6 copies], reviewers [16], copyright libraries [11], and booksellers who bought more than 25 copies [8]) were sold at 10/6 (ten shillings and six pence) per three volume set."
  What were the literacy rates? 
 
