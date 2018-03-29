@@ -45,19 +45,19 @@ Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company,
 Story Telling in Act I Scene iii, Lines 1-32:
 
 > FIRST WITCH Where hast thou been, sister?
-> SECOND WITCH Killing swine.
-> THIRD WITCH Sister, where thou?
-> FIRST WITCH 
-> A sailor’s wife had chestnuts in her lap
-> And munched and munched and munched. “Give
-> me,” quoth I.
-> “Aroint thee, witch,” the rump-fed runnion cries.
-> Her husband’s to Aleppo gone, master o’ th’ Tiger;
-> But in a sieve I’ll thither sail,
-> And, like a rat without a tail,
-> I’ll do, I’ll do, and I’ll do.
-> SECOND WITCH 
-> I’ll give thee a wind.
+SECOND WITCH Killing swine.
+THIRD WITCH Sister, where thou?
+FIRST WITCH 
+ A sailor’s wife had chestnuts in her lap
+ And munched and munched and munched. “Give
+ me,” quoth I.
+ “Aroint thee, witch,” the rump-fed runnion cries.
+ Her husband’s to Aleppo gone, master o’ th’ Tiger;
+ But in a sieve I’ll thither sail,
+ And, like a rat without a tail,
+ I’ll do, I’ll do, and I’ll do.
+ SECOND WITCH 
+I’ll give thee a wind.
 > FIRST WITCH 
 > Th’ art kind.
 > THIRD WITCH 
