@@ -62,7 +62,9 @@ Witches give Macbeth their prophecy:
 >
 > All hail, Macbeth, that shalt be king hereafter!
 >
-I.iii.65-72 (continued prophecy):
+I.iii.65-72
+continued prophecy to Banquo:
+
 > FIRST WITCH Hail!
 >
 > SECOND WITCH Hail!
@@ -87,7 +89,7 @@ I.iii.65-72 (continued prophecy):
 >
 > Banquo and Macbeth, all hail!
 
-The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's set fate, or just a tale that motivates Macbeth to reach for the throne of his free will. 
+The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's set fate or just a tale that motivates Macbeth to reach for the throne of his free will. The ambiguity of the situation presents the prophecy a story rather than the truth.
 
 Macbeth's interpretation/reaction to the prophecy:
 (I.iii.140-155)
@@ -126,7 +128,7 @@ Macbeth's interpretation/reaction to the prophecy:
 >
 > And nothing is but what is not.
 
-The bolded words above are Macbeth's interpretations of the prophecy. He interprets the prophecy as the truth. He believes it foretells the future and is a "prologue" to his future as king. He also interprets the prophecy as giving "the suggestion" of murdering the King, but he is still hesitant to do so.
+The bolded words above are Macbeth's interpretations of the prophecy. He interprets the prophecy as the truth. He believes it foretells the future and is a "prologue" to his future as king. He also interprets the prophecy as giving "the suggestion" of murdering the King, but Macbeth is clearly hesitant to do so. Here, Macbeth considers the action of adaption, as he may have to adapt to get the prophecy.
 
 Lady Macbeth reading the letter and interpreting the Prophecy:
 (I.v.1-33)
@@ -204,26 +206,45 @@ The italicized portions is the reading of Macbeth's letter by Lady Macbeth. Not 
 
 The bolded words after the letter highlight Lady Macbeth's immediate interpretation of the news. Her use of the words "shalt be" show her deep belief in the truth of the witches's words. To Lady Macbeth, it is "fate" that will "have [him] crowned." In addition to her surety of the prophecy, she also shows her determination to manipulate Macbeth until he gets the throne. The reading scene is a deeply private (as stage directions indicate she is alone) scene, that shows Lady Macbeth's transformation into an agent who chooses to use free will to push for what she believes is fate. 
 
-More themes of reading in Macbeth:
-I.vi.51-77
+I.v.47-61
+Lady Macbeth's second soliloquy and continued reaction to the prophecy:
 
-> LADY MACBETH        O, never
+> Come, you spirits
 >
-> Shall sun that morrow see!
+> That tend on mortal thoughts, **unsex me here,**
 >
-> Your face, my thane, is as a book where men
+> **And fill me from the crown to the toe top-full**
 >
-> May read strange matters. To beguile the time,
+> **Of direst cruelty.** Make thick my blood.
 >
-> Look like the time. Bear welcome in your eye,
+> Stop up th’ access and passage to remorse,
 >
-> Your hand, your tongue. Look like th’ innocent
+> That **no compunctious visitings of nature**
 >
-> flower,
+> **Shake my fell purpose, nor keep peace between**
 >
-> But be the serpent under ’t.
+> **Th’ effect and it. Come to my woman’s breasts**
+>
+> **And take my milk for gall**, you murd’ring ministers,
+>
+> Wherever in your sightless substances
+>
+> You wait on nature’s mischief. Come, thick night,
+>
+> And pall thee in the dunnest smoke of hell,
+>
+> **That my keen knife see not the wound it makes**,
+>
+> **Nor heaven peep through the blanket of the dark**
+>
+> **To cry “Hold, hold!”**
 
-### Story Telling in Act I Scene iii, Lines 3-27:
+
+This is a scene of adaptation. The bolded words show Lady Macbeth's reaction to reading Macbeth's letter and her interpretation of the prophecy. Lady Macbeth adapts to the situation by asking the spirits to "unsex" her, come to her "woman's breasts/and take [her] milk for gall." She asks the spirits to take away her womanhood that may "shake" her purpose, in order to make sure she can kill Duncan without being potentially hindered by a guilty conscience.
+
+***
+More Storytelling in _Macbeth_
+
 The Chestnut Story
 
 > FIRST WITCH 
@@ -283,4 +304,3 @@ The Chestnut Story
 > Yet it shall be tempest-tossed.
 >
 > Look what I have.
-
