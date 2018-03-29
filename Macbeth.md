@@ -40,5 +40,46 @@ Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company,
 
 > In addition to such themes, lines from _Macbeth_ such as "but that this blow/might be the be all and end all here" (I.vii.4-5) and "Of dire combustion and confused events/New hatch'd to the woeful time" (II.iii.63-64) are ore likely to be heard "in the mouth of an Englishman of the year 1605 rather than of a Scot in the year 1040"(228), with the gloomy rhetoric echoed around England. Including the King, who had given a speech about how "not only for the destruction of my Person, nor of my Wife and Posteritie onely, but of the whole Body of the State in generall...therfe wretches thought to haue blowen up in a manner the whole world of this Island" (228-229), suggesting the potential end-all for England with the blow.
 
-# Section C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
+## Section C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
 
+Story Telling in III.i.1-32
+
+> FIRST WITCH Where hast thou been, sister?
+> SECOND WITCH Killing swine.
+> THIRD WITCH Sister, where thou?
+> FIRST WITCH 
+> A sailor’s wife had chestnuts in her lap
+> And munched and munched and munched. “Give
+> me,” quoth I.
+> “Aroint thee, witch,” the rump-fed runnion cries.
+> Her husband’s to Aleppo gone, master o’ th’ Tiger;
+> But in a sieve I’ll thither sail,
+> And, like a rat without a tail,
+> I’ll do, I’ll do, and I’ll do.
+> SECOND WITCH 
+> I’ll give thee a wind.
+> FIRST WITCH 
+> Th’ art kind.
+> THIRD WITCH 
+> And I another.
+> FIRST WITCH 
+> I myself have all the other,
+> And the very ports they blow;
+> All the quarters that they know
+> I’ th’ shipman’s card.
+> I’ll drain him dry as hay.
+> Sleep shall neither night nor day
+> Hang upon his penthouse lid.
+> He shall live a man forbid.
+> Weary sev’nnights, nine times nine,
+> Shall he dwindle, peak, and pine.
+> Though his bark cannot be lost,
+> Yet it shall be tempest-tossed.
+> Look what I have.
+> SECOND WITCH Show me, show me.
+> FIRST WITCH 
+> Here I have a pilot’s thumb,
+> Wracked as homeward he did come.Drum within.
+> THIRD WITCH 
+> A drum, a drum!
+> Macbeth doth come.
