@@ -8,6 +8,13 @@ as: How many books / manuscripts were published in this period? What were the
 literacy rates? Who (age, gender, class) reads? Where and how? What were the 
 practices of reading? Excerpt whole passages here with appropriate citations.
 
+Frankenstien was written in 1817 in London, England and first published in 1818. During this time period, the Industrial Revolution was happening. 
+How many books / manuscripts were published in this period?
+ What were the literacy rates? 
+Who (age, gender, class) reads? 
+Where and how? 
+What were the practices of reading?
+
 ## C. Images of Reading
 
 In this section we will review our texts for passages that explicitly depict 
