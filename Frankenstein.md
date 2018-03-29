@@ -37,3 +37,7 @@ In this section we will review our texts for passages that explicitly depict
 scenes of reading, storytelling, translation, adaptation, or interpretation. 
 What can the **primary sources** tell us about the practices and techniques 
 of reading and interpretation?
+
+
+Citations: 
+Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.
