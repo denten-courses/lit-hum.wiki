@@ -6,8 +6,14 @@ Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources,
 
 >_Macbeth_ reflects varied interests ranging from "coarse humor of the Porter's scene to Malcolm's philosophizing about the virtues of kingship" in order to "consider a variety of tastes" based on the social classes attending (120).
 
+Bennett, H. S. The Review of English Studies 18, no. 72 (1942): 496-98. http://www.jstor.org/stable/510142.
+
+> "There is no sufficient evidence to uphold the belief that women did not go freely [to the play]...Many could not attend because the plays were performed in the afternoon...All we can say of the composition of Shakespeare's audience is that it was a cross-section of the London population of his day, is that youth may have predominated somewhat over age, male over female" (32).
+
 **The First Performance and First Intended Audience**
+
 Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company, 1948. :
+
 > The first time _Macbeth_ was performed was in August 7, 1606 in an indoor court for King James I and his brother-in-law. The royal play was "written specifically for performance for King James" (1) and written in a "compressed" manner to suit King James's "impatience with long plays" (3). The first audience of the play were the King and his companions and were described as "discriminating and quick-witted...and of a sympathetic relation between the court" (3). With King James in mind, Shakespeare is rumored to have written _Macbeth_ with "not for an English but for a Scottish audience" (5). Crucial concepts of the play such as Macbeth's guilty conscience and the three witches connect with King James's book about conscience, which Shakespeare is known to have read, as well as the "terror inspired by the witches of Scotland" and the King's own "well-vers[ing] in witchcraft and conjuration" (5).
 
 ### Staging/Performance
