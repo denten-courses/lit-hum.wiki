@@ -128,7 +128,8 @@ Macbeth's interpretation/reaction to the prophecy:
 >
 > And nothing is but what is not.
 
-The bolded words above are Macbeth's interpretations of the prophecy. He interprets the prophecy as the truth. He believes it foretells the future and is a "prologue" to his future as king. He also interprets the prophecy as giving "the suggestion" of murdering the King, but Macbeth is clearly hesitant to do so. Here, Macbeth considers the action of adaption, as he may have to adapt to get the prophecy.
+The bolded words above are Macbeth's interpretations of the prophecy. He interprets the prophecy as the truth. He believes it foretells the future and is a "prologue" to his future as king. He also interprets the prophecy as giving "the suggestion" of murdering the King, but Macbeth is clearly hesitant to do so. Macbeth's interpretations of the prophecy exemplify how interpretations are personal, can be biased and are difficult to categorize as wrong or right. In Macbeth's case, there are many possible ways to interpret the prophecy and his understanding leads him down a dark path.
+
 
 Lady Macbeth reading the letter and interpreting the Prophecy:
 (I.v.1-33)
@@ -240,4 +241,4 @@ Lady Macbeth's second soliloquy and continued reaction to the prophecy:
 > **To cry “Hold, hold!”**
 
 
-This is a scene of adaptation. The bolded words show Lady Macbeth's reaction to reading Macbeth's letter and her interpretation of the prophecy. Lady Macbeth adapts to the situation by asking the spirits to "unsex" her, come to her "woman's breasts/and take [her] milk for gall." She asks the spirits to take away her womanhood that may "shake" her purpose, in order to make sure she can kill Duncan without being potentially hindered by a guilty conscience.
+This is a scene of adaptation. The bolded words show Lady Macbeth's reaction to reading Macbeth's letter and her interpretation of the prophecy. Lady Macbeth adapts the prophecy to suit herself and twists the words to imply that she must kill Duncan for Macbeth to be king. Thus, she also adjusts herself by asking the spirits to "unsex" her and come to her "woman's breasts/and take [her] milk for gall." She asks the spirits to take away the womanhood that may "shake" her purpose, in order to fulfill the prophecy she has internalized as a call for murder.
