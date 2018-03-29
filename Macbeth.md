@@ -48,61 +48,61 @@ Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company,
 The Chestnut Story
 
 > FIRST WITCH 
-
+> 
 > A sailor’s wife had chestnuts in her lap
-
+>
 > And munched and munched and munched. “Give
-
+>
 > me,” quoth I.
-
+>
 > “Aroint thee, witch,” the rump-fed runnion cries.
-
+>
 > Her husband’s to Aleppo gone, master o’ th’ Tiger;
-
+>
 >  But in a sieve I’ll thither sail,
-
+>
 > And, like a rat without a tail,
-
+>
 > I’ll do, I’ll do, and I’ll do.
-
+>
 > SECOND WITCH
- 
+>
 > I’ll give thee a wind.
-
+>
 > FIRST WITCH 
-
+>
 > Th’ art kind.
-
+>
 > THIRD WITCH 
-
+>
 > And I another.
-
+>
 > FIRST WITCH 
-
+>
 > I myself have all the other,
-
+>
 > And the very ports they blow;
-
+>
 > All the quarters that they know
-
+>
 > I’ th’ shipman’s card.
-
+>
 > I’ll drain him dry as hay.
-
+>
 > Sleep shall neither night nor day
-
+>
 > Hang upon his penthouse lid.
-
+>
 > He shall live a man forbid.
-
+>
 > Weary sev’nnights, nine times nine,
-
+>
 > Shall he dwindle, peak, and pine.
-
+>
 > Though his bark cannot be lost,
-
+>
 > Yet it shall be tempest-tossed.
-
+>
 > Look what I have.
 
 ### The Prophecy:
@@ -112,149 +112,168 @@ I.iii.51-53:
 Witches give Macbeth their prophecy (prophesizing, as a form of storytelling):
  
 > FIRST WITCH
-
+>
 > All hail, Macbeth! Hail to thee, Thane of Glamis!
-
+>
 > SECOND WITCH 
-
+>
 > All hail, Macbeth! Hail to thee, Thane of Cawdor!
-
+>
 > THIRD WITCH 
-
+>
 > All hail, Macbeth, that shalt be king hereafter!
-
+>
 I.iii.65-72 (continued prophecy):
 > FIRST WITCH Hail!
-
+>
 > SECOND WITCH Hail!
-
+>
 > THIRD WITCH Hail!
-
+>
 > FIRST WITCH 
-
+>
 > Lesser than Macbeth and greater.
-
+>
 > SECOND WITCH 
-
+>
 > Not so happy, yet much happier.
-
+>
 > THIRD WITCH 
-
+>
 > Thou shalt get kings, though thou be none.
-
+>
 > So all hail, Macbeth and Banquo!
-
+>
 > FIRST WITCH 
-
+>
 > Banquo and Macbeth, all hail!
 
 Macbeth's Interpretation/Reaction:
 (I.iii.140-155)
 
+> MACBETH
+>
 > Two truths are told
-
+>
 > As happy prologues to the swelling act
-
+>
 > Of the imperial theme.—I thank you, gentlemen.
-
+>
 > This supernatural soliciting
-
+>
 > Cannot be ill, cannot be good. If ill,
-
+>
 > Why hath it given me earnest of success
-
+>
 > Commencing in a truth? I am Thane of Cawdor.
-
+>
 > If good, why do I yield to that suggestion
-
+>
 > Whose horrid image doth unfix my hair
-
+>
 > And make my seated heart knock at my ribs
-
+>
 > Against the use of nature? Present fears
-
+>
 > Are less than horrible imaginings.
-
+>
 > My thought, whose murder yet is but fantastical,
-
+>
 > Shakes so my single state of man
-
+>
 > That function is smothered in surmise,
-
+>
 > And nothing is but what is not.
 
-Lady Macbeth Reading the Letter and Interpreting the Prophecy:
+Lady Macbeth reading the letter and interpreting the Prophecy:
 (I.v.1-33)
 
-> _Enter Macbeth’s Wife, alone, with a letter._
-
-> LADY MACBETH > _[reading the letter] They met me in the_
-
+>            Enter Macbeth’s Wife, alone, with a letter.
+>
+> LADY MACBETH  _[reading the letter] They met me in the_
+>
 > _day of success, and I have learned by the perfect’st_
-
+>
 > _report they have more in them than mortal knowledge._
-
+>
 > _When I burned in desire to question them further, they_
-
+>
 > _made themselves air, into which they vanished._
-
+>
 > _Whiles I stood rapt in the wonder of it came missives_
-
+>
 > _from the King, who all-hailed me “Thane of Cawdor,”_
-
-> _by which title, before, these Weïrd Sisters saluted me_
-
-> _and referred me to the coming on of time with “Hail,_
-
-> _king that shalt be.” This have I thought good to deliver_
-
-> _thee, my dearest partner of greatness, that thou_
+>
+> _by which title, before, **these Weïrd Sisters saluted me**_
+>
+> _**and referred me to the coming on of time with “Hail,**_
+>
+> _**king that shalt be.” This have I thought good to deliver**_
+>
+> _**thee, my dearest partner of greatness, that thou**_
 > 
-> _might’st not lose the dues of rejoicing by being ignorant_
+> _**might’st not lose the dues of rejoicing by being ignorant**_
 > 
-> _of what greatness is promised thee. Lay it to thy_
+> _**of what greatness is promised** thee. Lay it to thy_
 > 
 > _heart, and farewell._
-
-> Glamis thou art, and Cawdor, and shalt be
-
-> What thou art promised. Yet do I fear thy nature;
-
+>
+>
+> **Glamis thou art, and Cawdor, and shalt be**
+>
+> **What thou art promised.** Yet do I fear thy nature;
+>
 > It is too full o’ th’ milk of human kindness
-
+>
 > To catch the nearest way. Thou wouldst be great,
-
+>
 > Art not without ambition, but without
-
+>
 > The illness should attend it. What thou wouldst
-
-> highly,
-
+>
+>  highly,
+>
 > That wouldst thou holily; wouldst not play false
-
+>
 > And yet wouldst wrongly win. Thou ’dst have, great
-
+>
 > Glamis,
-
+>
 > That which cries “Thus thou must do,” if thou have
-
-> it,
-
+>
+>  it,
+>
 > And that which rather thou dost fear to do,
-
+>
 > Than wishest should be undone. Hie thee hither,
-
+>
 > That I may pour my spirits in thine ear
-
+>
 > And chastise with the valor of my tongue
-
+>
 > All that impedes thee from the golden round,
+>
+> **Which fate and metaphysical aid doth seem**
+>
+> **To have thee crowned withal.**
 
-> Which fate and metaphysical aid doth seem
+More themes of reading in Macbeth:
+I.vi.51-77
 
-> To have thee crowned withal.
-
-
-
+> LADY MACBETH        O, never
+>
+> Shall sun that morrow see!
+>
+> Your face, my thane, is as a book where men
+>
+> May read strange matters. To beguile the time,
+>
+> Look like the time. Bear welcome in your eye,
+>
+> Your hand, your tongue. Look like th’ innocent
+>
+> flower,
+>
+> But be the serpent under ’t.
 
 
