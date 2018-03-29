@@ -23,6 +23,7 @@ Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources,
 
 ### Social/Historical Background
 **Transition of Rulers**
+
 Sharon Alker, and Holly Faith Nelson. "Macbeth", the Jacobean Scot, and the Politics of the Union." Studies in English Literature, 1500-1900 47, no. 2 (2007): 379-401. http://www.jstor.org/stable/4625116.
 
 > _Macbeth_ was written during the transitional period between the reigns of Queen Elizabeth of England and King James of Scotland who succeeded Queen Elizabeth in the early 1600s, as she had no heir. The name "Great Britain " was proclaimed in October 1604, new coins "stamped with 'symbols of both nations'" introduced in November 1604, and a new flag combining English and Scottish crosses introduced in April 1606. _Macbeth_ emerged during this "transformative" period of creating a "communal identity" (381). _Macbeth_ reflects many of these elements, and has even been suggested to be a "Scottish play...diplomatically designed to reflect James's own carefully fashioned image"(381).
