@@ -16,3 +16,5 @@ believed that illiteracy had been virtually stamped out in Germany"
  
 Who (age, gender, class) reads? Where and how? What were the 
 practices of reading?
+https://books.google.com/books?id=U_6ADAAAQBAJ&pg=PA214&lpg=PA214&dq=20th+century+reading+patterns+in+germany&source=bl&ots=Pr2N0vEzl2&sig=COatIx-zovxLGzp-d7P_91xqX-0&hl=en&sa=X&ved=0ahUKEwio2r-7x5DaAhXphOAKHXYVDV0Q6AEIcTAO#v=onepage&q=20th%20century%20reading%20patterns%20in%20germany&f=false
+"The present chapter will explore this alleged transformation of German society by focusing on the close relations between newspaper-reading and advertising. It will show that the discourse on reading was shaped not only by feelings of decline of the educated bourgeoisie and its cultural authority, but was also part of the wider reaction to processes of commercialization and the attempts to organize and tame the emergence of a new consumer culture in Germany"
