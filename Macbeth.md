@@ -42,7 +42,7 @@ Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company,
 
 ## Section C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
 
-Story Telling in Act I Scene iii, Lines 3-32:
+Story Telling in Act I Scene iii, Lines 3-27:
 
 > FIRST WITCH 
 
@@ -54,92 +54,132 @@ Story Telling in Act I Scene iii, Lines 3-32:
 
 > “Aroint thee, witch,” the rump-fed runnion cries.
 
-Her husband’s to Aleppo gone, master o’ th’ Tiger;
- But in a sieve I’ll thither sail,
-And, like a rat without a tail,
-I’ll do, I’ll do, and I’ll do.
-SECOND WITCH 
-I’ll give thee a wind.
-FIRST WITCH 
-Th’ art kind.
-THIRD WITCH 
-And I another.
-FIRST WITCH 
-I myself have all the other,
-And the very ports they blow;
-All the quarters that they know
-I’ th’ shipman’s card.
-I’ll drain him dry as hay.
-Sleep shall neither night nor day
-Hang upon his penthouse lid.
-He shall live a man forbid.
-Weary sev’nnights, nine times nine,
-Shall he dwindle, peak, and pine.
-Though his bark cannot be lost,
-Yet it shall be tempest-tossed.
-Look what I have.
-SECOND WITCH Show me, show me.
-FIRST WITCH 
-Here I have a pilot’s thumb,
- Wracked as homeward he did come.Drum within.
-THIRD WITCH 
-A drum, a drum!
-Macbeth doth come.
+> Her husband’s to Aleppo gone, master o’ th’ Tiger;
 
-Interp:
+>  But in a sieve I’ll thither sail,
 
-I.iii.51-72
+> And, like a rat without a tail,
+
+> I’ll do, I’ll do, and I’ll do.
+
+> SECOND WITCH
+ 
+> I’ll give thee a wind.
+
+> FIRST WITCH 
+
+> Th’ art kind.
+
+> THIRD WITCH 
+
+> And I another.
+
+> FIRST WITCH 
+
+> I myself have all the other,
+
+> And the very ports they blow;
+
+> All the quarters that they know
+
+> I’ th’ shipman’s card.
+
+> I’ll drain him dry as hay.
+
+> Sleep shall neither night nor day
+
+> Hang upon his penthouse lid.
+
+> He shall live a man forbid.
+
+> Weary sev’nnights, nine times nine,
+
+> Shall he dwindle, peak, and pine.
+
+> Though his bark cannot be lost,
+
+> Yet it shall be tempest-tossed.
+
+> Look what I have.
+
+Interpretations:
+
+I.iii.51-53:
 Witches give Macbeth their prophecy:
  
+> FIRST WITCH
+
 > All hail, Macbeth! Hail to thee, Thane of Glamis!
+
 > SECOND WITCH 
+
 > All hail, Macbeth! Hail to thee, Thane of Cawdor!
+
 > THIRD WITCH 
+
 > All hail, Macbeth, that shalt be king hereafter!
-> BANQUO 
-> Good sir, why do you start and seem to fear
-> Things that do sound so fair?—I’ th’ name of truth,
-> Are you fantastical, or that indeed
-> Which outwardly you show? My noble partner
-> You greet with present grace and great prediction
-> Of noble having and of royal hope,
-> That he seems rapt withal. To me you speak not.
-> If you can look into the seeds of time
-> And say which grain will grow and which will not,
-> Speak, then, to me, who neither beg nor fear
-> Your favors nor your hate.
+
+I.iii.65-72 (continued prophecy):
 > FIRST WITCH Hail!
+
 > SECOND WITCH Hail!
+
 > THIRD WITCH Hail!
+
 > FIRST WITCH 
+
 > Lesser than Macbeth and greater.
+
 > SECOND WITCH 
+
 > Not so happy, yet much happier.
+
 > THIRD WITCH 
+
 > Thou shalt get kings, though thou be none.
+
 > So all hail, Macbeth and Banquo!
+
 > FIRST WITCH 
+
 > Banquo and Macbeth, all hail!
 
 Macbeth's Interpretation/Reaction:
 (I.iii.140-155)
 
 > Two truths are told
+
 > As happy prologues to the swelling act
+
 > Of the imperial theme.—I thank you, gentlemen.
-> editorial emendationAside.editorial emendation This supernatural soliciting
+
+> This supernatural soliciting
+
 > Cannot be ill, cannot be good. If ill,
+
 > Why hath it given me earnest of success
+
 > Commencing in a truth? I am Thane of Cawdor.
+
 > If good, why do I yield to that suggestion
+
 > Whose horrid image doth unfix my hair
+
 > And make my seated heart knock at my ribs
+
 > Against the use of nature? Present fears
+
 > Are less than horrible imaginings.
+
 > My thought, whose murder yet is but fantastical,
+
 > Shakes so my single state of man
+
 > That function is smothered in surmise,
+
 > And nothing is but what is not.
+
+Lady Macbeth's reaction:
 
 
 
