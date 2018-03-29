@@ -11,6 +11,22 @@ practices of reading? Excerpt whole passages here with appropriate citations.
 Frankenstien was written in 1817 in London, England and first published in 1818. During this time period, the Industrial Revolution was happening. 
 How many books / manuscripts were published in this period?
  What were the literacy rates? 
+Percetange of Children who could be provided with School Education in 1818 (78)
+Parish              Endowed Schools             Other lower-class day schools
+Ashton under Lyne            0                                 1
+Blackburn                    1                                 8
+Bolton                       3                                 ?
+Manchester                   1                                 8
+Oldham                       0                                 5
+Preston                      2                                 ?
+Warrington                   5                                 2
+Wigan                        2                                 ?
+"Given this demographic situation alone a decline in literacy in the late eighteenth century would seem highly probable. TO that factor must be added the social changes arising from early industrialization which militated strongly against full-time education"(78). 
+"First, from the late 1790s the wages of the handloom-weavers began to deteriorate. They thus had to work longer hours which removed the possibility of a child working for part of the day and attending school for the remainder" (78).
+"In 1819 and the early 1820s many complaints are found that the poverty of weavers prevented them from sending their children to school"(78). 
+"Needless to say, the last thing that these juvenile vagrants considered was going to school to get an education" (79)
+"The effect of all these changes caused by the new industrialization was to make it even less likely than before that a child of the lower classes would be able to receive such an efficient full-time day education as to make it permanently literate. Given the conjunction of the demographic factors with these new social factors, it seems an inescapable conclusion that there was a decline in literacy during the later eighteenth century and the first and second decades of the nineteenth century" (80). 
+"Futhermore, although endowed grammar schools increasingly taught reading and writing during the eighteenth centruy, yet they also increasingly charged fees which diminished their attractiveness to lower orders" (80). 
 Who (age, gender, class) reads? 
 Where and how? 
 What were the practices of reading?
