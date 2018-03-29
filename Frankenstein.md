@@ -11,6 +11,7 @@ practices of reading? Excerpt whole passages here with appropriate citations.
 Frankenstien was written in 1817 in London, England and first published in 1818. During this time period, the Industrial Revolution was happening. 
 How many books / manuscripts were published in this period?
  What were the literacy rates? 
+
 Percetange of Children who could be provided with School Education in 1818 (78)
 Parish              Endowed Schools             Other lower-class day schools
 Ashton under Lyne            0                                 1
@@ -21,6 +22,7 @@ Oldham                       0                                 5
 Preston                      2                                 ?
 Warrington                   5                                 2
 Wigan                        2                                 ?
+
 "Given this demographic situation alone a decline in literacy in the late eighteenth century would seem highly probable. TO that factor must be added the social changes arising from early industrialization which militated strongly against full-time education"(78). 
 "First, from the late 1790s the wages of the handloom-weavers began to deteriorate. They thus had to work longer hours which removed the possibility of a child working for part of the day and attending school for the remainder" (78).
 "In 1819 and the early 1820s many complaints are found that the poverty of weavers prevented them from sending their children to school"(78). 
