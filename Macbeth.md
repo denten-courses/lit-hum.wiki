@@ -42,14 +42,12 @@ Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company,
 
 ## Section C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
 
-Story Telling in Act I Scene iii, Lines 1-32:
+Story Telling in Act I Scene iii, Lines 3-32:
 
-FIRST WITCH Where hast thou been, sister?
-SECOND WITCH Killing swine.
-THIRD WITCH Sister, where thou?
-FIRST WITCH 
-A sailor’s wife had chestnuts in her lap
-And munched and munched and munched. “Give
+> FIRST WITCH 
+
+> A sailor’s wife had chestnuts in her lap
+> And munched and munched and munched. “Give
  me,” quoth I.
 “Aroint thee, witch,” the rump-fed runnion cries.
 Her husband’s to Aleppo gone, master o’ th’ Tiger;
