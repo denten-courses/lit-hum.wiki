@@ -13,6 +13,7 @@ practices of reading? Excerpt whole passages here with appropriate citations.
 Frankenstien was written in 1817 in London, England and first published in 1818. 
 
 How many books / manuscripts were published in this period?
+"Lackington & Co.'s handwritten account of expenses for printing and publishing Frankenstein in January 1818 indicates that of the 500 copies printed, 459 (wi were given gratis to the author [6 copies], reviewers [16], copyright libraries [11], and booksellers who bought more than 25 copies [8]) were sold at 10/6 (ten shillings and six pence) per three volume set."
  What were the literacy rates? 
 
 Percetange of Children who could be provided with School Education in 1818 (Sanderson 78)
@@ -48,4 +49,7 @@ of reading and interpretation?
 
 Citations: 
 Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. ``
+
 Hopkins, Eric. "Working Hours and Conditions during the Industrial Revolution: A Re-Appraisal." The Economic History Review, New Series, 35, no. 1 (1982): 52-66. doi:10.2307/2595103.
+
+http://knarf.english.upenn.edu/Text/history.html 
