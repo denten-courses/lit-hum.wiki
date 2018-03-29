@@ -44,72 +44,11 @@ Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company,
 
 ## Section C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
 
-### Story Telling in Act I Scene iii, Lines 3-27:
-The Chestnut Story
+### The Prophecy
+An example of storytelling, interpretation and reading
 
-> FIRST WITCH 
-> 
-> A sailor’s wife had chestnuts in her lap
->
-> And munched and munched and munched. “Give
->
-> me,” quoth I.
->
-> “Aroint thee, witch,” the rump-fed runnion cries.
->
-> Her husband’s to Aleppo gone, master o’ th’ Tiger;
->
->  But in a sieve I’ll thither sail,
->
-> And, like a rat without a tail,
->
-> I’ll do, I’ll do, and I’ll do.
->
-> SECOND WITCH
->
-> I’ll give thee a wind.
->
-> FIRST WITCH 
->
-> Th’ art kind.
->
-> THIRD WITCH 
->
-> And I another.
->
-> FIRST WITCH 
->
-> I myself have all the other,
->
-> And the very ports they blow;
->
-> All the quarters that they know
->
-> I’ th’ shipman’s card.
->
-> I’ll drain him dry as hay.
->
-> Sleep shall neither night nor day
->
-> Hang upon his penthouse lid.
->
-> He shall live a man forbid.
->
-> Weary sev’nnights, nine times nine,
->
-> Shall he dwindle, peak, and pine.
->
-> Though his bark cannot be lost,
->
-> Yet it shall be tempest-tossed.
->
-> Look what I have.
-
-### The Prophecy:
-an example of storytelling, interpretation and reading:
-
-I.iii.51-53:
-Witches give Macbeth their prophecy (prophesizing, as a form of storytelling):
+I.iii.51-53
+Witches give Macbeth their prophecy:
  
 > FIRST WITCH
 >
@@ -148,28 +87,30 @@ I.iii.65-72 (continued prophecy):
 >
 > Banquo and Macbeth, all hail!
 
-Macbeth's Interpretation/Reaction:
+The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's set fate, or just a tale that motivates Macbeth to reach for the throne of his free will. 
+
+Macbeth's interpretation/reaction to the prophecy:
 (I.iii.140-155)
 
 > MACBETH
 >
-> Two truths are told
+> **Two truths are told**
 >
-> As happy prologues to the swelling act
+> **As happy prologues to the swelling act
 >
-> Of the imperial theme.—I thank you, gentlemen.
+> **Of the imperial theme.**—I thank you, gentlemen.
 >
 > This supernatural soliciting
 >
-> Cannot be ill, cannot be good. If ill,
+> **Cannot be ill, cannot be good. If ill,**
 >
-> Why hath it given me earnest of success
+> **Why hath it given me earnest of success**
 >
-> Commencing in a truth? I am Thane of Cawdor.
+> **Commencing in a truth?** I am Thane of Cawdor.
 >
-> If good, why do I yield to that suggestion
+> If good, why do I yield to **that suggestion**
 >
-> Whose horrid image doth unfix my hair
+> **Whose horrid image doth unfix my hair**
 >
 > And make my seated heart knock at my ribs
 >
@@ -184,6 +125,8 @@ Macbeth's Interpretation/Reaction:
 > That function is smothered in surmise,
 >
 > And nothing is but what is not.
+
+The bolded words above are Macbeth's interpretations of the prophecy. He interprets the prophecy as the truth. He believes it foretells the future and is a "prologue" to his future as king. He also interprets the prophecy as giving "the suggestion" of murdering the King, but he is still hesitant to do so.
 
 Lady Macbeth reading the letter and interpreting the Prophecy:
 (I.v.1-33)
@@ -257,6 +200,10 @@ Lady Macbeth reading the letter and interpreting the Prophecy:
 >
 > **To have thee crowned withal.**
 
+The italicized portions is the reading of Macbeth's letter by Lady Macbeth. Not only does this represent an example of reading in the play, but also shows Macbeth's interpretation of the witches's words. The bolded portions of the letter show that Macbeth believes that the witches "saluted" him and "promised" him the good news of his future as king. He believes the prophecy to be a form of fate, without considering that the witches might just be feeding him "riddles" (III.v.5) as Hecate calls it later. 
+
+The bolded words after the letter highlight Lady Macbeth's immediate interpretation of the news. Her use of the words "shalt be" show her deep belief in the truth of the witches's words. To Lady Macbeth, it is "fate" that will "have [him] crowned." In addition to her surety of the prophecy, she also shows her determination to manipulate Macbeth until he gets the throne. The reading scene is a deeply private (as stage directions indicate she is alone) scene, that shows Lady Macbeth's transformation into an agent who chooses to use free will to push for what she believes is fate. 
+
 More themes of reading in Macbeth:
 I.vi.51-77
 
@@ -276,4 +223,64 @@ I.vi.51-77
 >
 > But be the serpent under ’t.
 
+### Story Telling in Act I Scene iii, Lines 3-27:
+The Chestnut Story
+
+> FIRST WITCH 
+> 
+> A sailor’s wife had chestnuts in her lap
+>
+> And munched and munched and munched. “Give
+>
+> me,” quoth I.
+>
+> “Aroint thee, witch,” the rump-fed runnion cries.
+>
+> Her husband’s to Aleppo gone, master o’ th’ Tiger;
+>
+>  But in a sieve I’ll thither sail,
+>
+> And, like a rat without a tail,
+>
+> I’ll do, I’ll do, and I’ll do.
+>
+> SECOND WITCH
+>
+> I’ll give thee a wind.
+>
+> FIRST WITCH 
+>
+> Th’ art kind.
+>
+> THIRD WITCH 
+>
+> And I another.
+>
+> FIRST WITCH 
+>
+> I myself have all the other,
+>
+> And the very ports they blow;
+>
+> All the quarters that they know
+>
+> I’ th’ shipman’s card.
+>
+> I’ll drain him dry as hay.
+>
+> Sleep shall neither night nor day
+>
+> Hang upon his penthouse lid.
+>
+> He shall live a man forbid.
+>
+> Weary sev’nnights, nine times nine,
+>
+> Shall he dwindle, peak, and pine.
+>
+> Though his bark cannot be lost,
+>
+> Yet it shall be tempest-tossed.
+>
+> Look what I have.
 
