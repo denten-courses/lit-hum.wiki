@@ -184,5 +184,77 @@ Macbeth's Interpretation/Reaction:
 > And nothing is but what is not.
 
 Lady Macbeth Reading the Letter and Interpreting the Prophecy:
-/Users/Doria/Desktop/Screen Shot 2018-03-29 at 4.02.20 PM.png
+(I.v.1-33)
+
+_Enter Macbeth’s Wife, alone, with a letter._
+
+LADY MACBETH > _[reading the letter] They met me in the_
+
+> _day of success, and I have learned by the perfect’st_
+
+> _report they have more in them than mortal knowledge._
+
+> _When I burned in desire to question them further, they_
+
+> _made themselves air, into which they vanished._
+
+> _Whiles I stood rapt in the wonder of it came missives_
+
+> _from the King, who all-hailed me “Thane of Cawdor,”_
+
+> _by which title, before, these Weïrd Sisters saluted me_
+
+> _and referred me to the coming on of time with “Hail,_
+
+> _king that shalt be.” This have I thought good to deliver_
+
+> _thee, my dearest partner of greatness, that thou_
+
+> _might’st not lose the dues of rejoicing by being ignorant_
+
+> _of what greatness is promised thee. Lay it to thy_
+
+> _heart, and farewell._
+
+> Glamis thou art, and Cawdor, and shalt be
+
+> What thou art promised. Yet do I fear thy nature;
+
+> It is too full o’ th’ milk of human kindness
+
+> To catch the nearest way. Thou wouldst be great,
+
+> Art not without ambition, but without
+
+> The illness should attend it. What thou wouldst
+
+> highly,
+
+> That wouldst thou holily; wouldst not play false
+
+> And yet wouldst wrongly win. Thou ’dst have, great
+
+> Glamis,
+
+> That which cries “Thus thou must do,” if thou have
+
+> it,
+
+> And that which rather thou dost fear to do,
+
+> Than wishest should be undone. Hie thee hither,
+
+> That I may pour my spirits in thine ear
+
+> And chastise with the valor of my tongue
+
+> All that impedes thee from the golden round,
+
+> Which fate and metaphysical aid doth seem
+
+> To have thee crowned withal.
+
+
+
+
 
