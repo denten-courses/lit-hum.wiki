@@ -2,3 +2,7 @@
 
 https://books.google.com/books?id=IZmVXKHD69MC&printsec=frontcover&dq=don+quixote+publication+methods&hl=en&sa=X&ved=0ahUKEwiKqtvZ-ZHaAhXFs1kKHfgcCLwQ6AEIJzAA#v=onepage&q=don%20quixote%20publication%20methods&f=false
 
+**What were the literacy rates?**
+At the time (early 1600s), literacy rates in Spain were as low as 5%. (Taken from graph in article)
+
+Buringh, E., & Van Zanden, J. (2009). Charting the “Rise of the West”: Manuscripts and Printed Books in Europe, A Long-Term Perspective from the Sixth through Eighteenth Centuries. The Journal of Economic History, 69(2), 409-445. doi:10.1017/S0022050709000837
