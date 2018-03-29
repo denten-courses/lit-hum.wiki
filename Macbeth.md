@@ -42,7 +42,7 @@ Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company,
 
 ## Section C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
 
-Story Telling in III.i.1-32
+Story Telling in Act I Scene iii, Lines 1-32:
 
 > FIRST WITCH Where hast thou been, sister?
 > SECOND WITCH Killing swine.
@@ -83,3 +83,61 @@ Story Telling in III.i.1-32
 > THIRD WITCH 
 > A drum, a drum!
 > Macbeth doth come.
+
+Interp:
+
+I.iii.51-72
+Witches give Macbeth their prophecy:
+ 
+> All hail, Macbeth! Hail to thee, Thane of Glamis!
+> SECOND WITCH 
+> All hail, Macbeth! Hail to thee, Thane of Cawdor!
+> THIRD WITCH 
+> All hail, Macbeth, that shalt be king hereafter!
+> BANQUO 
+> Good sir, why do you start and seem to fear
+> Things that do sound so fair?—I’ th’ name of truth,
+> Are you fantastical, or that indeed
+> Which outwardly you show? My noble partner
+> You greet with present grace and great prediction
+> Of noble having and of royal hope,
+> That he seems rapt withal. To me you speak not.
+> If you can look into the seeds of time
+> And say which grain will grow and which will not,
+> Speak, then, to me, who neither beg nor fear
+> Your favors nor your hate.
+> FIRST WITCH Hail!
+> SECOND WITCH Hail!
+> THIRD WITCH Hail!
+> FIRST WITCH 
+> Lesser than Macbeth and greater.
+> SECOND WITCH 
+> Not so happy, yet much happier.
+> THIRD WITCH 
+> Thou shalt get kings, though thou be none.
+> So all hail, Macbeth and Banquo!
+> FIRST WITCH 
+> Banquo and Macbeth, all hail!
+
+Macbeth's Interpretation/Reaction:
+(I.iii.140-155)
+
+> Two truths are told
+> As happy prologues to the swelling act
+> Of the imperial theme.—I thank you, gentlemen.
+> editorial emendationAside.editorial emendation This supernatural soliciting
+> Cannot be ill, cannot be good. If ill,
+> Why hath it given me earnest of success
+> Commencing in a truth? I am Thane of Cawdor.
+> If good, why do I yield to that suggestion
+> Whose horrid image doth unfix my hair
+> And make my seated heart knock at my ribs
+> Against the use of nature? Present fears
+> Are less than horrible imaginings.
+> My thought, whose murder yet is but fantastical,
+> Shakes so my single state of man
+> That function is smothered in surmise,
+> And nothing is but what is not.
+
+
+
