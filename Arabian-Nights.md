@@ -4,6 +4,8 @@
 
 (My observations): When we study these folk tales, we should remember that they were not compiled in this collective format until the early eighteenth century, when both British and French Orientalist scholars finished their first translations. Also, these stories were heavily sanitized in translation, though we are now fortunate to have texts closer to the originals. While this intended synthesis is not a study of European disfigurement of the _Arabian Nights_, an analysis of Orientalist representations of the tales' settings and peoples (all the way from North Africa to India) would be quite interesting. 
 
+The main takeaway from my research has been that medieval Islamic society was quite bookish - containing massive amounts of both high, middle, and low literature. Children, women, and men were generally literate, but we need to define "literacy" first. Literacy extended across social classes, just as enjoyment of the _Arabian Nights_ tales extended across social classes. 
+
 From Husain Haddawy, "Dissemination and Manuscripts," in _The Arabian Nights_, (New York: W. W. Norton & Company, 1990), xi-xiii, I extracted useful information about the social context of storytelling and the proliferation of manuscripts:
 
 >"The stories of the _Nights_ are of various ethnic origins, Indian, Persian, and Arabic. In the process of telling and retelling, they were modified to conform to the general life and customs of the Arab society that adapted them and to the particular conditions of that society at a particular time. They were also modified...to suit the role of the storyteller or the demand of the occasion... (p. xi).
