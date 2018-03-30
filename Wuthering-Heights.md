@@ -1,0 +1,41 @@
+**Background info on Emily Bronte**
+* _Wuthering Heights_ was her only novel; she died the year after she wrote it, at 30 years old
+* published under the pen name Ellis Bell
+* sisters (Agnes Bronte and Charlotte Bronte) were also authors
+* "Wuthering Heights" was originally published in 1847; an edition edited by her sister Charlotte was released in 1850
+
+**Social context**
+* highly controversial when first published because it defies Victorian norms
+* Victorian England saw an uptick in literacy rates
+       -jump from 53% in 1820 to 76% in 1870: https://ourworldindata.org/literacy
+       -women were reading less than men, but caught up in 1890s (same source)
+* good source on literacy in England: https://journals.library.ualberta.ca/constellations/index.php/constellations/article/viewFile/18862/14652
+       -Devon Lemire, "A Historiographical Survey of Literacy in Britain between 1780 and 1830"
+       -"It seems probable the increased education for the poor and working classes in Britain in
+the late eighteenth and early nineteenth centuries was an important factor contributing to the rise of
+literacy. The upper classes, of course, were able to send their sons to public schools and universities,
+which had become fairly restrictive. Conversely, the lower classes, who usually couldn’t afford the
+public schools, sent their children to charity schools or slightly higher class schools that had been
+endowed. Religious organizations or secular philanthropists who supported elementary education
+for the masses generally ran these schools."
+       -"Before the middle of the eighteenth century, there were few written works that women were
+supposed to be interested in reading. Most of the literature was what today is defined as non-fiction:
+philosophy, history and other “improvement” books. Women would have predominantly read
+books of sermons and the Scriptures. They did not have much to read in the way of novels or
+romances, and the “improvement” books were considered the domain of males. After the first
+novels came into publication an increased number of women became interested in reading for
+leisure."
+             -the novel was important!!
+-more data: https://www1.umassd.edu/ir/resources/laboreducation/literacy.pdf
+-upper class men read the most, followed by upper-class women; however, there was an increase in literacy rates across the board
+-Kate Flint, "Victorian Readers" (https://www.bl.uk/romantics-and-victorians/articles/victorian-readers):
+       -"Victorians were great readers of the novel, and the number of novels available for them to read increased enormously during Victoria’s reign. The activity of reading benefited hugely from wider schooling and increased literacy rates, from the cheapening costs of publication, from improved distribution that resulted from better transportation, and, towards the end of the century, from the arrival of gas and electric lighting in homes, which meant that reading after dark no longer had to take place by candlelight or oil lamp."
+       -"Other novels were published from the first in volume form. Until the early 1890s, the most frequent pattern was for them to be published in three volumes. Since the new novel usually cost 31s6d (in 1880, say, roughly a startling £138 in today’s money – more than the average weekly industrial wage, at that time), these were almost always borrowed from circulating libraries. Some of these were locally owned businesses, but the best known was Mudie’s Circulating Library (founded 1842), which sent boxes of books all over the country to its subscribers. Other borrowing facilities were found at railway station bookstalls, which also sold reading matter for consuming on journeys. Agnes Repplier noted in 1893 how
+'The clerks and artisans, shopgirls, dressmakers, and milliners, who pour into London every morning by the early trains, have, each and every one, a choice specimen of penny fiction with which to beguile the short journey, and perhaps the few spare minutes of a busy day. The workingman who slouches up and down the platform, waiting for the moment of departure, is absorbed in some crumpled bit of pink-covered romance. The girl who lounges opposite to us in the carriage, and who would be a very pretty girl in any other conceivable hat, sucks mysterious sticky lozenges, and reads a story called “Mariage à la Mode, or Getting into Society”.'"
+              -since first editions of books were often expensive, a culture of borrowing books developed
+              -when later editions came out/a book went out of print, the price dropped significantly and more people would be able to purchase their own copies
+-Other sources:
+        -https://www.library.illinois.edu/spx/readcult/Blog/Lyons.pdf
+        -https://www.bl.uk/romantics-and-victorians/articles/victorian-readers
+        -https://www.bl.uk/romantics-and-victorians/articles/print-culture
+        -https://www.bl.uk/romantics-and-victorians/articles/street-literature
