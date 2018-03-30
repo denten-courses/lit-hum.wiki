@@ -15,6 +15,12 @@ http://www.nber.org/chapters/c7434.pdf
 In Wiirttemberg, the illiteracy rate in this period was never above 0.07 percent,
 and it generally ranged between zero and 0.03 percent. After 1912, it was generally
 believed that illiteracy had been virtually stamped out in Germany"
+
+**The Czech and Slovak Republics: Nation Versus State**
+
+"Czechoslovakia's literacy and urbanization rates were higher than elsewhere in Eastern Europe." (Page 35)
+
+"Czechs saw themselves as ... a competitive part of the continental and global economy as well as a contributor to European culture. Hadn't Kafka been from Prague? Hadn't Mozart loved Prague? Wasn't Prague's Charles University among the oldest seats of learning on the continent?" (Page 36)
  
 <h3>Who (age, gender, class) reads? Where and how? What were the 
 practices of reading?</h3>
