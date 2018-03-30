@@ -22,9 +22,26 @@ https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_Vi
 At the time (early 1600s), literacy rates in Spain were as low as 5%. (Taken from graph in article)
 Buringh, E., & Van Zanden, J. (2009). Charting the “Rise of the West”: Manuscripts and Printed Books in Europe, A Long-Term Perspective from the Sixth through Eighteenth Centuries. The Journal of Economic History, 69(2), 409-445. doi:10.1017/S0022050709000837
 
+“It is hard to find reliable statistics about literacy in Spain during the sixteenth and seventeenth centuries. Probably in some parts of rural Spain the percentage of illiterate adults could have been as high as 80 percent. ‘Nevertheless, at times it begins to look as though all mankind were composed of two overlapping classes: readers and writers’” (73). Duran, Manuel, and Fay R. Rogg. _Fighting Windmills: Encounters with Don Quixote_. Yale University Press, 2006. https://books.google.com/books?id=m2M_uLNqkIUC&dq=statistics+of+don+quixote&lr=&source=gbs_navlinks_s
+
 Despite the low literacy rates the book was still widely read:
 "The success of 'the book of humanity'...was instantaneous and unprecedented, up to that date, in the world of letters. Spain rang with admiration and plaudits of this inspired story-teller and of the story, the like of which had never before been told. In an age when readers were few, the book was widely read, and in a country, where the buying of books was a limited indulgence, the book sold in its thousands."
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
+
+**Who reads? Where and how? What were the practices of reading?**
+
+Duran, Manuel, and Fay R. Rogg. _Fighting Windmills: Encounters with Don Quixote_. Yale University Press, 2006. https://books.google.com/books?id=m2M_uLNqkIUC&dq=statistics+of+don+quixote&lr=&source=gbs_navlinks_s
+
+“Cervantes did not have a formal education, but he made up for it with an insatiable appetite for reading and travel. His father had a vast collection of books, which at the time was unusual and much prized” (21).
+
+“There was no way of copyrighting one’s work, hence no defense against clandestine editions or sequels written by someone else…no royalties, and a small reading public. Books were expensive, which made it much harder to reach a vast audience…The number of professional writers in Spain and elsewhere was miniscule” (31).
+
+“Throughout the second half of the sixteenth century and most, if not all, the seventeenth century, Western Europe was dominated by two sets of rules and rigid principles, both based on the written and printed words. Catholic countries were under the thrall of the articles approved by the Council of Trent as further defined and extended by papal bulls. Protestant countries were equally dependent on texts, in this instance the Bible in its different versions…The same phenomenon took place in Holland, Sweden, and other Protestant countries" (34).
+
+Frago, Antonio Viñao. "The History of Literacy in Spain: Evolution, Traits, and Questions." History of Education Quarterly 30, no. 4 (1990): 573-99. doi:10.2307/368947.
+http://www.jstor.org/stable/pdf/368947.pdf?refreqid=excelsior%3Aa13d35aa0d62bc836ff2bcd092df133b
+
+Spain represents a case of comparatively late and slow developing literacy, and therefore, the country's social networks have been dominated, sometimes exclusively, by oral and visual means of communication. Thus, in contrast to regions that experienced an early and rapid rise in literacy rates, Spain offers a promising setting for research on the evolution and diffusion of styles of reading characteristic of an oral culture, on popular reading habits, and on the interaction between orality and writing. For example, it is not difficult to find historical and literary evidence for the persistence of intensive public readings, not only in enclosed environments like the cloister, school, or nuclear family, but also in very different types of social gatherings...In the thirty-second chapter of the first part of Don Quijote, after hearing the priest attribute Don Quijote's madness to the reading of the chivalric romances that were often among the best-sellers of the sixteenth century, the innkeeper responds: ‘I don't know how that can be, because really I think there is no better reading in the world. I have two or three of them here and some other writings. They've truly put life into me, and not only into me but into plenty of others. For at harvest time a lot of the reapers come in here in the mid-day heat. There's always one of them who can read, and he takes up one of those books. Then as many as thirty of us sit round him, and we enjoy listening so much that it saves us countless grey hairs.’” (590-91)
 
 ## Section C: Images of Reading
 de Cervantes, Miguel, Edith Grossman, and Harold Bloom. 2005. _Don Quixote_. 5th ed. New York: Ecco, HarperCollins.
