@@ -22,6 +22,7 @@ Frankenstien was written in 1817 in London, England and first published in 1818.
 "The effect of all these changes caused by the new industrialization was to make it even less likely than before that a child of the lower classes would be able to receive such an efficient full-time day education as to make it permanently literate. Given the conjunction of the demographic factors with these new social factors, it seems an inescapable conclusion that there was a decline in literacy during the later eighteenth century and the first and second decades of the nineteenth century" (Sanderson 80). 
 
 "Futhermore, although endowed grammar schools increasingly taught reading and writing during the eighteenth century, yet they also increasingly charged fees which diminished their attractiveness to lower orders" (Sanderson 80). 
+
 "Instead, the dominant unit of production was the workshop, in which children and young persons were employed in number ranging from three or four up to 50, 60 or even 100" (Hopkins 55).
 
 "By the 1830s the normal working day in Birmingham in the larger establishments was considered to be 12 hours, less two hours for meals, i.e. a ten hour day; though longer hours might be worked by children in domestic workshops" (Hopkins 55). 
