@@ -15,5 +15,7 @@ https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_Vi
 **What were the literacy rates?**
 At the time (early 1600s), literacy rates in Spain were as low as 5%. (Taken from graph in article)
 Buringh, E., & Van Zanden, J. (2009). Charting the “Rise of the West”: Manuscripts and Printed Books in Europe, A Long-Term Perspective from the Sixth through Eighteenth Centuries. The Journal of Economic History, 69(2), 409-445. doi:10.1017/S0022050709000837
+
 Despite the low literacy rates the book was still widely read:
 "The success of 'the book of humanity'...was instantaneous and unprecedented, up to that date, in the world of letters. Spain rang with admiration and plaudits of this inspired story-teller and of the story, the like of which had never before been told. In an age when readers were few, the book was widely read, and in a country, where the buying of books was a limited indulgence, the book sold in its thousands."
+https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
