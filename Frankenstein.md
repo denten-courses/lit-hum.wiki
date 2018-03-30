@@ -19,7 +19,7 @@ Frankenstien was written in 1817 in London, England and first published in 1818.
 
 "The effect of all these changes caused by the new industrialization was to make it even less likely than before that a child of the lower classes would be able to receive such an efficient full-time day education as to make it permanently literate. Given the conjunction of the demographic factors with these new social factors, it seems an inescapable conclusion that there was a decline in literacy during the later eighteenth century and the first and second decades of the nineteenth century" (Sanderson 80). 
  
-**Who (age, gender, class) reads? **
+****Who (age, gender, class) reads? ****
 
 "First, from the late 1790s the wages of the handloom-weavers began to deteriorate. They thus had to work longer hours which removed the possibility of a child working for part of the day and attending school for the remainder" (Sanderson 78).
 
