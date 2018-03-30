@@ -17,15 +17,12 @@ the appearance of missionary schools or state-run schools, there were certain lo
 
 >Within the borders of the Islamic world, many regions remain outside the purview of literacy studies. Some of these may have been non-literate, and consequently left no records for the period 1300–1800. This could be true, notably, of rural and tribal regions which were not closely connected to large bureaucratic centres, to trading or commercial centres, or to centres of learning. Others may have had forms of literacy but few sources that historians can make use of. Our picture of the Islamic world thus remains somewhat incomplete and patchy.
 
->There were among these various societies many different reasons to become literate and
-numerous ways in which this literacy was put to practice. Literacy could be limited to
-specific domains, or it could have multiple purposes in a person’s life, especially in those
-regions were literacy was more developed.
+>There were among these various societies many different reasons to become literate and numerous ways in which this literacy was put to practice. Literacy could be limited to specific domains, or it could have multiple purposes in a person’s life, especially in those regions were literacy was more developed.
 
 >In most of these societies where literacy (reading or writing) was prominent, oral culture continued to play an important role, in the transmission of learning and in a literature which remained oral. This is as true of the great bureaucratic centres, which depended heavily on writing, as it is of other regions with less literate societies. Much of the learning process in institutions of higher education depended on oral transmission and oral literature was an important part of cultural exchange, even amongst the highly educated. In other words, many of these cultures used both oral and written forms of expression and communication, and both were vitally important, in different ways. The complex relationship between oral
 and written, and the impact of the increased use of the written word on oral culture, are subjects that have as yet to be investigated.
 
->Once one takes into consideration the geographical diversities and the different paths of historical developments of different regions, the picture of literacy that emerges is a complex and multi-faceted one, in which the diversities in time and place cannot be easily enumerated in a few pages. There is room to understand literacy in the context of the social and cultural conditions around it and one can see both their impact on literacy and the impact of literacy on them." (pp. 191-93.
+>Once one takes into consideration the geographical diversities and the different paths of historical developments of different regions, the picture of literacy that emerges is a complex and multi-faceted one, in which the diversities in time and place cannot be easily enumerated in a few pages. There is room to understand literacy in the context of the social and cultural conditions around it and one can see both their impact on literacy and the impact of literacy on them." (pp. 191-93).
 
 From Bruce Fudge, Introduction to _A Hundred and One Nights_, trans. and ed. Bruce Fudge (New York: New York University Press, 2016), xiv-xxiii, I extracted:
 
