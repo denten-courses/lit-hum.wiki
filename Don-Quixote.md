@@ -25,3 +25,9 @@ https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_Vi
 “And so, let it be said that this aforementioned gentleman spent his times of leisure – which meant most of the year – reading books of chivalry with so much devotion and enthusiasm that he forgot almost completely about the hunt and even about the administration of his estate…he went so far as to sell acres of arable land in order to buy books of chivalry to read, and he brought as many of them as he could into his house” (20).
 
 “In short, our gentleman became so caught up in reading that he spent his nights reading from dusk till dawn and his days reading from sunrise to sunset…His fantasy filled with everything he had read in his books, enchantments as well as combats, battles, challenges, wounds, courtings, loves, torments, and other impossible foolishness” (21).
+
+“The priest asked the niece for the keys to the room that contained the books responsible for the harm that had been done…they found more than a hundred large volumes, very nicely bound, and many other smaller ones…” (45).
+
+“…and here we would pardon the captain if he had not brought it to Spain and translated it into Castilian, for he took away a good deal of its original value, which is what all who attempt to translate books of poetry into another language will do as well: no matter the care they use and the skill they show, they will never achieve the quality the verses had in their first birth” (48).
+
+The list of books in Don Quixote's library may also be interesting to look at. (46-52)
