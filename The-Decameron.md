@@ -28,7 +28,7 @@ Who (age, gender, class) reads?
 
 http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity
 
-"Giovanni Villani, the Florentine chronicler, states that in 1339 in Florence, eight to ten thousand boys received elementary education. On a total of about 90.000 inhabitants, this would mean that 10% of the population was receiving some education at any given time. Villani further states that one fourth of the boys would go on to one of six abacco schools in the city to learn commercial mathematics, and a further 550 to 600 of the pupils would receive further education at one of four grammar schools in Florence."
+"Giovanni Villani, the Florentine chronicler, states that in 1339 in Florence, eight to ten thousand boys received elementary education. On a total of about 90,000 inhabitants, this would mean that 10% of the population was receiving some education at any given time. Villani further states that one fourth of the boys would go on to one of six abacco schools in the city to learn commercial mathematics, and a further 550 to 600 of the pupils would receive further education at one of four grammar schools in Florence."
 
 Where and how?
 
@@ -48,7 +48,7 @@ Images of Reading
 
 In this section we will review our texts for passages that explicitly depict scenes of reading, storytelling, translation, adaptation, or interpretation. What can the **primary sources** tell us about the practices and techniques of reading and interpretation?
 
-I have given some thought to the continuance of our happiness, and consider it necessary for us to choose a leader, drawn from our own ranks, whom we would onour and boey as our superior, and whose sole concern will be that of devising the means whereby we may pass our time agreeably. (20)
+I have given some thought to the continuance of our happiness, and consider it necessary for us to choose a leader, drawn from our own ranks, whom we would honour and obey as our superior, and whose sole concern will be that of devising the means whereby we may pass our time agreeably. (20)
 
 "I desire that on this first day each of us should be free to speak upon whatever topic he prefers" (23).
 
