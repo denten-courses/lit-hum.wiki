@@ -1,9 +1,13 @@
 Xabier Peralta 
+
  What was the literacy rates?
+
      The literacy rates during this time were extremely low and the ability to read and write was a privilege not to most given to most of the population. By 1330, the percentage of the population that could read was around 5% of the population. (Simikin,Spartacus-educational 2018) In the 1400s, specifically, Italy had a literacy rate of 10 percent.(OurWorldinData)
-    Who was reading? 
-    With an extremely low literacy rate, this meant that only a very select small percentage of the population was learning to read and write. As with most situations in which there is a small group more educated than the rest of the population, these people were those with high income. Most of the population had to deal with the majority of the problems that lied in the middle age which often did not give them the leisure of being able to be taught how to read. This is mainly because this was not the main concern of the "poorer" part of the population as evidenced by the rise of the black plague. The black plague was also labeled "the poor plague" which occurred first in the poorer areas of Europe.
-   In terms of gender, the percentage of those that are literate are males who
+    Who was reading?(Class,Gender,age)
+
+    With an extremely low literacy rate, this meant that only a very select small percentage of the population was learning to read and write. As with most situations in which there is a small group more educated than the rest of the population, these people were those with high income. Most of the population had to deal with the majority of the problems that lied in the middle age which often did not give them the leisure of being able to be taught how to read. This is mainly because this was not the main concern of the "poorer" part of the population as evidenced by the rise of the black plague. The black plague was also labeled "the poor plague" which occurred first in the poorer areas of Europe.()
+
+   In terms of gender, the percentage of those that are literate were males. An important part of the culture surrounding medieval Europe was the church. The church often incorporated schooling and taught male students Latin grammar. Some of these students went on become a part of the church permanently as Friars or other people
 
 yk2760
 
