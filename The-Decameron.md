@@ -14,6 +14,10 @@ Social Context
 
 How many books/manuscripts were published in this period?
 
+https://www.journals.uchicago.edu/doi/10.1086/689996
+
+In this intertextual dialogue about uomini di corte, Pucci’s contribution assumes special significance because of its date. The Delle proprietà degli stati del mondo, which contains his discussion of uomini di corte, was composed sometime between 1353 and 1361 (the evidence for dating this work is assessed in the Appendix). This means that Pucci’s reworking of Decameron 1.8 is one of the earliest pieces of evidence we have for the circulation of the Decameron, perhaps even the very earliest.
+
 What were the literacy rates?
 
 http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity
@@ -38,12 +42,18 @@ https://www.newyorker.com/magazine/2013/11/11/renaissance-man-4
 
 "Boccaccio wrote the book between 1348 and 1352, when the values of the Middle Ages (valor, faith, transcendence) were yielding to those of the Renaissance (enjoyment, business, the real)"
 
+http://web.a.ebscohost.com/ehost/detail/detail?vid=7&sid=08694451-aace-48f3-985e-f7466c465509%40sessionmgr4007&bdata=JnNpdGU9ZWhvc3QtbGl2ZQ%3d%3d#db=30h&AN=115873588
+
 Images of Reading
 
-In this section we will review our texts for passages that explicitly depict 
-scenes of reading, storytelling, translation, adaptation, or interpretation. 
-What can the **primary sources** tell us about the practices and techniques 
-of reading and interpretation?
+In this section we will review our texts for passages that explicitly depict scenes of reading, storytelling, translation, adaptation, or interpretation. What can the **primary sources** tell us about the practices and techniques of reading and interpretation?
+
+I have given some thought to the continuance of our happiness, and consider it necessary for us to choose a leader, drawn from our own ranks, whom we would onour and boey as our superior, and whose sole concern will be that of devising the means whereby we may pass our time agreeably. (20)
+
+"I desire that on this first day each of us should be free to speak upon whatever topic he prefers" (23).
+
+
+
 
 
 
