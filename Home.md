@@ -7,11 +7,11 @@
 | ------------| ------------------------------------------ | ------------------------------- |
 | ~100 CE     | [[Gospel of Luke]]                         |                                 |
 | ~100 CE     | [[Gospel of John]]                         |                                 |              
-| 400 CE      | Augustine's [[Confessions]]                |  @yk2760                               |
+| 400 CE      | Augustine's [[Confessions]]                |  @yk2760                              |
 | 900-1200 CE | [[Arabian Nights]]                         | @mehrdaddariush                 |
 | ~1200 CE    | Ibn Tufayl's [[A Philosophical Tale]]      |                                 |
 | 1260-1270   | [[The Prophet's Biography]], Ibn al-Nafis  |                                 |
-| ~1350       | [[The Decameron]] by Giovanni Boccaccio    | @xperalta                       |
+| ~1350       | [[The Decameron]] by Giovanni Boccaccio    | @xperalta    @yk2760                   |
 | 1532        | [[Gargantua and Pantagruel]],  Rabelais    | @SolomonFountain                |
 | 1605        | [[Don Quixote]] by Miguel de Cervantes     | @michellechan98,  @libernicole  |
 | 1606        |  Shakespeare's [[Macbeth]]                 | @doria-chen                     |   
