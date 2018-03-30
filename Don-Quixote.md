@@ -1,3 +1,5 @@
+## Section B: Social Context
+
 **How many books / manuscripts were published in this period?**
 "The king's printer, Francisco de Tobles, having secured a ten year's copyright in the work, the privilege of publication was granted on 26th September, 1604, and the book was issued from the press of Juan de la Cuesta, at Madrid, in January, 1605.
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
@@ -20,7 +22,8 @@ Despite the low literacy rates the book was still widely read:
 "The success of 'the book of humanity'...was instantaneous and unprecedented, up to that date, in the world of letters. Spain rang with admiration and plaudits of this inspired story-teller and of the story, the like of which had never before been told. In an age when readers were few, the book was widely read, and in a country, where the buying of books was a limited indulgence, the book sold in its thousands."
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
 
-**Section C: Images of Reading**
+## Section C: Images of Reading
+de Servantes, Miguel, Edith Grossman, and Harold Bloom. 2005. _Don Quixote_. 5th ed. New York: Ecco, HarperCollins.
 
 “And so, let it be said that this aforementioned gentleman spent his times of leisure – which meant most of the year – reading books of chivalry with so much devotion and enthusiasm that he forgot almost completely about the hunt and even about the administration of his estate…he went so far as to sell acres of arable land in order to buy books of chivalry to read, and he brought as many of them as he could into his house” (20).
 
