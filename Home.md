@@ -7,7 +7,7 @@
 | ------------| ------------------------------------------ | ------------------------------- |
 | ~100 CE     | [[Gospel of Luke]]                         |                                 |
 | ~100 CE     | [[Gospel of John]]                         |                                 |              
-| 400 CE      | Augustine's [[Confessions]]                |                                 |
+| 400 CE      | Augustine's [[Confessions]]                |  @yk2760                               |
 | 900-1200 CE | [[Arabian Nights]]                         | @mehrdaddariush                 |
 | ~1200 CE    | Ibn Tufayl's [[A Philosophical Tale]]      |                                 |
 | 1260-1270   | [[The Prophet's Biography]], Ibn al-Nafis  |                                 |
