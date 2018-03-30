@@ -9,6 +9,10 @@ Frankenstien was written in 1817 in London, England and first published in 1818.
  
 "Lackington & Co.'s handwritten account of expenses for printing and publishing Frankenstein in January 1818 indicates that of the 500 copies printed, 459 (wi were given gratis to the author [6 copies], reviewers [16], copyright libraries [11], and booksellers who bought more than 25 copies [8]) were sold at 10/6 (ten shillings and six pence) per three volume set."
 
+"The printing press already had a long history: it was invented in Germany by Joannes Gutenberg around 1440, and brought to England by William Caxton in the 1470s. Yet the basic technology of printing remained fundamentally the same up to the end of the 18th century, requiring two men to manually operate a wooden screw press, producing about 200 impressions an hour. The 19th century was the period in which this process was mechanised, automated, and made many times faster."
+
+
+
  ****What were the literacy rates?**** 
 
 "Given this demographic situation alone a decline in literacy in the late eighteenth century would seem highly probable. TO that factor must be added the social changes arising from early industrialization which militated strongly against full-time education"(Sanderson 78). 
@@ -46,3 +50,5 @@ Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution i
 Hopkins, Eric. "Working Hours and Conditions during the Industrial Revolution: A Re-Appraisal." The Economic History Review, New Series, 35, no. 1 (1982): 52-66. doi:10.2307/2595103.
 
 http://knarf.english.upenn.edu/Text/history.html 
+
+https://www.bl.uk/romantics-and-victorians/articles/print-culture 
