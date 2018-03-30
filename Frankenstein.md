@@ -17,13 +17,13 @@ https://www.bl.uk/romantics-and-victorians/articles/print-culture
 
  ****What were the literacy rates?**** 
 
+Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. ``
+
 "Given this demographic situation alone a decline in literacy in the late eighteenth century would seem highly probable. TO that factor must be added the social changes arising from early industrialization which militated strongly against full-time education"(Sanderson 78). 
 
 "The effect of all these changes caused by the new industrialization was to make it even less likely than before that a child of the lower classes would be able to receive such an efficient full-time day education as to make it permanently literate. Given the conjunction of the demographic factors with these new social factors, it seems an inescapable conclusion that there was a decline in literacy during the later eighteenth century and the first and second decades of the nineteenth century" (Sanderson 80). 
  
 ****Who (age, gender, class) reads? ****
-
-Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. ``
 
 "First, from the late 1790s the wages of the handloom-weavers began to deteriorate. They thus had to work longer hours which removed the possibility of a child working for part of the day and attending school for the remainder" (Sanderson 78).
 
