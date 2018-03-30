@@ -6,7 +6,7 @@ Calvert, Albert F. 1905. _The Life of Cervantes: With Numerous Portraits and Rep
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
 "The king's printer, Francisco de Robles, having secured a ten year's copyright in the work, the privilege of publication was granted on 26th September, 1604, and the book was issued from the press of Juan de la Cuesta, at Madrid, in January, 1605."
 
-de Servantes Saavedra, Miguel, Charles Jarvis, and E. C. Riley. 1998. Don Quixote De La Mancha. Oxford: Oxford University Press. 
+de Cervantes Saavedra, Miguel, Charles Jarvis, and E. C. Riley. 1998. Don Quixote De La Mancha. Oxford: Oxford University Press. 
 https://books.google.com/books?id=IZmVXKHD69MC&printsec=frontcover&dq=don+quixote+publication+methods&hl=en&sa=X&ved=0ahUKEwiKqtvZ-ZHaAhXFs1kKHfgcCLwQ6AEIJzAA#v=onepage&q=don%20quixote%20publication%20methods&f=false
 "In the summer of 1604 he [Miguel Cervantes] negotiated the sale of the rights with the publisher and bookseller Francisco de Robles, and it went to the press of Juan de la Cuesta in Madrid. Success was immediate. There were five or six editions (two of them unauthorized) by the end of the year."
 
@@ -27,7 +27,7 @@ Despite the low literacy rates the book was still widely read:
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
 
 ## Section C: Images of Reading
-de Servantes, Miguel, Edith Grossman, and Harold Bloom. 2005. _Don Quixote_. 5th ed. New York: Ecco, HarperCollins.
+de Cervantes, Miguel, Edith Grossman, and Harold Bloom. 2005. _Don Quixote_. 5th ed. New York: Ecco, HarperCollins.
 
 “And so, let it be said that this aforementioned gentleman spent his times of leisure – which meant most of the year – reading books of chivalry with so much devotion and enthusiasm that he forgot almost completely about the hunt and even about the administration of his estate…he went so far as to sell acres of arable land in order to buy books of chivalry to read, and he brought as many of them as he could into his house” (20).
 
