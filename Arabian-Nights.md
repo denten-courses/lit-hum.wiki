@@ -1,7 +1,8 @@
 **A. Synthesis**
 
 **B. Social Context**
-(My observations) A differentiation has to be made between _A Hundred and One Nights_ and _A Thousand and One Nights_. Also, when we study these folk tales, we should remember that they were not compiled in this collective format until the early eighteenth century, when both British and French Orientalist scholars finished their first translations. Also, these stories were heavily sanitized in translation, though we are now fortunate to have texts closer to the originals. While this intended synthesis is not a study of European disfigurement of the _Arabian Nights_, an analysis of Orientalist representations of the tales' settings (all the way from North Africa to India) and peoples would be quite interesting. 
+
+(My observations): When we study these folk tales, we should remember that they were not compiled in this collective format until the early eighteenth century, when both British and French Orientalist scholars finished their first translations. Also, these stories were heavily sanitized in translation, though we are now fortunate to have texts closer to the originals. While this intended synthesis is not a study of European disfigurement of the _Arabian Nights_, an analysis of Orientalist representations of the tales' settings (all the way from North Africa to India) and peoples would be quite interesting. 
 
 From Nelly Hanna, "Literacy and the 'Great Divide' in the Islamic World, 1300-1800," _Journal of Global History_ 2 (2007): 175-194, I extracted:
 
