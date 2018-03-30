@@ -19,3 +19,8 @@ Buringh, E., & Van Zanden, J. (2009). Charting the “Rise of the West”: Manus
 Despite the low literacy rates the book was still widely read:
 "The success of 'the book of humanity'...was instantaneous and unprecedented, up to that date, in the world of letters. Spain rang with admiration and plaudits of this inspired story-teller and of the story, the like of which had never before been told. In an age when readers were few, the book was widely read, and in a country, where the buying of books was a limited indulgence, the book sold in its thousands."
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
+
+Section C: Images of Reading
+“And so, let it be said that this aforementioned gentleman spent his times of leisure – which meant most of the year – reading books of chivalry with so much devotion and enthusiasm that he forgot almost completely about the hunt and even about the administration of his estate…he went so far as to sell acres of arable land in order to buy books of chivalry to read, and he brought as many of them as he could into his house” (20).
+
+“In short, our gentleman became so caught up in reading that he spent his nights reading from dusk till dawn and his days reading from sunrise to sunset…His fantasy filled with everything he had read in his books, enchantments as well as combats, battles, challenges, wounds, courtings, loves, torments, and other impossible foolishness” (21).
