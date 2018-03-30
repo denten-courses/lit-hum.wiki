@@ -53,6 +53,6 @@ was religious or secular. Yet research on physical books as material artifacts i
 
 See frame story for the initial set-up of the story-within-a-story narrative:
 
-"The vizier went down, repeated the king's message to his daughter, and said, 'May God not deprive me of you.' She was very happy and, after preparing herself and packing what she needed, went to her younger sister, Dinarzad, and said, 'Sister, listen well to what I am telling you. When I go to the king, I will send for you, and when you come and see that the king has finished with me, say, '"Sister, if you are not sleepy, tell us a story."' Then I will begin to tell a story, and it will cause the king to stop his practice, save myself, and deliver the people.' Dinarzad replied, 'Very well...'
+>"The vizier went down, repeated the king's message to his daughter, and said, 'May God not deprive me of you.' She was very happy and, after preparing herself and packing what she needed, went to her younger sister, Dinarzad, and said, 'Sister, listen well to what I am telling you. When I go to the king, I will send for you, and when you come and see that the king has finished with me, say, '"Sister, if you are not sleepy, tell us a story."' Then I will begin to tell a story, and it will cause the king to stop his practice, save myself, and deliver the people.' Dinarzad replied, 'Very well...'
 
-...Shahrazad turned to King Shahrayar and said, 'May I have your permission to tell a story?' He replied, 'Yes,' and Shahrazad was very happy and said, 'Listen.'"
+>...Shahrazad turned to King Shahrayar and said, 'May I have your permission to tell a story?' He replied, 'Yes,' and Shahrazad was very happy and said, 'Listen.'" (p. 16).
