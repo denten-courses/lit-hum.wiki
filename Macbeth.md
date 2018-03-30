@@ -1,3 +1,6 @@
+# QUICK NOTE TO PROFESSOR: I asked how you would like us to cite in Chicago because I usually footnote and then have a list of works cited. I do not think you can footnote on GitHub (or I couldn't figure out how) so I just wrote each Chicago citation before the information I got from the source. I also included page numbers incase I wanted to go back to the section when I fixed this for the final.
+
+
 ## Section 1
 
 ###  Audience:
