@@ -21,5 +21,5 @@
 | ~1900       | [[Chekhov's Short Stories]]                | @francesca18                                |
 | 1894        | [[Short Stories by Kate Chopin]]           | @shellstar123                   |
 | 1915        | [[Kafka's Metamorphosis]]                  | @milesvant @swiftwya                      |
-| 1934        | [[The Ways of White Folks]] by Langston Hughes  |                            |
+| 1934        | [[The Ways of White Folks]] by Langston Hughes  | @trukwava                           |
 | 1937        | Zora Neale Hurston, [[Their Eyes Were Watching God]] | @TheThirteenth @TBibbs33                      |
