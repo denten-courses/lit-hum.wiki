@@ -38,6 +38,9 @@ Frankenstien was written in 1817 in London, England and first published in 1818.
 **What were the practices of reading?**
 
 **Frankenstein and Industrial Revolution**
+"...and expand the suggestion thrown out twenty years ago by Professor Ashton that developments in science and in technology during the eighteenth century were not unrelated and that the Industrial Revolution was also an intellectual movement."
+
+https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAAJ&oi=fnd&pg=PR7&dq=industrial+revolution+and+technology&ots=53cO_tokfL&sig=YJocw4EZyL-b-wOC8CSjyXWcYWo#v=onepage&q=industrial%20revolution%20and%20technology&f=false 
 
 ## C. Images of Reading
 
