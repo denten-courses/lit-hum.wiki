@@ -7,11 +7,13 @@ Frankenstien was written in 1817 in London, England and first published in 1818.
 
 **How many books / manuscripts were published in this period?**
  
+http://knarf.english.upenn.edu/Text/history.html 
+
 "Lackington & Co.'s handwritten account of expenses for printing and publishing Frankenstein in January 1818 indicates that of the 500 copies printed, 459 (wi were given gratis to the author [6 copies], reviewers [16], copyright libraries [11], and booksellers who bought more than 25 copies [8]) were sold at 10/6 (ten shillings and six pence) per three volume set."
 
+https://www.bl.uk/romantics-and-victorians/articles/print-culture 
+
 "The printing press already had a long history: it was invented in Germany by Joannes Gutenberg around 1440, and brought to England by William Caxton in the 1470s. Yet the basic technology of printing remained fundamentally the same up to the end of the 18th century, requiring two men to manually operate a wooden screw press, producing about 200 impressions an hour. The 19th century was the period in which this process was mechanised, automated, and made many times faster."
-
-
 
  ****What were the literacy rates?**** 
 
@@ -21,6 +23,8 @@ Frankenstien was written in 1817 in London, England and first published in 1818.
  
 ****Who (age, gender, class) reads? ****
 
+Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. ``
+
 "First, from the late 1790s the wages of the handloom-weavers began to deteriorate. They thus had to work longer hours which removed the possibility of a child working for part of the day and attending school for the remainder" (Sanderson 78).
 
 "In 1819 and the early 1820s many complaints are found that the poverty of weavers prevented them from sending their children to school"(Sanderson 78). 
@@ -28,6 +32,9 @@ Frankenstien was written in 1817 in London, England and first published in 1818.
 "Needless to say, the last thing that these juvenile vagrants considered was going to school to get an education" (Sanderson 79)
 
 "Futhermore, although endowed grammar schools increasingly taught reading and writing during the eighteenth century, yet they also increasingly charged fees which diminished their attractiveness to lower orders" (Sanderson 80). 
+
+Hopkins, Eric. "Working Hours and Conditions during the Industrial Revolution: A Re-Appraisal." The Economic History Review, New Series, 35, no. 1 (1982): 52-66. doi:10.2307/2595103.
+
 
 "Instead, the dominant unit of production was the workshop, in which children and young persons were employed in number ranging from three or four up to 50, 60 or even 100" (Hopkins 55).
 
@@ -49,12 +56,3 @@ scenes of reading, storytelling, translation, adaptation, or interpretation.
 What can the **primary sources** tell us about the practices and techniques 
 of reading and interpretation?
 
-
-Citations: 
-Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. ``
-
-Hopkins, Eric. "Working Hours and Conditions during the Industrial Revolution: A Re-Appraisal." The Economic History Review, New Series, 35, no. 1 (1982): 52-66. doi:10.2307/2595103.
-
-http://knarf.english.upenn.edu/Text/history.html 
-
-https://www.bl.uk/romantics-and-victorians/articles/print-culture 
