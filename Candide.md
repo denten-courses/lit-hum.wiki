@@ -35,7 +35,6 @@ Goetinck, Jean F. Utopian Studies 4, no. 1 (1993): 216-17. http://www.jstor.org/
  pushed the argument to a strangely logical conclusion"
 ## C. Images of Reading
 
-In this section we will review our texts for passages that explicitly depict 
-scenes of reading, storytelling, translation, adaptation, or interpretation. 
-What can the **primary sources** tell us about the practices and techniques 
-of reading and interpretation?
+"Upon which Candide carried him to the Anabaptist's stable, and gave him a crust of bread. As soon, as Pangloss had refreshed himself a little... "She is dead..." Candide fainted at this word; his friend recalled his senses with a little bad vinegar which he found by chance in the stable... "she was ripped open by the Bulgarian soldiers, after having been violated by many..." At this discourse Candide fainted again" (7-8).
+
+"Candide respectfully obeyed her, and though he was still in a surprise, though his voice was feeble and trembling, though his still pained him, yet he gave her a most ingenuous account of everything that had befallen him since the moment of their separation. Cunegonde lifted up her eyes to heaven; shed tears upon hearing of the death of the good Anabaptist and of Pangloss; after which she spoke as follows to CandiDE, who did not lose a word and devoured her with her eyes" (16).
