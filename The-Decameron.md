@@ -21,12 +21,12 @@ Social Context
 //I struggled to find information on both practices of reading and manuscripts
 
 Sources
-1. Marco Cursi. "Authorial Strategies and Manuscript Tradition: Boccaccio and the Decameron’s Early Diffusion." Mediaevalia 34, no. 1 (2013): 87-110. https://muse.jhu.edu/ (accessed March 30, 2018).
-2."Modes of Reading in the Middle Ages." Modes of Reading in the Middle Ages. Accessed March 30, 2018. http://medievalwriting.50megs.com/literacy/reading.htm.
-3.Simkin, John. "Education in the Middle Ages." Spartacus Educational. Accessed March 30, 2018. http://spartacus-educational.com/YALDeducation.htm
-4."Literacy." Our World in Data. Accessed March 31, 2018. https://ourworldindata.org/literacy#measurement-and-estimation-of-historical-literacy-rates.
-5."Medieval Europe." Allempires.com. Accessed March 31, 2018. http://www.allempires.com/article/index.php?q=medievaeurope.
-6."Boccaccio on Readers and Reading - Brown.edu." Brown.edu. Accessed March 30, 2018. https://www.bing.com/cr?IG=3C6A4D52FA4B414997F3FD1039DD1C5F&CID=1EA8374A96446DA81B113C8997EB6CDB&rd=1&h=1UM_yORJkuhRuR0tR3jI5dgNGJ7Y7ASX6VPY_LpgWPs&v=1&r=https://www.brown.edu/Departments/Italian_Studies/heliotropia/01-01/usher.pdf&p=DevEx,5068.1.
+1.  Marco Cursi. "Authorial Strategies and Manuscript Tradition: Boccaccio and the Decameron’s Early Diffusion." Mediaevalia 34, no. 1 (2013): 87-110. https://muse.jhu.edu/ (accessed March 30, 2018).
+2. "Modes of Reading in the Middle Ages." Modes of Reading in the Middle Ages. Accessed March 30, 2018. http://medievalwriting.50megs.com/literacy/reading.htm.
+3. Simkin, John. "Education in the Middle Ages." Spartacus Educational. Accessed March 30, 2018. http://spartacus-educational.com/YALDeducation.htm
+4. "Literacy." Our World in Data. Accessed March 31, 2018. https://ourworldindata.org/literacy#measurement-and-estimation-of-historical-literacy-rates.
+5. "Medieval Europe." Allempires.com. Accessed March 31, 2018. http://www.allempires.com/article/index.php?q=medievaeurope.
+6. "Boccaccio on Readers and Reading - Brown.edu." Brown.edu. Accessed March 30, 2018. https://www.bing.com/cr?IG=3C6A4D52FA4B414997F3FD1039DD1C5F&CID=1EA8374A96446DA81B113C8997EB6CDB&rd=1&h=1UM_yORJkuhRuR0tR3jI5dgNGJ7Y7ASX6VPY_LpgWPs&v=1&r=https://www.brown.edu/Departments/Italian_Studies/heliotropia/01-01/usher.pdf&p=DevEx,5068.1.
 
 
 Images of Reading 
