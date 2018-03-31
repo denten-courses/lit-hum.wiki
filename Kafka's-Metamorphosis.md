@@ -52,3 +52,7 @@ technological media (Mediengründerzeit).” It was at this historical moment, 
 The Metamorphosis was initially published in a German literary magazine entitled "Die Weißen Blätter".
 
 <h2>C. Images of Reading</h2>
+
+"In the living room, as Gregor saw through the crack in the door, the gas was lit, but where on other occasions at this time of day the father was accustomed to read the afternoon newspaper in a loud voice to his mother and sometimes also to his sister, at the moment not a sound was audible. Now, perhaps  this  reading  aloud,  about  which  his  sister  always spoken and written to him, had recently fallen out of their general routine." (Page 28)
+
+"On  this  very  evening  (Gregor  didn’t  remember  hear-ing the violin all through this period) it sounded from the kitchen. The lodgers had already ended their night meal, the middle one had pulled out a newspaper and had given each of  the  other  two  a  page,  and  they  were  now  leaning  back, reading and smoking." (Page 62)
