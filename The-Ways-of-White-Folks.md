@@ -1,11 +1,11 @@
 ## Reading Culture of The Ways of White Folks
-***
+
 **Introduction**
 " The young Langston Hughes, intent on making a living through his writing, ventured in 1933 into what was for him a relatively new genre, "and once started," Hughes recalls, "I wrote almost nothing but short stories."' The resulting collection, The Ways of White Folks, serves two important purposes for the critic of Black American literature. First, it offers stories which deal truthfully, ironically, and (often times) humorously with "some nuance of the race relation.'2 Second, the collection offers a unique opportunity for the study of numerous different narrative points of view in a single volume. While the first purpose has intrigued readers for years, the second has been ignored. A close reading of the collection reveals the effectiveness of Hughes' conscious or subconscious experimentation with narrative perspective, and a review of formalistic critical theory further illuminates these techniques. Hughes' strategies include three first person narratives: a well-crafted oral monologue ("A Good Job Gone"), a disappointing epistle ("Passing"), and a beautifully constructed stream-of-consciousness/ internal monologue ("Red-Headed Baby"). An omniscient narrator convincingly probes the minds of three main characters in the only story to use this difficult perspective ("Father and Son"). The more numerous third-person narratives range from a straightforward character sketch ("Berry") to a psychological central intelligence study ("Little Dog"). The final strategy, one rarely attempted by authors, is a dramatic monologue with an effaced narrator ("Mother and Child"). Here Hughes moves away from the egocentric and nosy narrators to one who seemingly does not exist. This incredible variety of perspectives makes the study of The Ways of White Folks both enjoyable and enlightening. " (Nifong)
-
+***
 **Section B: Social Context**
 _The Ways of White Folks_ is a collection of short stories written in English by Langston Hughes. It was published in the United States in 1934.
-
+***
 **Section C: Images of Reading**
 "When the Reverend Doctor McElroy had finished his eulogy, and the senior class had read their memorials, and the songs had been sung, and they were about to allow the relatives and friends to pass around for one last look at Jessie Studevant, Cora got up from her seat by the dining-room door. She said, "Honey, I want to say something." She spoke as if she were addressing Jessie. She approached the coffin and held out her brown hands over the white girl's body. Her face moved in agitation. People sat stone-still and there was a long pause. Suddenly she screamed. "They killed you! And for nothin'…. They killed your child…. They took you away from here in the Springtime of your life, and now you'se gone, gone, gone!"
 Folks were paralyzed in their seats.
