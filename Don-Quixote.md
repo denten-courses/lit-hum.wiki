@@ -12,8 +12,7 @@ https://books.google.com/books?id=IZmVXKHD69MC&printsec=frontcover&dq=don+quixot
 
 "It is estimated that no fewer than 4,000 copies when into circulation in 1605. Copies of six editions, published in that year, at extant--Madrid, Lisbon, and Valencia each being responsible for two editions within a few months of its first appearance" (47). (_Citation:_ Calvert, Albert Frederick. _The Life of Cervantes: With Numerous Portraits and Reproductions from Early Editions of Don Quixote_. Taunton, Massachusetts: Phoenix Printing Works. 1905. https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false)
 
-By the end of the 17th century, 27 editions in Spanish (10 in English) were circulating around Europe. By the end of the 19th century, these numbers increased to 152 editions in Spanish and 78 in English. 
-https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
+By the end of the 17th century, 27 editions in Spanish (10 in English) were circulating around Europe. By the end of the 19th century, these numbers increased to 152 editions in Spanish and 78 in English. (139). (_Citation:_ Calvert, Albert Frederick. _The Life of Cervantes: With Numerous Portraits and Reproductions from Early Editions of Don Quixote_. Taunton, Massachusetts: Phoenix Printing Works. 1905. https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false)
 
 **What were the literacy rates?**
 At the time (early 1600s), literacy rates in Spain were as low as 5%. (Taken from graph in article)
