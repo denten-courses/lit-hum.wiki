@@ -15,7 +15,10 @@ Xabier Peralta
 Sources
 1. Marco Cursi. "Authorial Strategies and Manuscript Tradition: Boccaccio and the Decameron’s Early Diffusion." Mediaevalia 34, no. 1 (2013): 87-110. https://muse.jhu.edu/ (accessed March 30, 2018).
 2."Modes of Reading in the Middle Ages." Modes of Reading in the Middle Ages. Accessed March 30, 2018. http://medievalwriting.50megs.com/literacy/reading.htm.
-3.
+3.Simkin, John. "Education in the Middle Ages." Spartacus Educational. Accessed March 30, 2018. http://spartacus-educational.com/YALDeducation.htm.
+4."Literacy." Our World in Data. Accessed March 31, 2018. https://ourworldindata.org/literacy#measurement-and-estimation-of-historical-literacy-rates.
+5."Medieval Europe." Allempires.com. Accessed March 31, 2018. http://www.allempires.com/article/index.php?q=medievaeurope.
+
 
 
 
