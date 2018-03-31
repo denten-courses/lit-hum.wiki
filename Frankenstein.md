@@ -23,7 +23,7 @@ Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution i
 
 "The effect of all these changes caused by the new industrialization was to make it even less likely than before that a child of the lower classes would be able to receive such an efficient full-time day education as to make it permanently literate. Given the conjunction of the demographic factors with these new social factors, it seems an inescapable conclusion that there was a decline in literacy during the later eighteenth century and the first and second decades of the nineteenth century" (Sanderson 80). 
  
-https://www.library.illinois.edu/spx/readcult/Blog/Lyons.pdf
+Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in the West, 340-342.
 
 "In Britain, where literacy rates were higher, male literacy was about 70 per cent in 1850, and 55 per cent of females could read." 
 ****Who (age, gender, class) reads? ****
@@ -46,7 +46,7 @@ Hopkins, Eric. "Working Hours and Conditions during the Industrial Revolution: A
 
 ****What were the practices of reading?****
 
-https://www.library.illinois.edu/spx/readcult/Blog/Lyons.pdf
+Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in the West, 340-342.
 
 "The new public devoured cheap novels. In the eighteenth century, the novel was not regarded as a respectable art-form, but in the first quarter in the nineteenth century, its status was assured. It became the classic literary expression of triumphant bourgeois society. In the early years of the nineteenth century, novels were rarely produced in print runs of more than 1,000 or 1,500 copies. By the 1840s, edition of 5,000 copies were more common."
 
