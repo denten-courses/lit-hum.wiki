@@ -53,14 +53,9 @@ Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in
 "The new readers of the nineteenth century were a source of profit, but they were also a source of anxiety and unease for social elites. The 1848 revolutions were partly blamed on the spread of subversive and socialist literature, which reached the urban worker and a new audience in the countryside. In 1858 the British novelist Wilkie Collins coined the phrase 'The Unknown Public' to describe the 'lost literary tribes' of 3 million lower-class readers, 'right out of the pale of literary civilization'."
 
 ****Frankenstein and Industrial Revolution****
+
 "...and expand the suggestion thrown out twenty years ago by Professor Ashton that developments in science and in technology during the eighteenth century were not unrelated and that the Industrial Revolution was also an intellectual movement."
 
 https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAAJ&oi=fnd&pg=PR7&dq=industrial+revolution+and+technology&ots=53cO_tokfL&sig=YJocw4EZyL-b-wOC8CSjyXWcYWo#v=onepage&q=industrial%20revolution%20and%20technology&f=false 
 
-## C. Images of Reading
-
-In this section we will review our texts for passages that explicitly depict 
-scenes of reading, storytelling, translation, adaptation, or interpretation. 
-What can the **primary sources** tell us about the practices and techniques 
-of reading and interpretation?
 
