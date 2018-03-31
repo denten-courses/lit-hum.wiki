@@ -11,11 +11,15 @@ Background Information on Short Stories
 
 >In the United States, the short story, as in Germany, evolved in two strains. On the one hand there appeared the realistic story that sought objectively to deal with seemingly real places, events, or persons. The regionalist stories of the second half of the 19th century (including those by George W. Cable, Bret Harte, Sarah Orne Jewett) are of this kind. On the other hand, there developed the impressionist story, a tale shaped and given meaning by the consciousness and psychological attitudes of the narrator. Predicated upon this element of subjectivity, these stories seem less objective and are less realistic in the outward sense. Of this sort are Poe’s tales in which the hallucinations of a central character or narrator provide the details and facts of the story. Like the narrators in “The Tell-Tale Heart” (1843) and “The Imp of the Perverse” (1845), the narrator of “The Fall of the House of Usher” (1839) so distorts and transforms what he sees that the reader cannot hope to look objectively at the scene. Looking through an intermediary’s eyes, the reader can see only the narrator’s impressions of the scene.
 
+Hansen, Arlen J. "Short Story | Literature." In Encyclopedia Britannica, n.d. Accessed March 30, 2018. https://www.britannica.com/art/short-story#ref51052.
+
 Literary Impressionism and Modernism
 
 Literary impressionism is the late nineteenth- and early twentieth-century movement featuring narratives that paint pictures in readers' minds.
 
 >It is a "highly personal manner of writing in which the author presents characters or scenes or moods as they appear to his individual temperament rather than as they are in actuality."
+
+Gibbs, Beverly Jean. "Impressionism as a Literary Movement." The Modern Language Journal 36, no. 4 (1952): 175-83. http://www.jstor.org/stable/318123.
 
 Modernism began in the late 19th and early 20th centuries, mainly in Europe and North America, and is characterized by a very self-conscious break with traditional ways of writing, motivated by a loss of innocence and a strong disillusionment with tradition.
 
@@ -24,11 +28,17 @@ These gaps and fractures make Modernist texts difficult for readers. Previous wr
 ... Modernism is a revolutionary movement encompassing all of the creative arts that had its roots in the 1890s, a transitional period during which artists and writers sought to liberate themselves from the constraints and polite conventions we associate with Victorianism. Modernism exploded onto the international scene in the aftermath of World War I, a traumatic transcontinental event that physically devastated and psychologically disillusioned the West in an entirely unprecedented way. A wide variety of new and experimental forms and techniques arose in architecture, dance, literature, music, painting, and sculpture.
 As a literary movement, modernism gained prominence during and, especially, just after the First World War; it subsequently flourished in Europe and America throughout the 1920s and 1930. Modernist authors sought to break away from traditions and conventions through experimentation with new literary forms, devices, and styles. Their work reflected the pervasive sense of loss, disillusionment, and even despair in the wake of the Great War, hence their emphasis on historical discontinuity and the alienation of humanity.
 
+"Modernism." Joe Pellegrino. Accessed March 30, 2018. http://jpellegrino.com/teaching/modernism.html.
+
 >Truths long suppressed began to be written and to be published; not only the truths of the muckraker but the truths of individual lives.
+
+Bogan, Louise. "Modernism in American Literature." American Quarterly 2, no. 2 (1950): 99-111. doi:10.2307/3031447.
 
 Literacy Rates of 1890-99
 
 Illiteracy rate was 13.3.
+
+National Assessment of Adult Literacy (NAAL). 120 Years of Literacy. National Center for Education Statistics (NCES), n.d. https://nces.ed.gov/naal/lit_history.asp.
 
 Change in Womanhood in the Late 19th Century
 
@@ -57,6 +67,8 @@ only 10 percent of all American women did not" (Smith-Rosenberg 253).
 The New Woman "had invested college education with [her] dreams of
 autonomy and power," which would lead to "a new identity," "equality
 with men," and "the hope of doing something splendid" (253)"
+
+Cruea, Susan M. Changing Ideals of Womanhood During the Nineteenth-Century Woman Movement. General Studies Writing Faculty Publications, 2005. https://pdfs.semanticscholar.org/78a3/4b180d4d91559fdcb46b44275d52ca387e16.pdf.
 
 ## C. Images of Reading
 
