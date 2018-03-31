@@ -19,10 +19,13 @@ https://www.bl.uk/romantics-and-victorians/articles/print-culture
 
 Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. ``
 
-"Given this demographic situation alone a decline in literacy in the late eighteenth century would seem highly probable. TO that factor must be added the social changes arising from early industrialization which militated strongly against full-time education"(Sanderson 78). 
+"Given this demographic situation alone a decline in literacy in the late eighteenth century would seem highly probable. To that factor must be added the social changes arising from early industrialization which militated strongly against full-time education"(Sanderson 78). 
 
 "The effect of all these changes caused by the new industrialization was to make it even less likely than before that a child of the lower classes would be able to receive such an efficient full-time day education as to make it permanently literate. Given the conjunction of the demographic factors with these new social factors, it seems an inescapable conclusion that there was a decline in literacy during the later eighteenth century and the first and second decades of the nineteenth century" (Sanderson 80). 
  
+https://www.library.illinois.edu/spx/readcult/Blog/Lyons.pdf
+
+"In Britain, where literacy rates were higher, male literacy was about 70 per cent in 1850, and 55 per cent of females could read." 
 ****Who (age, gender, class) reads? ****
 
 "First, from the late 1790s the wages of the handloom-weavers began to deteriorate. They thus had to work longer hours which removed the possibility of a child working for part of the day and attending school for the remainder" (Sanderson 78).
@@ -40,11 +43,16 @@ Hopkins, Eric. "Working Hours and Conditions during the Industrial Revolution: A
 
 "By the 1830s the normal working day in Birmingham in the larger establishments was considered to be 12 hours, less two hours for meals, i.e. a ten hour day; though longer hours might be worked by children in domestic workshops" (Hopkins 55).
 
-**Where and how? **
 
-**What were the practices of reading?**
+****What were the practices of reading?****
 
-**Frankenstein and Industrial Revolution**
+https://www.library.illinois.edu/spx/readcult/Blog/Lyons.pdf
+
+"The new public devoured cheap novels. In the eighteenth century, the novel was not regarded as a respectable art-form, but in the first quarter in the nineteenth century, its status was assured. It became the classic literary expression of triumphant bourgeois society. In the early years of the nineteenth century, novels were rarely produced in print runs of more than 1,000 or 1,500 copies. By the 1840s, edition of 5,000 copies were more common."
+
+"The new readers of the nineteenth century were a source of profit, but they were also a source of anxiety and unease for social elites. The 1848 revolutions were partly blamed on the spread of subversive and socialist literature, which reached the urban worker and a new audience in the countryside. In 1858 the British novelist Wilkie Collins coined the phrase 'The Unknown Public' to describe the 'lost literary tribes' of 3 million lower-class readers, 'right out of the pale of literary civilization'."
+
+****Frankenstein and Industrial Revolution****
 "...and expand the suggestion thrown out twenty years ago by Professor Ashton that developments in science and in technology during the eighteenth century were not unrelated and that the Industrial Revolution was also an intellectual movement."
 
 https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAAJ&oi=fnd&pg=PR7&dq=industrial+revolution+and+technology&ots=53cO_tokfL&sig=YJocw4EZyL-b-wOC8CSjyXWcYWo#v=onepage&q=industrial%20revolution%20and%20technology&f=false 
