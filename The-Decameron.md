@@ -8,8 +8,7 @@ Social Context
 *  Who was reading?(Class,Gender,age)
 
     With an extremely low literacy rate, this meant that only a very select small percentage of the population was learning to read and write. As with most situations in which there is a small group more educated than the rest of the population, these people were those with high income. Most of the population had to deal with the majority of the problems that lied in the middle age which often did not give them the leisure of being able to be taught how to read. This is mainly because this was not the main concern of the "poorer" part of the population as evidenced by the rise of the black plague. The black plague was also labeled "the poor plague" which occurred first in the poorer areas of Europe.(5)
-
- In terms of gender, the percentage of those that are literate were males. An important part of the culture surrounding medieval Europe was the church. The church often incorporated schooling and taught male students Latin grammar. Some of these students went to become a part of the church permanently as Friars or other people. Because of this, these positions required people to know how to read religious texts.(2)
+    In terms of gender, the percentage of those that are literate were males. An important part of the culture surrounding medieval Europe was the church. The church often incorporated schooling and taught male students Latin grammar. Some of these students went to become a part of the church permanently as Friars or other people. Because of this, these positions required people to know how to read religious texts.(2)
 
 *  Practices of reading?
          "there are some very interesting statements tucked into his work, from his earliest days as a writer right to his final output, about how to read, how not to read, and what can be done to help readers."(6)
