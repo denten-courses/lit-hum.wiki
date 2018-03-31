@@ -5,6 +5,16 @@ Quotations:
 <h2>B. Social Context</h2>
 <h3>How many books / manuscripts were published in this period?</h3>
 
+_The Metamorphosis_ was published in 1915, which is relatively modern compared to most other works in this course. 
+
+**History of the Book: Disrupting Society from Tablet to Tablet**
+
+"Historically, there was no clear distinction between the printer, publisher, and bookseller. In the nineteenth century, this changed as publishing roles started to become more specialized. Around the mid 1820’s, booksellers started to create their own associations separate from the printer’s guilds. The publisher was no longer just a position that was passed down the family tree; it was now open to outsiders as well since the
+guilds were no longer in control.
+ A guild is an organized group of people who have joined together because they share the same job or interest2.
+ Publishers no longer needed a background in printing. Instead they needed to be creative, independent, and adventurous entrepreneurs. They now had to be knowledgeable about the market in order to make decisions that fit the demand. Their role was to make decisions about price, paper quality, format, advertising, and distribution. It was also at this time that publishers started to develop their own niches. Karl Baedeker, for instance published guidebooks3. This more specialized way of publishing replaced what came before it and is similar to what we still see today. By disrupting the publishing industry we now have publishers who are experts in their areas." (Pages 93-94)
+
+
 <h3>What were the literacy rates?</h3>
 https://muse.jhu.edu/article/647764
 -The long nineteenth century marks a watershed in the history of reading in Germany. Historians have identified major changes around 1800 that eventually led to mass reading, usually referred to as a "'reading revolution.'"
@@ -18,6 +28,8 @@ believed that illiteracy had been virtually stamped out in Germany"
 
 **The Czech and Slovak Republics: Nation Versus State**
 
+https://books.google.com/books?id=tT1MDwAAQBAJ&printsec=frontcover&dq=The+Czech+and+Slovak+Republics:+Nation+Versus+State&hl=en&sa=X&ved=0ahUKEwiI_ZSnxpXaAhUmtlkKHWlKD3UQ6AEIJzAA#v=onepage&q&f=false
+
 "Czechoslovakia's literacy and urbanization rates were higher than elsewhere in Eastern Europe." (Page 35)
 
 "Czechs saw themselves as ... a competitive part of the continental and global economy as well as a contributor to European culture. Hadn't Kafka been from Prague? Hadn't Mozart loved Prague? Wasn't Prague's Charles University among the oldest seats of learning on the continent?" (Page 36)
@@ -26,5 +38,17 @@ believed that illiteracy had been virtually stamped out in Germany"
 practices of reading?</h3>
 https://books.google.com/books?id=U_6ADAAAQBAJ&pg=PA214&lpg=PA214&dq=20th+century+reading+patterns+in+germany&source=bl&ots=Pr2N0vEzl2&sig=COatIx-zovxLGzp-d7P_91xqX-0&hl=en&sa=X&ved=0ahUKEwio2r-7x5DaAhXphOAKHXYVDV0Q6AEIcTAO#v=onepage&q=20th%20century%20reading%20patterns%20in%20germany&f=false
 "The present chapter will explore this alleged transformation of German society by focusing on the close relations between newspaper-reading and advertising. It will show that the discourse on reading was shaped not only by feelings of decline of the educated bourgeoisie and its cultural authority, but was also part of the wider reaction to processes of commercialization and the attempts to organize and tame the emergence of a new consumer culture in Germany"
+
+
+
+**Spaces of the Ear: Literature, Media, and the Science of Sound, 1870-1930**
+
+https://doi.org/10.7916/D8NP2BMS
+
+"Friedrich Kittler identifies the period around 1870 as “the founding age of
+technological media (Mediengründerzeit).” It was at this historical moment, Kittler argues, that writing’s monopoly as a storage and communication medium came to an end and was superseded by the gramophone, film, and typewriter. Elsewhere, he shows compelling connections between the introduction of modern recording media and new strategies of textual representation." (Page 6)
+
+
+The Metamorphosis was initially published in a German literary magazine entitled "Die Weißen Blätter".
 
 <h2>C. Images of Reading</h2>
