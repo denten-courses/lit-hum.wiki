@@ -2,20 +2,25 @@ Xabier Peralta
 
  What was the literacy rates?
 
-     The literacy rates during this time were extremely low and the ability to read and write was a privilege not to most given to most of the population. By 1330, the percentage of the population that could read was around 5% of the population. (Simikin,Spartacus-educational 2018) In the 1400s, specifically, Italy had a literacy rate of 10 percent.(OurWorldinData)
+     The literacy rates during this time were extremely low and the ability to read and write was a privilege not to most given to most of the population. By 1330, the percentage of the population that could read was around 5% of the population. (Simikin, Spartacus-educational 2018) In the 1400s, specifically, Italy had a literacy rate of 10 percent.(OurWorldinData)
 
     Who was reading?(Class,Gender,age)
 
     With an extremely low literacy rate, this meant that only a very select small percentage of the population was learning to read and write. As with most situations in which there is a small group more educated than the rest of the population, these people were those with high income. Most of the population had to deal with the majority of the problems that lied in the middle age which often did not give them the leisure of being able to be taught how to read. This is mainly because this was not the main concern of the "poorer" part of the population as evidenced by the rise of the black plague. The black plague was also labeled "the poor plague" which occurred first in the poorer areas of Europe.()
 
    In terms of gender, the percentage of those that are literate were males. An important part of the culture surrounding medieval Europe was the church. The church often incorporated schooling and taught male students Latin grammar. Some of these students went to become a part of the church permanently as Friars or other people. Because of this, these positions required people to know how to read religious texts.(2)
+    Practices of reading?
+  
+       
+   
 
    How many manuscripts were produced?
-   The manuscripts that were produced from 
+  Twenty-two manuscripts were produced in the early diffusion of his work(1)
+
 Sources
 1. Marco Cursi. "Authorial Strategies and Manuscript Tradition: Boccaccio and the Decameron’s Early Diffusion." Mediaevalia 34, no. 1 (2013): 87-110. https://muse.jhu.edu/ (accessed March 30, 2018).
 2."Modes of Reading in the Middle Ages." Modes of Reading in the Middle Ages. Accessed March 30, 2018. http://medievalwriting.50megs.com/literacy/reading.htm.
-3.Simkin, John. "Education in the Middle Ages." Spartacus Educational. Accessed March 30, 2018. http://spartacus-educational.com/YALDeducation.htm.
+3.Simkin, John. "Education in the Middle Ages." Spartacus Educational. Accessed March 30, 2018. http://spartacus-educational.com/YALDeducation.htm
 4."Literacy." Our World in Data. Accessed March 31, 2018. https://ourworldindata.org/literacy#measurement-and-estimation-of-historical-literacy-rates.
 5."Medieval Europe." Allempires.com. Accessed March 31, 2018. http://www.allempires.com/article/index.php?q=medievaeurope.
 
