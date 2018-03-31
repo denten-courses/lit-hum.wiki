@@ -3,14 +3,17 @@
 **How many books / manuscripts were published in this period?**
 
 "The king's printer, Francisco de Robles, having secured a ten year's copyright in the work, the privilege of publication was granted on 26th September, 1604, and the book was issued from the press of Juan de la Cuesta, at Madrid, in January, 1605" (47).
+
 _Citation:_ Calvert, Albert Frederick. _The Life of Cervantes: With Numerous Portraits and Reproductions from Early Editions of Don Quixote_. Taunton, Massachusetts: Phoenix Printing Works. 1905.
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
 
 "In the summer of 1604 he [Miguel Cervantes] negotiated the sale of the rights with the publisher and bookseller Francisco de Robles, and it went to the press of Juan de la Cuesta in Madrid. Success was immediate. There were five or six editions (two of them unauthorized) by the end of the year."
+
 _Citation:_ de Cervantes Saavedra, Miguel, Charles Jarvis, and E. C. Riley. 1998. Don Quixote De La Mancha. Oxford: Oxford University Press. 
 https://books.google.com/books?id=IZmVXKHD69MC&printsec=frontcover&dq=don+quixote+publication+methods&hl=en&sa=X&ved=0ahUKEwiKqtvZ-ZHaAhXFs1kKHfgcCLwQ6AEIJzAA#v=onepage&q=don%20quixote%20publication%20methods&f=false
 
 "It is estimated that no fewer than 4,000 copies when into circulation in 1605. Copies of six editions, published in that year, at extant--Madrid, Lisbon, and Valencia each being responsible for two editions within a few months of its first appearance" (47).
+
 _Citation:_ Calvert, Albert Frederick. _The Life of Cervantes: With Numerous Portraits and Reproductions from Early Editions of Don Quixote_. Taunton, Massachusetts: Phoenix Printing Works. 1905.
 https://books.google.com/books?id=2AxfAAAAMAAJ&printsec=frontcover&source=gbs_ViewAPI#v=onepage&q&f=false
 
