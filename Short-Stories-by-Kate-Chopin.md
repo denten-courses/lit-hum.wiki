@@ -11,12 +11,52 @@ Background Information on Short Stories
 
 >In the United States, the short story, as in Germany, evolved in two strains. On the one hand there appeared the realistic story that sought objectively to deal with seemingly real places, events, or persons. The regionalist stories of the second half of the 19th century (including those by George W. Cable, Bret Harte, Sarah Orne Jewett) are of this kind. On the other hand, there developed the impressionist story, a tale shaped and given meaning by the consciousness and psychological attitudes of the narrator. Predicated upon this element of subjectivity, these stories seem less objective and are less realistic in the outward sense. Of this sort are Poe’s tales in which the hallucinations of a central character or narrator provide the details and facts of the story. Like the narrators in “The Tell-Tale Heart” (1843) and “The Imp of the Perverse” (1845), the narrator of “The Fall of the House of Usher” (1839) so distorts and transforms what he sees that the reader cannot hope to look objectively at the scene. Looking through an intermediary’s eyes, the reader can see only the narrator’s impressions of the scene.
 
-Who was reading and how? In this section we will rely on 3-5 **secondary sources** 
-(jStore, Google Books, Butler Library) to create a sense of the social context 
-within which our texts circulated. This query should be driven by questions such 
-as: How many books / manuscripts were published in this period? What were the 
-literacy rates? Who (age, gender, class) reads? Where and how? What were the 
-practices of reading? Excerpt whole passages here with appropriate citations.
+Literary Impressionism and Modernism
+
+Literary impressionism is the late nineteenth- and early twentieth-century movement featuring narratives that paint pictures in readers' minds.
+
+>It is a "highly personal manner of writing in which the author presents characters or scenes or moods as they appear to his individual temperament rather than as they are in actuality."
+
+Modernism began in the late 19th and early 20th centuries, mainly in Europe and North America, and is characterized by a very self-conscious break with traditional ways of writing, motivated by a loss of innocence and a strong disillusionment with tradition.
+
+>Modernism places an emphasis on fragmented forms, discontinuous narratives, and random-seeming collages of different materials. Narration comes through fragmented, internalized, or multiple perspectives or viewpoints.
+These gaps and fractures make Modernist texts difficult for readers. Previous writers filled in all the gaps for readers; they gave readers all the information they needed to understand a text. But Modernist writers are allusive and intertextual; they hint at other meanings, but leave it to the reader to connect the dots and create meaning
+... Modernism is a revolutionary movement encompassing all of the creative arts that had its roots in the 1890s, a transitional period during which artists and writers sought to liberate themselves from the constraints and polite conventions we associate with Victorianism. Modernism exploded onto the international scene in the aftermath of World War I, a traumatic transcontinental event that physically devastated and psychologically disillusioned the West in an entirely unprecedented way. A wide variety of new and experimental forms and techniques arose in architecture, dance, literature, music, painting, and sculpture.
+As a literary movement, modernism gained prominence during and, especially, just after the First World War; it subsequently flourished in Europe and America throughout the 1920s and 1930. Modernist authors sought to break away from traditions and conventions through experimentation with new literary forms, devices, and styles. Their work reflected the pervasive sense of loss, disillusionment, and even despair in the wake of the Great War, hence their emphasis on historical discontinuity and the alienation of humanity.
+
+>Truths long suppressed began to be written and to be published; not only the truths of the muckraker but the truths of individual lives.
+
+Literacy Rates of 1890-99
+
+Illiteracy rate was 13.3.
+
+Change in Womanhood in the Late 19th Century
+
+Traditional roles of women restricted them in homes, but moral superiority, need for workers, and education paved the road for feminism.
+
+>Most popular fiction produced by women in the mid-nineteenth century
+was directed towards advocating social change. The first significant
+woman writer of the time was Catharine Maria Sedgwick, whose third
+novel, Hope Leslie (1842), is "especially indicative of the proto-feminist
+potential inherent in the genre" (Matthews 79). In this work, Sedgwick
+followed "the life of one young woman who, self-mastered, achieved independence
+from circumstances and control over her own life" (Baym 54).
+Much women's fiction was similarly directed toward renouncing the Cult
+of True Womanhood and promoting either Real Womanhood or Public
+Womanhood. Fanny Fern, Harriet Beecher Stowe, Susan Warner, Louisa
+May Alcott, E.D.E.N. Southworth, and Elizabeth Stoddard were all actively
+engaged in producing fiction which sought to initiate social change.
+Stowe and Warner, in particular, produced two of the most socially influential
+novels of the time with Uncle Tom's Cabin (1852) and The Wide, Wide
+World (1851), respectively.
+...Yet the most important trait of the New Woman was her assertion of her right, not just to an education or a job outside the home, but to a career, which met her personal needs and fulfilled her interests.' Rejecting
+marriage and motherhood, she turned to a career for emotional and
+intellectual fulfillment: "From the 1870s through the 1920s, between 40
+and 60 percent of women college graduates did not marry, at a time when
+only 10 percent of all American women did not" (Smith-Rosenberg 253).
+The New Woman "had invested college education with [her] dreams of
+autonomy and power," which would lead to "a new identity," "equality
+with men," and "the hope of doing something splendid" (253)"
 
 ## C. Images of Reading
 
