@@ -74,5 +74,111 @@ and turns brown, I burn my fingers ... it is enough
 to make one shoot oneself! I am more or less ill, and am gradually turn- 
 ing into a dried dragon-fly. 
 
+There is little good I can say about myself. I 
+write not what I want to be writing, and I have not 
+enough energy or solitude to write as you advised me. 
+There are many good subjects jostling in my 
+head and that is all. I am sustained by hopes of 
+the future, and watch the present slip fruitlessly 
+away. 
 
+It is devilishly cold, but the poor birds are already 
+flying to Russia! They are driven by homesickness 
+and love for their native land. If poets knew how 
+many millions of birds fall victims to their longing 
+and love for their homes, how many of them freeze 
+on the way, what agonies they endure on getting home 
+in March and at the beginning of April, they would 
+have sung their praises long ago! . . . Put your- 
+self in the place of a corncrake who does not fly but 
+walks all the way, or of a wild goose who gives him- 
+self up to man to escape being frozen. . . . Life is 
+hard in this world! 
+
+You have seen the Caucasus. I believe you 
+have seen the Georgian Military Road, too. If you 
+have not been there yet, pawn your wives and chil- 
+dren and the Oskolki* and go. I have never in my 
+life seen anything like it. It is not a road, but un- 
+broken poetry, a wonderful, fantastic story written 
+by the Demon in love with Tamara. 
+
+It is not the public that is to blame for our 
+theatres being so wretched. The public is always 
+and everywhere the same: intelligent and stupid, 
+sympathetic and pitiless according to mood. It has 
+always been a flock which needs good shepherds and 
+dogs, and it has always gone in the direction in which 
+the shepherds and the dogs drove it. You are in- 
+dignant that it laughs at flat witticisms and applauds 
+sounding phrases ; but then the very same stupid pub- 
+lic fills the house to hear "Othello," and, listening to 
+the opera "Evgeny Onyegin," weeps when Tatyana 
+writes her letter. 
+
+You and I are fond of ordinary 
+people; but other people are fond of us because they 
+think we are not ordinary. Me, for instance, they 
+invite everywhere and regale me with food and drink 
+like a general at a wedding. My sister is indignant 
+that people on all sides invite her simply because 
+she is a writer's sister. No one wants to love the 
+ordinary people in us. 
+
+ I bought Dostoevsky in your shop and am 
+now reading him. It is fine, but very long and in- 
+discreet. It is over-pretentious. 
+
+ Among other things I am reading Gontcha- 
+rov and wondering. I wonder how I could have 
+considered Gontcharov a first-rate writer. His 
+"Oblomov" is not really good. Oblomov himself is 
+exaggerated and is not so striking as to make it 
+worth while to write a whole book about him. A 
+flabby sluggard like so many, a commonplace, petty 
+caricature without any complexity in it: to raise this 
+person to the rank of a social type is to make too 
+much of him.
+
+I have not enough passion; add 
+to that this sort of lunacy: for the last two years I 
+have for no reason at all ceased to care about seeing 
+my work in print, have become indifferent to re- 
+views, to literary conversations, to gossip, to success 
+and failure, to good pay in short, I have gone down- 
+right silly. There is a sort of stagnation in my soul. 
+I explain it by the stagnation in my personal life. I 
+am not disappointed, I am not tired, I am not de- 
+pressed, but simply everything has suddenly become 
+less interesting. I must do something to rouse my- 
+self. 
+
+Did you really not like the "Kreutzer Sonata" ? I 
+don't say it is a work of genius for all time, of that I 
+am no judge; but to my thinking, among the mass of 
+all that is written now, here and abroad, one scarcely 
+could find anything else as powerful both in the 
+gravity of its conception and the beauty of its execu- 
+tion. To say nothing of its artistic merits, which in 
+places are striking, one must be grateful to the novel, 
+if only because it is keenly stimulating to thought. 
+As one reads it, one can scarcely refrain from crying 
+out: "That's true," or "That's absurd." It is true 
+it has some very annoying defects. Apart from all 
+those you enumerate, it has one for which one can- 
+not readily forgive the author that is, the audacity 
+with which Tolstoy holds forth about what he doesn't 
+know and is too obstinate to care to understand. 
+Thus his statements about syphilis, foundling hos- 
+pitals, the aversion of women for the sexual relation, 
+and so on, are not merely open to dispute, but show 
+him up as an ignoramus who has not, in the course 
+of his long life, taken the trouble to read two or three 
+books written by specialists. But yet these defects 
+fly away like feathers in the wind; one simply does 
+not notice them in face of the real worth of the story, 
+or, if one notices them, it is only with a little vexa- 
+tion that the story has not escaped the fate of all the 
+works of man, all imperfect and never free from 
+blemish. 
 
