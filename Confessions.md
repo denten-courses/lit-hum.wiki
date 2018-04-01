@@ -1,0 +1,5 @@
+http://www.jstor.org/stable/3154237?seq=7#page_scan_tab_contents
+
+Lubbock); but it has not really entered into our "literatures" and is .not read from the purely literary motive. Despite all this, it is published and republished, is translated and retranslated, and remains one of the most widely circulated and one of the most widely read of books. The popularity of the Confessions, in other words, is independent alike of extraneous recommendation and inherent form; it is due to its contents al
+
+We regret that we are without the materials for tracing the circula tion of the Confessions in English. It appears to have been four times turned into English, in whole or in part, during the seventeenth century. The first of these versions was published in 1624, with the title, The Con fession of the Incomparable Doctor, S. Augustine, translated into English: Together with a Large Preface, which it will much import to be read over first; that so the book itself may both profit and please the re
