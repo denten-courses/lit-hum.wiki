@@ -182,3 +182,27 @@ tion that the story has not escaped the fate of all the
 works of man, all imperfect and never free from 
 blemish. 
 
+There have been disturbances among the students 
+on a giand scale here. It began with the Petrovsky 
+Academy, where the authorities forbade the students 
+to take young ladies to their rooms, suspecting the 
+ladies of politics as well as of prostitution. From 
+the Academy it spread to the University, where now 
+the students, surrounded by fully armed and mounted 
+Hectors and Achilleses with lances, make the follow- 
+ing demands: 
+1. Complete autonomy for the universities. 
+2. Complete freedom of teaching. 
+3. Free right of entrance to the university without 
+distinction of religious denomination, nationality, 
+sex, and social position. 
+4. Right of entrance to the university for the Jews 
+without restriction, and equal rights for them with 
+the other students. 
+5. Freedom of meeting and recognition of the 
+students' associations. 
+6. The establishment of a university and students' 
+tribunal. 
+7. The abolition of the police duties of the in- 
+spectors. 
+8. Lowering of the fees for instruction. 
