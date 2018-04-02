@@ -14,7 +14,7 @@
 | ~1350       | [[The Decameron]] by Giovanni Boccaccio    | @xperalta    @yk2760                   |
 | 1532        | [[Gargantua and Pantagruel]],  Rabelais    | @SolomonFountain                |
 | 1605        | [[Don Quixote]] by Miguel de Cervantes     | @michellechan98,  @libernicole  |
-| 1606        |  Shakespeare's [[Macbeth]]                 | @doria-chen                     |   
+| 1606        |  Shakespeare's [[Macbeth]]                 | @doria-chen, @SrivatsavPyda99   |   
 | 1759        |  Voltaire, [[Candide]]                     | @aaron-kranzler                 |
 | 1818        | [[Frankenstein]]                           |  @samanthazinman, @J-Flow                               |
 | 1845        | [[Wuthering Heights]], Emily Brontë        | @e-epstein                                |
