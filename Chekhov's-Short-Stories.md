@@ -1,3 +1,14 @@
+**Russian Literacy**
+"statistics reveal that approximately 60 percent of the population was illiterate in 1917, more than in mid-eighteenth century England"
+"the extent of literacy in Russia at the turn of the century was low by any measure--only slightly over 20 percent of the total population."
+"Not surprisingly, literacy was consistently higher among men than women; the census of 1897 found that although 21.1 percent of the total population was literate in that year, 29.3 percent of Russian men but only 13.1 percent of the women could read and write." 
+"The 1897 census found that over-all urban literacy in the Empire was 45.3 percent, or more than double the national average."
+"In Russia, the spread of literacy contributed to the enormous popularity of such linguistically undemanding writers as Jack London (in translation) or Maxim Gorky, whose writings were published in greater quantities than all previous Russian writers including Tolstoy. Such works are indicative of the mass culture that was rapidly forming in the cities and which in turn was opposed by the elegant and at times effete literary journals that set themselves consciously against the popular tastes."
+ 
+(http://www.jstor.org.ezproxy.cul.columbia.edu/stable/41044408?pq-origsite=summon&seq=4#page_scan_tab_contents)
+
+
+**Chekhov's Letters**
 On the one hand, there is physical weakness, nervousness, early sexual maturity, passionate desire to live and find the truth, dreams of work which, like the Steppe, have no boundaries; edgy analysis and lack of knowledge combined with the irrepressible flight of thought; and on the other hand - endlessly flat land, severe climate, a grey and severe nation with its hard and cold history, the Tatar yoke, bureaucracy, poverty, ignorance, rainy capitals, Slavic apathy, and so forth . . . Russian life beats the soul out of the Russian ... In Western Europe people die because their space is cramped and suffocating. In Russia they die because the space is an endless expanse.
 (Letters, vol. n, p. 190)4
 
