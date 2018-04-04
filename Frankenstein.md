@@ -58,4 +58,51 @@ Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in
 
 https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAAJ&oi=fnd&pg=PR7&dq=industrial+revolution+and+technology&ots=53cO_tokfL&sig=YJocw4EZyL-b-wOC8CSjyXWcYWo#v=onepage&q=industrial%20revolution%20and%20technology&f=false 
 
+## C. Images of Reading
+
+"My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and with them increased..." (2) 
+
+"I often worked harder than the common sailors during the day, and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventure might derive the greatest practical advantage." (3)
+
+"...I am self-educated: for the first fourteen years of my life I ran wild on a common, and read nothing but our uncle Thomas's books of voyages. At that age I became acquainted with the celebrated poets of our country; but it was only when it had ceased to be in my power to derive its most important benefits from such a conviction, that I perceived the necessity of becoming acquainted with more languages than that of my native country." (4)
+
+"One man's life or death were but a small price to pay for the acquirement of the knowledge which I sought for the dominion I should acquire and transmit over the elemental foes of our race." (11)
+
+"You seek for knowledge and wisdom, as I once did, and I ardently hope that the gratification of your wishes may not be a serpent to sting you, as mine has been." (page 13)
+
+"I was capable of more intense application, and was more deeply smitten with the thirst for knowledge." (18)
+
+"He was deeply read in books of chivalry and romance. He composed heroic songs, and began to write many a tale of enchantment and knightly adventure. He tried to make us act plays and to enter into masquerades, in which the characters were drawn from the heroes of Roncesvalles, of the Round Table of Kinda Arthur, and the chivalrous train who shed their blood to redeem the holy sepuchlre from the hands of the infidels." (19)
+
+"I chanced to find a volume of the works of Cornelius Agrippa. I opened it with apathy; the theory which he attempts to demonstrate, and the wonderful facts which he relates soon changed this feeling into enthusiasm." (20)
+
+"I read and studied the wild fancies of these writers with delight; they appeared to me treasures known to few besides myself." (21)
+
+"It may appear strange that such should arise in the eighteenth century, but while I followed the routine education of schools in Geneva, I was, to a great degree, self-taught with regard to my favorite studies." (21)
+
+"Henry deeply felt the misfortune of being debarred from a liberal education." (25)
+
+"I ardently desired the acquisition of knowledge." (25)
+
+"Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow." (31)
+
+"...but your father and cousin would be very happy if they received a letter from you in your own handwriting." (39)
+
+"...and very often, in imitation of the Persian and Arabic writers, he invented tales of wonderful fancy and passion. At other times, he repeated my favorite poems, or drew me out into arguments, which he supported with great ingenuity." (45)
+
+"...but as there was little to do in the frosty season, he read to the old man and Agatha." (79)
+
+"...but this book developed new and mightier scenes of action. I read of men concerned in public affairs, governing or massacring their species. I felt the greatest ardor for virtue rise within me, and abhorrence for vice, as far as I understood the signification of those terms, relative as they were, I applied them, to pleasure and pain alone." (92)
+
+""But Paradise Lost excited different and far deeper emotions. I read it, as I had read the other volumes which had fallen into my hands, as a true history. It moved every feeling of wonder and awe.." (92)
+
+"Increase of knowledge only discovered to me more clearly what a wretched outcast I was." (93)
+
+"Pardon this gush of sorrow; these ineffectual words are but a slight tribute to the unexampled worth of Henry, but they soothe my heart, overflowing with the anguish which his remembrance creates, I will proceed with my tale." (114)
+
+"Seek happiness in tranquility, and avoid ambition, even if it be only the apparently innocent one of distinguishing yourself in science and discoveries. Yet why do I say this? I have been blasted in these hopes, yet another may succeed." (162)
+
+
+
+
 
