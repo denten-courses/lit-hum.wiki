@@ -21,6 +21,7 @@ https://muse.jhu.edu/article/647764
 -"Simultaneously, the general rate of literacy rose rapidly from 25 percent in 1800 to 75 percent in 1870, and to 90 percent by 1900."
 
 http://www.nber.org/chapters/c7434.pdf
+
 "From 1901 through 1912, it ranged from 0.01 to 0.05 percent.
 In Wiirttemberg, the illiteracy rate in this period was never above 0.07 percent,
 and it generally ranged between zero and 0.03 percent. After 1912, it was generally
@@ -36,7 +37,9 @@ https://books.google.com/books?id=tT1MDwAAQBAJ&printsec=frontcover&dq=The+Czech+
  
 <h3>Who (age, gender, class) reads? Where and how? What were the 
 practices of reading?</h3>
+
 https://books.google.com/books?id=U_6ADAAAQBAJ&pg=PA214&lpg=PA214&dq=20th+century+reading+patterns+in+germany&source=bl&ots=Pr2N0vEzl2&sig=COatIx-zovxLGzp-d7P_91xqX-0&hl=en&sa=X&ved=0ahUKEwio2r-7x5DaAhXphOAKHXYVDV0Q6AEIcTAO#v=onepage&q=20th%20century%20reading%20patterns%20in%20germany&f=false
+
 "The present chapter will explore this alleged transformation of German society by focusing on the close relations between newspaper-reading and advertising. It will show that the discourse on reading was shaped not only by feelings of decline of the educated bourgeoisie and its cultural authority, but was also part of the wider reaction to processes of commercialization and the attempts to organize and tame the emergence of a new consumer culture in Germany"
 
 
