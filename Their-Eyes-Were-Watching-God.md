@@ -1,5 +1,5 @@
 Jaron Faulds and Tai Bibbs
-
+------------------------------------------------------------------------------------------------------------------
 Social Context
 
 Published September 18, 1937
@@ -10,7 +10,7 @@ KKK,
 Segregation,
 Gender Roles,
 Women’s rights (Lack of power)
-------------------------------------------------------------------------------------------------------------------
+
 **How many books / manuscripts were published in this period?
 
 
@@ -38,4 +38,3 @@ Most people could read during this time. Hurston's target audience was African A
 Eatonville, Florida
 
 **What were the practices of reading?
-
