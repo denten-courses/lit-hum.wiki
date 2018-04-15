@@ -10,5 +10,4 @@ Racial Tension (Jim Crow Laws)
 KKK
 Segregation
 Gender Roles
-Women’s rights (lack of)
-Lack of power
+Women’s rights (Lack of power)
