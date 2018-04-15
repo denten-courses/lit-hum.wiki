@@ -68,6 +68,7 @@ Marzolph, Ulrich, “Arabian Nights”, in _Encyclopaedia of Islam_, vol. 3, ed.
 >Manuscripts of the Nights pre-dating Galland's translation. The oldest preserved text of the Nights is contained in a three-volume Arabic manuscript, known as the Galland MS (BNF, arabe 3609–11). According to numismatic evidence—mention of the coin ashrafī, first issued by al-Malik al-Ashraf Barsbāy in 829/1426—the manuscript has been dated to the middle of the ninth/fifteenth century (Grotzfeld, Age). It was acquired and used by Galland for the first part of his translation. The manuscript is incomplete and contains only the beginning of the Nights up to Night 282, breaking off in the middle of the tale of Qamar al-Zamān and Budūr.
 
 Use "High Culture and Popular Culture in Medieval Islam," by Boaz Shoshan. It's a very good source. That should be enough sources. PDF dowloaded off JSTOR.
+
 **C. Images of Reading/Storytelling**
 
 See frame story for the initial set-up of the story-within-a-story narrative:
