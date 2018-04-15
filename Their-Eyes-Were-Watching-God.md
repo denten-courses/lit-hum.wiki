@@ -1,7 +1,5 @@
 Jaron Faulds and Tai Bibbs
 
-[https://nces.ed.gov/naal/lit_history.asp](https://nces.ed.gov/naal/lit_history.asp)
-
 Social Context
 
 Published September 18, 1937
@@ -12,3 +10,32 @@ KKK,
 Segregation,
 Gender Roles,
 Women’s rights (Lack of power)
+------------------------------------------------------------------------------------------------------------------
+**How many books / manuscripts were published in this period?
+
+
+**What were the literacy rates?
+
+[https://nces.ed.gov/naal/lit_history.asp](https://nces.ed.gov/naal/lit_history.asp)
+
+2.9% of Americans were illiterate in 1940,
+11.5% of African Americans were illiterate in 1940
+
+**Who (age, gender, class) reads?**
+
+Only 2.9% of Americans were illiterate in 1940,
+11.5% of African Americans were illiterate in 1940,
+
+Most people could read during this time. Hurston's target audience was African Americans and (more specifically) African American women. 
+
+“The common critical portrait of Zora Neale Hurston is that of a romantic elitist separated from the day-to-day life of most of her black contemporaries. In the context of this picture, Their Eyes Were Watching God provides an emblem of Hurston's withdrawal from political concerns in favor of personal relationships. Originating in Hurston's abrasive personality and in the first readings of her work, this view has become the premise supporting-and reinforced by-sexist assumptions concerning Janie, her heroine of Their Eyes Were Watching God. These assumptions obscure Janie's role as the heroine of a successful quest and reinforce the distortion of Hurston's view of the black artist's relationship to his or her community”
+
+[http://www.jstor.org/stable/pdf/2904333.pdf?refreqid=excelsior%3Aaf2762cb13e54db817b26d277d896c22](http://www.jstor.org/stable/pdf/2904333.pdf?refreqid=excelsior%3Aaf2762cb13e54db817b26d277d896c22) 
+
+
+**Where and how? 
+
+Eatonville, Florida
+
+**What were the practices of reading?
+
