@@ -5,6 +5,7 @@ Jaron Faulds and Tai Bibbs
 Social Context
 
 Published September 18, 1937
+
 Takes place late 1800s early 1900s
 Racial Tension (Jim Crow Laws)
 KKK
