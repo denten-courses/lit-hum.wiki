@@ -39,3 +39,14 @@ leisure."
         -https://www.bl.uk/romantics-and-victorians/articles/victorian-readers
         -https://www.bl.uk/romantics-and-victorians/articles/print-culture
         -https://www.bl.uk/romantics-and-victorians/articles/street-literature
+
+**Images of reading**
+The most important scenes to which books are central take place towards the end of the novel, when the young Catherine teaches Hareton how to read. Literacy is clearly a civilizing marker, as the characters who can read are consistently portrayed as more socially acceptable - and more human - than those who cannot or do not. Reading allows for refinement, for better communication, and for a better connection with one's own emotions.
+* Chapter 21: Hareton can't read
+* * Heathcliff on Hareton: "I've taught him to scorn everything extra-animal as silly and weak" (210) - including books (implied b/c this is right before the scene where Catherine discovers Hareton's illiteracy)
+* * Hareton, after being mocked by Linton, on reading: "'Why, where the devil is the use on 't?'" (212)
+* once Catherine's books are taken away from her, she becomes miserable: chapter 31: "'I was always reading, when I had [books],' said Catherine, 'and Mr. Heathcliff never reads; so he took it into his head to destroy my book. I have not had a glimpse of one, for weeks...But I've most of them written on my brain and printed in my heart, and you cannot deprive me of those!'" (287)
+* Zillah on education: "'And what will all her learning and her daintiness do for her, now? She's as poor as you or I -- poorer...'" (chapter 30, p282)
+* Hareton and Catherine eventually bond over books
+* in the end, Hareton transforms from a dirty, uncared-for wretch to a "respectably dressed" young man -- all because of Catherine's care and their mutual love, which grew over books
+* * one of the takeaways from this novel is the importance of education -- not as a matter of advancing in social class, though that's certainly a part of it, but as something which can help people become their best selves
