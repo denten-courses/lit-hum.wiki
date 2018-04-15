@@ -11,10 +11,10 @@ Segregation,
 Gender Roles,
 Women’s rights (Lack of power)
 
-**How many books / manuscripts were published in this period?
+**How many books / manuscripts were published in this period?**
 
 
-**What were the literacy rates?
+**What were the literacy rates?**
 
 [https://nces.ed.gov/naal/lit_history.asp](https://nces.ed.gov/naal/lit_history.asp)
 
@@ -33,8 +33,8 @@ Most people could read during this time. Hurston's target audience was African A
 [http://www.jstor.org/stable/pdf/2904333.pdf?refreqid=excelsior%3Aaf2762cb13e54db817b26d277d896c22](http://www.jstor.org/stable/pdf/2904333.pdf?refreqid=excelsior%3Aaf2762cb13e54db817b26d277d896c22) 
 
 
-**Where and how? 
+**Where and how?** 
 
 Eatonville, Florida
 
-**What were the practices of reading?
+**What were the practices of reading?**
