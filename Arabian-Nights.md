@@ -71,6 +71,8 @@ Use "High Culture and Popular Culture in Medieval Islam," by Boaz Shoshan. It's 
 
 **C. Images of Reading/Storytelling**
 
+It is hard to pin down images of reading taking place in the 1001/101 nights tales, because it is very much an oral tradition. Instead, I'll examine images of frame stories and storytelling, giving a few samples of how stories are introduced or framed. I will also look at for whom certain stories are told. 
+
 See frame story for the initial set-up of the story-within-a-story narrative:
 
 >"The vizier went down, repeated the king's message to his daughter, and said, 'May God not deprive me of you.' She was very happy and, after preparing herself and packing what she needed, went to her younger sister, Dinarzad, and said, 'Sister, listen well to what I am telling you. When I go to the king, I will send for you, and when you come and see that the king has finished with me, say, '"Sister, if you are not sleepy, tell us a story."' Then I will begin to tell a story, and it will cause the king to stop his practice, save myself, and deliver the people.' Dinarzad replied, 'Very well...'
