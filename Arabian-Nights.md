@@ -1,6 +1,6 @@
 **A. Synthesis**
 
-**B. Social Context**
+**B. Social Context** (clean up this section)
 
 (My observations): When we study these folk tales, we should remember that they were not compiled in this collective format until the early eighteenth century, when both British and French Orientalist scholars finished their first translations. Also, these stories were heavily sanitized in translation, though we are now fortunate to have texts closer to the originals. While this intended synthesis is not a study of European disfigurement of the _Arabian Nights_, an analysis of Orientalist representations of the tales' settings and peoples (all the way from North Africa to India) would be quite interesting. 
 
