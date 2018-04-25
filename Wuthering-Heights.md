@@ -2,7 +2,8 @@
 * _Wuthering Heights_ was her only novel; she died the year after she wrote it, at 30 years old
 * published under the pen name Ellis Bell
 * sisters (Agnes Bronte and Charlotte Bronte) were also authors
-* "Wuthering Heights" was originally published in 1847; an edition edited by her sister Charlotte was released in 1850
+
+>"Wuthering Heights" was originally published in 1847; an edition edited by her sister Charlotte was released in 1850
 
 **Social context**
 * highly controversial when first published because it defies Victorian norms
