@@ -1,6 +1,7 @@
+# Frankenstein
 
-***
-Frankenstien 
+## Synthesis
+
 ## B. Social Context
 
 Frankenstien was written in 1817 in London, England and first published in 1818. 
