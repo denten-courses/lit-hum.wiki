@@ -21,7 +21,8 @@ Nonetheless, while different, “Frankenstein” was admired by critiques. The B
 During the eighteenth century cheap novels were becoming very popular, which helped lead to "Frankenstein's" success. At the beginning of the nineteenth century, novels were barely made in more than 1,000 or 1,500 copies. Yet, by the 1840s, 5,000 copies of novels was becoming more common. This increase in reading is also seen in the novel as in the passage, “I [Victor Frankenstein] was passionately fond of reading. These volumes were my study day and night.” (2).  This fluctuation of printed novels allowed ‘Frankenstein” to be more accessible to the public and grow in popularity. 
 
 
-## B. Social Context
+
+Notes:
 
 Frankenstien was written in 1817 in London, England and first published in 1818. 
 
