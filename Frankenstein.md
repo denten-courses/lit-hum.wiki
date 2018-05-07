@@ -1,5 +1,7 @@
 # Synthesis
 
+# Literacy Rate and Economy
+
 By the time Mary Shelley completed her historic novel Frankenstein in 1817, the industrial revolution was fully under way. It was in this environment of rapid technological and economic development that not only the novel itself was forged, full of anxiety about man’s relationship with scientific progress, but its reception as well.  At the beginning of the 19th century, wages were rising and a burgeoning middle class was emerging. The reading culture and social context surrounding Frankenstein is one that would not look terribly unfamiliar to a modern observer.
 
 However, there was still a long way to go before contemporary novels would become a product that everyone could enjoy. 500 copies of the first edition of Shelley’s novel were sold by the printer Lackington & Co at ten shillings and six pence apiece – several days wages for an average laborer at the time, making a book like Frankenstein a luxury to which most of the working class would not have had access. It is no accident that when Shelley writes of the poor family that Frankenstein observes the reader is told that they only possess one book, and only read when there is no work to be done.
@@ -8,9 +10,15 @@ In addition, even by 1820 literacy rates in Great Britain were only 53%, with me
 
 In fact, it was not the printed version of Shelley’s book that made her famous, but an 1823 theatrical adaptation by Richard Peake. It was this much more accessible format that truly put her on the map. “But lo and behold! I found myself famous,” Shelley wrote in a letter, “Frankenstein had prodigious success as a drama, and was about to be repeated, for the twenty-third night, at the English Opera House.” As a result of the success of the play, Shelley’s father, the political philosopher William Godwin, decided to have a new edition of the book published.
 
-The new culture of reading
+# Reception and Practices of Reading
 
-Reception
+“Frankenstein” was first published in January 1st 1818 in London. During this time period, popular writing genres were gothic, romanticism, drama and plays. This is also depicted in the novel. Henry Clerval, Victor Frankenstein’s best friend, was “deeply read in books of chivalry and romance (19). Additionally, “he [Henry Clerval] tried to make us [Frankenstein and his siblings] act plays…” (19). However, “Frankenstein” can’t be characterized into any of these genres. While “Frankenstein” has gothic elements in it including an emphasis on nature and horror, it does not fit into the gothic genre. Gothic revolves around sinister and evil plots, while “Frankenstein” focuses more on imagination and experimentation with technology.  Another uncommon aspect about “Frankenstein” is that it is written by a female, something almost unheard of during this time period where the male literacy rate was 70 per cent and the female literacy rate was only 55 per cent. 
+
+ Thus, “Frankenstein” was unlike anything anyone had ever seen before. The Bell’s Court and Fashionable Magazine in March of 1818 referred to it as a “very bold fiction” and The Gentleman’s Magazine in April 1818 called it “the production of no ordinary writer”.  People were shocked that a female wrote it and The London Literary Gazette wrote in November 1831 that “Frankenstein” is “certainly one of the most original works that ever proceeded from a female pen.” “Frankenstein” is so original that it is even claimed to have formed it’s own genre. Brian Aldiss wrote in “Billion Year Spree” that “Frankenstein” is the, “first seminal work to which the label science fiction can be logically attached.”
+
+Nonetheless, while different, “Frankenstein” was admired by critiques. The Blackwood Edinburg 2 Magazine wrote in March 1818, “Upon the whole, the work impresses us with a high idea of the author's original genius and happy power of expression.” And The Bell’s Court and Fashionable Magazine in March of 1818 wrote,” …its originality, excellence of language, and peculiar interest, is likely to be very popular.”
+
+During the eighteenth century cheap novels were becoming very popular, which helped lead to "Frankenstein's" success. At the beginning of the nineteenth century, novels were barely made in more than 1,000 or 1,500 copies. Yet, by the 1840s, 5,000 copies of novels was becoming more common. This increase in reading is also seen in the novel as in the passage, “I [Victor Frankenstein] was passionately fond of reading. These volumes were my study day and night.” (2).  This fluctuation of printed novels allowed ‘Frankenstein” to be more accessible to the public. 
 
 
 ## B. Social Context
