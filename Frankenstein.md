@@ -1,4 +1,4 @@
-## Synthesis
+## A. Synthesis
 
 ### Literacy Rate and Economy
 
