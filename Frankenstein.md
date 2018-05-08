@@ -2,7 +2,7 @@
 
 ### Literacy Rate and Economy
 
-By the time Mary Shelley completed her historic novel Frankenstein in 1817, the industrial revolution was fully under way. It was in this environment of rapid technological and economic development that not only the novel itself was forged, full of anxiety about man’s relationship with scientific progress, but its reception as well.  At the beginning of the 19th century, wages were rising and a burgeoning middle class was emerging. The reading culture and social context surrounding Frankenstein is one that would not look terribly unfamiliar to a modern observer.
+By the time Mary Shelley completed her historic novel Frankenstein in 1817, the industrial revolution was fully under way. It was in this environment of rapid technological and economic development that not only the novel itself was forged, full of anxiety about man’s relationship with scientific progress, but its reception as well.  At the beginning of the 19th century, wages were rising and a burgeoning middle class was emerging. The reading culture and social context surrounding Frankenstein is one that would not look terribly unfamiliar to a modern observer.<sup>[1](#footnote1)</sup>
 
 However, there was still a long way to go before contemporary novels would become a product that everyone could enjoy. 500 copies of the first edition of Shelley’s novel were sold by the printer Lackington & Co at ten shillings and six pence apiece – several days wages for an average laborer at the time, making a book like Frankenstein a luxury to which most of the working class would not have had access. It is no accident that when Shelley writes of the poor family that Frankenstein observes the reader is told that they only possess one book, and only read when there is no work to be done.
  
@@ -122,6 +122,10 @@ https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAA
 "Pardon this gush of sorrow; these ineffectual words are but a slight tribute to the unexampled worth of Henry, but they soothe my heart, overflowing with the anguish which his remembrance creates, I will proceed with my tale." (114)
 
 "Seek happiness in tranquility, and avoid ambition, even if it be only the apparently innocent one of distinguishing yourself in science and discoveries. Yet why do I say this? I have been blasted in these hopes, yet another may succeed." (162)
+
+### Footnotes
+
+<a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
 
 
 
