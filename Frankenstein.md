@@ -81,7 +81,7 @@ https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAA
 
 ### C. Images of Reading
 
-"My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and with them increased..." (2) 
+> "My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and with them increased..." (2) 
 
 "I often worked harder than the common sailors during the day, and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventure might derive the greatest practical advantage." (3)
 
