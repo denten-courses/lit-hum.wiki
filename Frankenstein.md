@@ -10,7 +10,7 @@ In addition, even by 1820 literacy rates in Great Britain were only 53%, with me
 
 In fact, it was not the printed version of Shelley’s book that made her famous, but an 1823 theatrical adaptation by Richard Peake. It was this much more accessible format that truly put her on the map. “But lo and behold! I found myself famous,” Shelley wrote in a letter, “Frankenstein had prodigious success as a drama, and was about to be repeated, for the twenty-third night, at the English Opera House.” As a result of the success of the play, Shelley’s father, the political philosopher William Godwin, decided to have a new edition of the book published.
 
-# Reception and Practices of Reading
+### Reception and Practices of Reading
 
 “Frankenstein” was first published on January 1st 1818 in London. During this time period, popular writing genres were gothic, romanticism, drama and plays. This is also depicted in the novel. Henry Clerval, Victor Frankenstein’s best friend, was “deeply read in books of chivalry and romance (19). Additionally, “he [Henry Clerval] tried to make us [Frankenstein and his siblings] act plays…” (19). However, “Frankenstein” can’t be characterized into any of these genres. While “Frankenstein” has gothic elements in it including an emphasis on nature and horror, it does not fit into the gothic genre. Gothic revolves around sinister and evil plots, while “Frankenstein” focuses more on imagination and experimentation with technology.  Another uncommon aspect about “Frankenstein” is that it is written by a female, something almost unheard of during this time period where the male literacy rate was 70 per cent and the female literacy rate was only 55 per cent. 
 
@@ -79,7 +79,7 @@ Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in
 
 https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAAJ&oi=fnd&pg=PR7&dq=industrial+revolution+and+technology&ots=53cO_tokfL&sig=YJocw4EZyL-b-wOC8CSjyXWcYWo#v=onepage&q=industrial%20revolution%20and%20technology&f=false 
 
-## C. Images of Reading
+### C. Images of Reading
 
 "My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and with them increased..." (2) 
 
