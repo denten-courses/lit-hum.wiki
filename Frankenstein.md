@@ -14,11 +14,11 @@ In fact, it was not the printed version of Shelley’s book that made her famous
 
 “Frankenstein” was first published on January 1st 1818 in London. During this time period, popular writing genres were gothic, romanticism, drama and plays. This is also depicted in the novel. Henry Clerval, Victor Frankenstein’s best friend, was “deeply read in books of chivalry and romance (19). Additionally, “he [Henry Clerval] tried to make us [Frankenstein and his siblings] act plays…” (19). However, “Frankenstein” can’t be characterized into any of these genres. While “Frankenstein” has gothic elements in it including an emphasis on nature and horror, it does not fit into the gothic genre. Gothic revolves around sinister and evil plots, while “Frankenstein” focuses more on imagination and experimentation with technology.  Another uncommon aspect about “Frankenstein” is that it is written by a female, something almost unheard of during this time period where the male literacy rate was 70 percent and the female literacy rate was only 55 percent. <sup>[2](#footnote1)</sup>
 
- Thus, “Frankenstein” was unlike anything anyone had ever seen before. The Bell’s Court and Fashionable Magazine in March of 1818 referred to it as a “very bold fiction” <sup>[3](#footnote1)</sup>  and The Gentleman’s Magazine in April 1818 called it “the production of no ordinary writer” <sup>[4](#footnote1)</sup> .  People were shocked that a female wrote it and The London Literary Gazette wrote in November 1831 that “Frankenstein” is “certainly one of the most original works that ever proceeded from a female pen.” “Frankenstein” is so original that it is even claimed to have formed it’s own genre. Brian Aldiss wrote in “Billion Year Spree” that “Frankenstein” is the, “first seminal work to which the label science fiction can be logically attached.”
+ Thus, “Frankenstein” was unlike anything anyone had ever seen before. The Bell’s Court and Fashionable Magazine in March of 1818 referred to it as a “very bold fiction” <sup>[3](#footnote1)</sup>  and The Gentleman’s Magazine in April 1818 called it “the production of no ordinary writer” <sup>[4](#footnote1)</sup> .  People were shocked that a female wrote it and The London Literary Gazette wrote in November 1831 that “Frankenstein” is “certainly one of the most original works that ever proceeded from a female pen.” <sup>[5](#footnote1)</sup> “Frankenstein” is so original that it is even claimed to have formed it’s own genre. Brian Aldiss wrote in “Billion Year Spree” that “Frankenstein” is the, “first seminal work to which the label science fiction can be logically attached.” <sup>[6](#footnote1)</sup> 
 
-Nonetheless, while different, “Frankenstein” was admired. The Blackwood Edinburg 2 Magazine wrote in March 1818, “Upon the whole, the work impresses us with a high idea of the author's original genius and happy power of expression.” And The Bell’s Court and Fashionable Magazine in March of 1818 wrote,” …its originality, excellence of language, and peculiar interest, is likely to be very popular.”
+Nonetheless, while different, “Frankenstein” was admired. The Blackwood Edinburg 2 Magazine wrote in March 1818, “Upon the whole, the work impresses us with a high idea of the author's original genius and happy power of expression.” <sup>[7](#footnote1)</sup>  And The Bell’s Court and Fashionable Magazine in March of 1818 wrote,” …its originality, excellence of language, and peculiar interest, is likely to be very popular.” <sup>[8](#footnote1)</sup>
 
-During the eighteenth century cheap novels were becoming very popular, which helped lead to "Frankenstein's" success. At the beginning of the nineteenth century, novels were barely made in more than 1,000 or 1,500 copies. Yet, by the 1840s, 5,000 copies of novels was becoming more common. This increase in reading is also seen in the novel as in the passage, “I [Victor Frankenstein] was passionately fond of reading. These volumes were my study day and night.” (2).  This fluctuation of printed novels allowed ‘Frankenstein” to be more accessible to the public and grow in popularity. 
+During the eighteenth century cheap novels were becoming very popular, which helped lead to "Frankenstein's" success. At the beginning of the nineteenth century, novels were barely made in more than 1,000 or 1,500 copies. Yet, by the 1840s, 5,000 copies of novels was becoming more common. <sup>[9](#footnote1)</sup> This increase in reading is also seen in the novel as in the passage, “I [Victor Frankenstein] was passionately fond of reading. These volumes were my study day and night.” (2).  This fluctuation of printed novels allowed ‘Frankenstein” to be more accessible to the public and grow in popularity. 
 
 ### Images of Reading in the Novel 
 
@@ -140,6 +140,15 @@ https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAA
 
 <a name="footnote1">4</a>. “From The Gentleman's Magazine, April 1818.” Romantic Circles, Romantic Circles, 1 Apr. 1818, www.rc.umd.edu/reference/chronologies/mschronology/reviews/gentlemansmag.
 
+<a name="footnote1">5</a>. “The Athenæum, 10 November 1832.” Romantic Circles, Romantic Circles, 1 Nov. 1832, www.rc.umd.edu/reference/chronologies/mschronology/reviews/athenaeum.
+
+<a name="footnote1">6</a>. Aldiss, Brian W. Billion Year Spree: the History of Science Fiction. Corgi, Transworld Publishers, 1975.
+
+<a name="footnote1">7</a>. “Blackwood's Edinburgh Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/bemrev.html.
+ 
+<a name="footnote1">8</a>. The Belle Assemblée, or Bell's Court and Fashionable Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/barev.html.
+
+<a name="footnote1">9</a>. Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in the West, 340-342.
 
 
 
