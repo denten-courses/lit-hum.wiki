@@ -138,7 +138,7 @@ https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAA
 
 <a name="footnote1">3</a>. The Belle Assemblée, or Bell's Court and Fashionable Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/barev.html.
 
-<a name="footnote4">3</a>. “From The Gentleman's Magazine, April 1818.” Romantic Circles, Romantic Circles, 1 Apr. 1818, www.rc.umd.edu/reference/chronologies/mschronology/reviews/gentlemansmag.
+<a name="footnote1">4</a>. “From The Gentleman's Magazine, April 1818.” Romantic Circles, Romantic Circles, 1 Apr. 1818, www.rc.umd.edu/reference/chronologies/mschronology/reviews/gentlemansmag.
 
 
 
