@@ -28,6 +28,10 @@ Frankenstein grew up curious and with a love for knowledge. Frankenstein was “
 
 However, not everybody felt this way. Frankenstein’s family did not value education and Frankenstein’s father upon seeing Frankenstein reading a book on alchemy said “do not waste your time upon this, it is sad trash” (26). Without the support of his family, Frankenstein gained most of his knowledge by teaching it to himself. During the day, “I [Frankenstein] worked harder than the common sailors…..and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventure might derive the greatest practical advantage” (3). Frankenstein comments on the juxtaposition of his thirst for knowledge opposed to his peers apathy of knowledge when he says, "It may appear strange that such should arise in the eighteenth century, but while I followed the routine education of schools in Geneva, I was, to a great degree, self-taught with regard to my favorite studies" (21). Frankenstein comments on that while he was curious and fascinated by learning, it was uncommon for the time. 
 
+Frankenstein at university and creating the monster....
+
+Monster watching De Lacey family... 
+
 
 Notes:
 
