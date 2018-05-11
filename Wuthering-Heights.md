@@ -51,3 +51,6 @@ The most important scenes to which books are central take place towards the end 
 * Hareton and Catherine eventually bond over books
 * in the end, Hareton transforms from a dirty, uncared-for wretch to a "respectably dressed" young man -- all because of Catherine's care and their mutual love, which grew over books
 * * one of the takeaways from this novel is the importance of education -- not as a matter of advancing in social class, though that's certainly a part of it, but as something which can help people become their best selves
+
+**Theme of Landscape**
+Wuthering Heights vs Thrushcross Grange
