@@ -12,7 +12,7 @@ In fact, it was not the printed version of Shelley’s book that made her famous
 
 ### Reception and Practices of Reading
 
-“Frankenstein” was first published on January 1st 1818 in London. During this time period, popular writing genres were gothic, romanticism, drama and plays. This is also depicted in the novel. Henry Clerval, Victor Frankenstein’s best friend, was “deeply read in books of chivalry and romance (19). Additionally, “he [Henry Clerval] tried to make us [Frankenstein and his siblings] act plays…” (19). However, “Frankenstein” can’t be characterized into any of these genres. While “Frankenstein” has gothic elements in it including an emphasis on nature and horror, it does not fit into the gothic genre. Gothic revolves around sinister and evil plots, while “Frankenstein” focuses more on imagination and experimentation with technology.  Another uncommon aspect about “Frankenstein” is that it is written by a female, something almost unheard of during this time period where the male literacy rate was 70 percent and the female literacy rate was only 55 percent. 
+“Frankenstein” was first published on January 1st 1818 in London. During this time period, popular writing genres were gothic, romanticism, drama and plays. This is also depicted in the novel. Henry Clerval, Victor Frankenstein’s best friend, was “deeply read in books of chivalry and romance (19). Additionally, “he [Henry Clerval] tried to make us [Frankenstein and his siblings] act plays…” (19). However, “Frankenstein” can’t be characterized into any of these genres. While “Frankenstein” has gothic elements in it including an emphasis on nature and horror, it does not fit into the gothic genre. Gothic revolves around sinister and evil plots, while “Frankenstein” focuses more on imagination and experimentation with technology.  Another uncommon aspect about “Frankenstein” is that it is written by a female, something almost unheard of during this time period where the male literacy rate was 70 percent and the female literacy rate was only 55 percent. <sup>[2](#footnote1)</sup>
 
  Thus, “Frankenstein” was unlike anything anyone had ever seen before. The Bell’s Court and Fashionable Magazine in March of 1818 referred to it as a “very bold fiction” and The Gentleman’s Magazine in April 1818 called it “the production of no ordinary writer”.  People were shocked that a female wrote it and The London Literary Gazette wrote in November 1831 that “Frankenstein” is “certainly one of the most original works that ever proceeded from a female pen.” “Frankenstein” is so original that it is even claimed to have formed it’s own genre. Brian Aldiss wrote in “Billion Year Spree” that “Frankenstein” is the, “first seminal work to which the label science fiction can be logically attached.”
 
@@ -133,7 +133,7 @@ https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAA
 ### Footnotes
 
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
-
+<a name="footnote1">2</a>. Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. `
 
 
 
