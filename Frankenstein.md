@@ -136,7 +136,9 @@ https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAA
 
 ### Footnotes
 
-<a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
+<a name="footnote1">1</a>. Mishra, Vijay. The Gothic Sublime. State University of New York Press, 1994.
+
+<a name="footnote1">2</a>. Mishra, Vijay. The Gothic Sublime. State University of New York Press, 1994.
 
 <a name="footnote1">2</a>. Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. `
 
