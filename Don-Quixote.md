@@ -1,3 +1,5 @@
+## Section A: Synthesis
+
 ## Section B: Social Context
 
 **How many books / manuscripts were published in this period?**
@@ -54,4 +56,11 @@ de Cervantes, Miguel, Edith Grossman, and Harold Bloom. 2005. _Don Quixote_. 5th
 
 “…and here we would pardon the captain if he had not brought it to Spain and translated it into Castilian, for he took away a good deal of its original value, which is what all who attempt to translate books of poetry into another language will do as well: no matter the care they use and the skill they show, they will never achieve the quality the verses had in their first birth” (48).
 
-The list of books in Don Quixote's library may also be interesting to look at. (46-52)
+Books in Don Quixote’s library: _The Four Books of Amadís of Gaul, The Exploits of Esplandián, Amadís of Greece, Don Olivante of Laura, Felixmarte of Hyrcania, The Knight Platir, The Knight of the Cross, Th Mirror of Chivalry, Bernardo del Carpio, Roncesvalles, Palmerín of the Olive, Palmerín of England, Don Belianís, History of the Famous Knight Tirant lo Blanc, Diana, The Ten Books of Fortune in Love, The Shepherd of Iberia, Nymphs of Henares, Deceptions of Jealousy, The Shepherd of Fílida, Treasury of Various Poems, The Songbook, La Galatea, La Araucana, La Austríada, El Monserrate, The Tears of Angelica, La Carolea, The Lion of Spain, The Deeds of the Emperor_ (46-53)
+
+“He depicted her in his imagination as having the form and appearance of another princess he had read about in his books, who overcome by love and endowed with all the charms stated here, came to see the badly wounded knight” (113).
+“’I’ll make an effort to tell a story…it’s the best of all stories; and your grace should pay careful attention, because here I go…The way I’m telling it is how tales are told in my village, and I don’t know any other way to tell it” (144-145).
+
+“When the priest said that the books of chivalry that Don Quixote had read had made him lose his wits, the innkeeper said: ’I don't know how that can be, because really I think there is no better reading in the world. I have two or three of them here and some other writings. They've truly put life into me, and not only into me but into plenty of others. For at harvest time a lot of the reapers come in here in the mid-day heat. There's always one of them who can read, and he takes up one of those books. Then as many as thirty of us sit round him, and we enjoy listening so much that it saves us countless grey hairs.’” (267)
+
+“I never have any peace in my house except when you’re listening to somebody read; you get so caught up that you forget about arguing” (267).
