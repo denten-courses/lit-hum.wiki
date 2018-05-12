@@ -32,10 +32,9 @@ Monster watching De Lacey family... (Jesse)
 
  _Frankenstein_ focuses on Frankenstein’s pursuit of knowledge and comes to the conclusion that knowledge is destructive.  Frankenstein says, "Seek happiness in tranquility, and avoid ambition…” (162). In this passage, Frankenstein is advising Robert Walton to not pursue discoveries and new knowledge. It was through attending university, reading and learning that Frankenstein was able to create a monster which led to pain and misery. Perhaps the message of the novel is to warn people of the destructive forces that can be associated with learning and education.  As Frankenstein says, "Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow" (31).
 
+## B. Secondary Sources
 
-Notes:
-
-Frankenstien was written in 1817 in London, England and first published in 1818. 
+Frankenstein was written in 1817 in London, England and first published in 1818. 
 
 **How many books / manuscripts were published in this period?**
  
