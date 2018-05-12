@@ -2,21 +2,15 @@
 ## Section 1
 
 ###  Audience:
-Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997. :
->  _Macbeth_, being a play, is mostly unaffected by literacy rates as it was more commonly performed than it was read. Like most Shakespeare plays, it was performed in a Elizabethan/Jacobean theatre, with an audiences of around 3000. Attendees "included a broad spectrum of society from royalty to laborers, servants and apprentices...[b]ecause the price of admission ranged from one penny for standing room in the yard to sixpence...many people with different incomes could attend the same play" (120). Wealthier spectators often paid to sit higher while lower class spectators "even sat on the stage itself" (117).
+ _Macbeth_, being a play, is mostly unaffected by literacy rates as it was most consumed as a performance. Like most Shakespeare plays, it was performed in a Elizabethan/Jacobean theatre, with an audiences of around 3000.<sup>[1](#footnote1)</sup> Attendees "included a broad spectrum of society from royalty to laborers, servants and apprentices...[b]ecause the price of admission ranged from one penny for standing room in the yard to sixpence,"  allowing many people with different incomes to attend.<sup>[1](#footnote1)</sup>  Wealthier spectators often paid to sit higher while lower class spectators sat on the ground floor or even on the stage itself. <sup>[1](#footnote1)</sup> In terms of gender, there is "no sufficient evidence to uphold the belief that women did not go freely [to the play]."<sup>[2](#footnote1)</sup> However, since most of the plays were performed in the afternoon, historical tradition suggests that it is likely that many women could not attend. 
 
->_Macbeth_ reflects varied interests ranging from "coarse humor of the Porter's scene to Malcolm's philosophizing about the virtues of kingship" in order to "consider a variety of tastes" based on the social classes attending (120).
-
-Bennett, H. S. The Review of English Studies 18, no. 72 (1942): 496-98. http://www.jstor.org/stable/510142.
-
-> "There is no sufficient evidence to uphold the belief that women did not go freely [to the play]...Many could not attend because the plays were performed in the afternoon...All we can say of the composition of Shakespeare's audience is that it was a cross-section of the London population of his day, is that youth may have predominated somewhat over age, male over female" (32).
+Overall, the composition of Shakespeare's audience was likely to be a cross-section of the London population where a variety of classes were present, "youth may have predominated somewhat over age, [and] male over female." <sup>[2](#footnote1)</sup>
 
 **The First Performance and First Intended Audience**
 
-Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company, 1948. :
+When considering the audience of _Macbeth_, it is also important to consider that the royal play was "written specifically for performance for King James."<sup>[3](#footnote1)</sup> The first performance of _Macbeth_ was on August 7, 1606, in an indoor court for King James I and his brother-in-law. The first audience of the play were described as "discriminating and quick-witted" and of course, "of a sympathetic relation between the court." <sup>[3](#footnote1)</sup>
 
-> The first time _Macbeth_ was performed was in August 7, 1606 in an indoor court for King James I and his brother-in-law. The royal play was "written specifically for performance for King James" (1) and written in a "compressed" manner to suit King James's "impatience with long plays" (3). The first audience of the play were the King and his companions and were described as "discriminating and quick-witted...and of a sympathetic relation between the court" (3). With King James in mind, Shakespeare is rumored to have written _Macbeth_ with "not for an English but for a Scottish audience" (5). Crucial concepts of the play such as Macbeth's guilty conscience and the three witches connect with King James's book about conscience, which Shakespeare is known to have read, as well as the "terror inspired by the witches of Scotland" and the King's own "well-vers[ing] in witchcraft and conjuration" (5).
-
+With King James in mind as the audience, Shakespeare is rumored to have written _Macbeth_ in a "compressed" manner to suit King James's impatience with long plays and to appeal to a Scottish audience instead of English.<sup>[3](#footnote1)</sup> Crucial concepts of the play such as Macbeth's guilt hold reference to the book King James wrote about conscience, which Shakespeare is known to have read, and  characters of the three witches seem to hold relation to the "terror inspired by the witches of Scotland" and King James's own "well-vers[ing] in witchcraft and conjuration." <sup>[3](#footnote1)</sup>
 ### Staging/Performance
 Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997.
 
@@ -245,6 +239,11 @@ Lady Macbeth's second soliloquy and continued reaction to the prophecy:
 This is a scene of adaptation. The bolded words show Lady Macbeth's reaction to reading Macbeth's letter and her interpretation of the prophecy. Lady Macbeth adapts the prophecy to suit herself and twists the words to imply that she must kill Duncan for Macbeth to be king. Thus, she also adjusts herself by asking the spirits to "unsex" her and come to her "woman's breasts/and take [her] milk for gall." She asks the spirits to take away the womanhood that may "shake" her purpose, in order to fulfill the prophecy she has internalized as a call for murder.
 
 ## Footnotes:
-1. Nostbakken, Faith, and William Shakespeare. Understanding Macbeth: A Student 
+<a name="footnote1">1</a>.
+ Nostbakken, Faith, and William Shakespeare. Understanding Macbeth: A Student 
      Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: 
-     Greenwood Press, 1997. 
+     Greenwood Press, 1997.
+
+<a name="footnote1">2</a>. Bennett, H. S. The Review of English Studies 18, no. 72 (1942): 496-98. http://www.jstor.org/stable/510142.
+
+<a name="footnote1">3</a>. Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company, 1948.
