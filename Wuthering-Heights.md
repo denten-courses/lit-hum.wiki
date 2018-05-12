@@ -52,5 +52,14 @@ The most important scenes to which books are central take place towards the end 
 * in the end, Hareton transforms from a dirty, uncared-for wretch to a "respectably dressed" young man -- all because of Catherine's care and their mutual love, which grew over books
 * * one of the takeaways from this novel is the importance of education -- not as a matter of advancing in social class, though that's certainly a part of it, but as something which can help people become their best selves
 
+
 **Theme of Landscape**
-Wuthering Heights vs Thrushcross Grange
+
+Furthermore on the discussion of Heathcliff's inability to read and how it reflects his social class, this recognition of illiteracy is a strong indicator of the differences between the portrayed landscapes of Wuthering Heights vs the Thrushcross Grange. Heathcliff's background alone is very important as it sets the tone for Wuthering Heights and the expectations of the people who live there. Being an orphan who was once brought to the Trushcross Grange, Heathcliff never truly felt like he belonged at the Trushcross Grange, nor was he very welcome there either, specifically by Hindley. 
+The character of Hindley became instantly jealous of Healthcliff due to all of the attention  he was receiving from Mr. Earnshaw and Catherine, leaving this feeling of being replaced that Hindley was not fond of. In addition to being ostracized by Hindley, Heathcliff never truly fit into the lifestyle of the Trushcross Grange and was always the odd-man-out due to his impoverished background. Consequently, Catherine allowed this division of social classes to determine her future happiness by choosing to marry Edgar as opposed to Heathcliff because he possessed more gentleman-like qualities that would reflect the characteristics of the Thrushcross Grange. 
+After some time had passed and Heathcliff was no longer living at the Trushcross Grange, but rather Wuthering Heights, his characteristics began to reflect those of the estate in which he resided. 
+
+Wuthering Heights: Dark, mysterious, haunting, gloomy, aggressive, desolate, dirty
+Thrushcross Grange: Wealthy, high society, high status, traditional, family-values, well-kept 
+
+So, in part there is reason to conclude that the state of your home and your social status at this time of the Victorian Era completely reflected one's own personal characteristics and behavior. 
