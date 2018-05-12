@@ -1,6 +1,8 @@
 Xabier Peralta 
 Social Context
 
+A. Synthesis 
+
 * What was the literacy rates?
 
      The literacy rates during this time were extremely low and the ability to read and write was a privilege not to most given to most of the population. By 1330, the percentage of the population that could read was around 5% of the population. (3) In the 1400s, specifically, Italy had a literacy rate of 10 percent.(4)
