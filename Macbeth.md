@@ -3,7 +3,7 @@
 
 ###  Audience:
 Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997. :
->  _Macbeth_, being a play, was more commonly performed than it was read. Like most Shakespeare plays, it was performed in a Elizabethan/Jacobean theatre, with an audiences of around 3000. Attendees "included a broad spectrum of society from royalty to laborers, servants and apprentices...[b]ecause the price of admission ranged from one penny for standing room in the yard to sixpence...many people with different incomes could attend the same play" (120). Wealthier spectators often paid to sit higher while lower class spectators "even sat on the stage itself" (117).
+>  _Macbeth_, being a play, is mostly unaffected by literacy rates as it was more commonly performed than it was read. Like most Shakespeare plays, it was performed in a Elizabethan/Jacobean theatre, with an audiences of around 3000. Attendees "included a broad spectrum of society from royalty to laborers, servants and apprentices...[b]ecause the price of admission ranged from one penny for standing room in the yard to sixpence...many people with different incomes could attend the same play" (120). Wealthier spectators often paid to sit higher while lower class spectators "even sat on the stage itself" (117).
 
 >_Macbeth_ reflects varied interests ranging from "coarse humor of the Porter's scene to Malcolm's philosophizing about the virtues of kingship" in order to "consider a variety of tastes" based on the social classes attending (120).
 
@@ -243,3 +243,8 @@ Lady Macbeth's second soliloquy and continued reaction to the prophecy:
 
 
 This is a scene of adaptation. The bolded words show Lady Macbeth's reaction to reading Macbeth's letter and her interpretation of the prophecy. Lady Macbeth adapts the prophecy to suit herself and twists the words to imply that she must kill Duncan for Macbeth to be king. Thus, she also adjusts herself by asking the spirits to "unsex" her and come to her "woman's breasts/and take [her] milk for gall." She asks the spirits to take away the womanhood that may "shake" her purpose, in order to fulfill the prophecy she has internalized as a call for murder.
+
+## Footnotes:
+1. Nostbakken, Faith, and William Shakespeare. Understanding Macbeth: A Student 
+     Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: 
+     Greenwood Press, 1997. 
