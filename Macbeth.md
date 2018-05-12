@@ -30,11 +30,9 @@ Such tensions in England's political environment are reflected in two of _Macbet
 
 Equivocation, which is to evade the truth not by openly lying but by using ambiguous language so that the truth remains unclear, was associated with the Catholics and particularly the Jesuits in the Gun Powder Plot who denied their connection.<sup>[1](#footnote1)</sup> In _Macbeth_, the witches arguably represent "equivocators who speak in riddles to foretell Macbeth's future and to deceive him with a false sense of security."<sup>[1](#footnote1)</sup> Lines spoken by the witches such as 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) are scattered throughout the play, emphasizing how ambiguities and uncertainties in language can "foster deception and lead to corrupted values and moral chaos." <sup>[1](#footnote1)</sup>
 
-<sup>[1](#footnote1)</sup>
 
-Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company, 1948.
-
-> In addition to such themes, lines from _Macbeth_ such as "but that this blow/might be the be all and end all here" (I.vii.4-5) and "Of dire combustion and confused events/New hatch'd to the woeful time" (II.iii.63-64) are ore likely to be heard "in the mouth of an Englishman of the year 1605 rather than of a Scot in the year 1040"(228), with the gloomy rhetoric echoed around England. Including the King, who had given a speech about how "not only for the destruction of my Person, nor of my Wife and Posteritie onely, but of the whole Body of the State in generall...therfe wretches thought to haue blowen up in a manner the whole world of this Island" (228-229), suggesting the potential end-all for England with the blow.
+<sup>[3](#footnote1)</sup>
+In addition to such themes, lines from _Macbeth_ such as "but that this blow/might be the be all and end all here" (I.vii.4-5) and "Of dire combustion and confused events/New hatch'd to the woeful time" (II.iii.63-64) are ore likely to be heard "in the mouth of an Englishman of the year 1605 rather than of a Scot in the year 1040"(228), with the gloomy rhetoric echoed around England. Including the King, who had given a speech about how "not only for the destruction of my Person, nor of my Wife and Posteritie onely, but of the whole Body of the State in generall...therfe wretches thought to haue blowen up in a manner the whole world of this Island" (228-229), suggesting the potential end-all for England with the blow.
 
 ***
 
