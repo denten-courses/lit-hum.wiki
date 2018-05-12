@@ -1,6 +1,6 @@
-## Section A: Synthesis
+## A: Synthesis
 
-## Section B: Social Context
+## B: Social Context
 
 **How many books / manuscripts were published in this period?**
 
@@ -45,7 +45,7 @@ Calvert, Albert Frederick. _The Life of Cervantes: With Numerous Portraits and R
 
 "In the same forty-fourth Chapter of the Second Part, the rightly proud and complacent author speaks no more than the literal truth when he says of it: 'The author has made everything so plain that there is nothing in that book but what anyone may understand. Children handle it, youngsters read it, grown men understand it, and old people applaud it. In short, it is universally so thumbed, so gleaned, so studied, and so known, that if the people do but see a lean horse, they presently cry, 'There goes Rozinante.' But no descriptions of persons is so devoted to it as your pages; there is not a nobleman's ante-chamber in which you will not find a _Don Quixote_. If one lays it down, another takes it up; while one is asking for it, another snatches it; in short, this history affords the most pleasing and least prejudicial entertainment that ever was published, for there is not so much as the appearance of an immodest word in it, nor a though that is not entirely catholic" (48-49).
 
-## Section C: Images of Reading
+## C: Images of Reading
 de Cervantes, Miguel, Edith Grossman, and Harold Bloom. 2005. _Don Quixote_. 5th ed. New York: Ecco, HarperCollins.
 
 “And so, let it be said that this aforementioned gentleman spent his times of leisure – which meant most of the year – reading books of chivalry with so much devotion and enthusiasm that he forgot almost completely about the hunt and even about the administration of his estate…he went so far as to sell acres of arable land in order to buy books of chivalry to read, and he brought as many of them as he could into his house” (20).
