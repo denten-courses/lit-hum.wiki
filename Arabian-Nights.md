@@ -51,6 +51,7 @@ See frame story for the initial set-up of the story-within-a-story narrative:
 >...Shahrazad turned to King Shahrayar and said, 'May I have your permission to tell a story?' He replied, 'Yes,' and Shahrazad was very happy and said, 'Listen.'" (p. 16).
 
 **Footnotes**
+
 [1] Ulrich Marzolph, “Arabian Nights”, in _Encyclopaedia of Islam_, vol. 3, ed. Kate Fleet, Gudrun Krämer, Denis Matringe, John Nawas, and Everett Rowson. Consulted online on 05 April 2018 <http://dx.doi.org/10.1163/1573-3912_ei3_COM_0021>.
 
 [2] Ibid.
