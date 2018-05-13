@@ -140,21 +140,22 @@ https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAA
 
 <a name="footnote1">2</a>. Curtler, W. H. R. A Short History of Englisch Agriculture. Clarendon Press, 1909.
 
-<a name="footnote1">2</a>. Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. `
+<a name="footnote1">3</a>. Broadberry, Stephen N., and Kevin H. O'Rourke. The Cambridge Economic History of Modern Europe. Cambridge University Press, 2010.
 
-<a name="footnote1">3</a>. The Belle Assemblée, or Bell's Court and Fashionable Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/barev.html.
+<a name="footnote1">4</a>. Marshall, Florence A. (Thomas) "Mrs. Julian Marshall,". The Life and Letters of Mary Wollstonecraft Shelley. R. Bentley & Son, 1889.
 
-<a name="footnote1">4</a>. “From The Gentleman's Magazine, April 1818.” Romantic Circles, Romantic Circles, 1 Apr. 1818, www.rc.umd.edu/reference/chronologies/mschronology/reviews/gentlemansmag.
+<a name="footnote1">5</a>. Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. `
 
-<a name="footnote1">5</a>. “The Athenæum, 10 November 1832.” Romantic Circles, Romantic Circles, 1 Nov. 1832, www.rc.umd.edu/reference/chronologies/mschronology/reviews/athenaeum.
+<a name="footnote1">6</a>. The Belle Assemblée, or Bell's Court and Fashionable Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/barev.html.
 
-<a name="footnote1">6</a>. Aldiss, Brian W. Billion Year Spree: the History of Science Fiction. Corgi, Transworld Publishers, 1975.
+<a name="footnote1">7</a>. “From The Gentleman's Magazine, April 1818.” Romantic Circles, Romantic Circles, 1 Apr. 1818, www.rc.umd.edu/reference/chronologies/mschronology/reviews/gentlemansmag.
 
-<a name="footnote1">7</a>. “Blackwood's Edinburgh Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/bemrev.html.
+<a name="footnote1">8</a>. “The Athenæum, 10 November 1832.” Romantic Circles, Romantic Circles, 1 Nov. 1832, www.rc.umd.edu/reference/chronologies/mschronology/reviews/athenaeum.
+
+<a name="footnote1">9</a>. Aldiss, Brian W. Billion Year Spree: the History of Science Fiction. Corgi, Transworld Publishers, 1975.
+
+<a name="footnote1">10</a>. “Blackwood's Edinburgh Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/bemrev.html.
  
-<a name="footnote1">8</a>. The Belle Assemblée, or Bell's Court and Fashionable Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/barev.html.
+<a name="footnote1">11</a>. The Belle Assemblée, or Bell's Court and Fashionable Magazine.” Romantic Circles, Romantic Circles, 1 Mar. 1998, www.rc.umd.edu/reference/chronologies/mschronology/reviews/barev.html.
 
-<a name="footnote1">9</a>. Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in the West, 340-342.
-
-
-
+<a name="footnote1">12</a>. Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in the West, 340-342.
