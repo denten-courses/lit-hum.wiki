@@ -107,4 +107,4 @@ Books in Don Quixote’s library: _The Four Books of Amadís of Gaul, The Exploi
 
 <a name="footnote1">7</a>. Buringh, E., & Van Zanden, J. (2009). Charting the "Rise of the West": Manuscripts and Printed Books in Europe, A Long-Term Perspective from the Sixth through Eighteenth Centuries. The Journal of Economic History, 69(2), 409-445. doi:10.1017/S0022050709000837
 
-<a name="footnote1">8</a>. Duran, Manuel, and Fay R. Rogg. Fighting Windmills: Encounters with Don Quixote. Yale University Press, 2006. https://books.google.com/booksid=m2M_uLNqkIUC&dq=statistics+of+don+quixote&lr=&source=gbs_navlinks_s)
+<a name="footnote1">8</a>. Duran, Manuel, and Fay R. Rogg. Fighting Windmills: Encounters with Don Quixote. Yale University Press, 2006. https://books.google.com/booksid=m2M_uLNqkIUC&dq=statistics+of+don+quixote&lr=&source=gbs_navlinks_s
