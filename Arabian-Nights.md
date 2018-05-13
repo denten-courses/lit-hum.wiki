@@ -48,13 +48,21 @@ Furthermore, for a differing account of literary and artistic culture in medieva
 
 **C. Images of Reading/Storytelling**
 
-It is hard to pin down images of reading taking place in the 1001/101 nights tales, because it is very much an oral tradition. Instead, I'll examine images of frame stories and storytelling, giving a few samples of how stories are introduced or framed. I will also look at for whom certain stories are told. 
+Images of reading _per se_ are limited in the _Nights_ tales we surveyed. As the secondary sources attest, this dearth of images of reading owes to the _Nights'_ positioning within an oral tradition in medieval Islamic society. The fundamental "image" of storytelling, however, is the frame story, which appears almost identically in both the 101 and 1001 cycles. 
 
 See frame story for the initial set-up of the story-within-a-story narrative:
 
 >"The vizier went down, repeated the king's message to his daughter, and said, 'May God not deprive me of you.' She was very happy and, after preparing herself and packing what she needed, went to her younger sister, Dinarzad, and said, 'Sister, listen well to what I am telling you. When I go to the king, I will send for you, and when you come and see that the king has finished with me, say, '"Sister, if you are not sleepy, tell us a story."' Then I will begin to tell a story, and it will cause the king to stop his practice, save myself, and deliver the people.' Dinarzad replied, 'Very well...'
 
 >...Shahrazad turned to King Shahrayar and said, 'May I have your permission to tell a story?' He replied, 'Yes,' and Shahrazad was very happy and said, 'Listen.'" (p. 16).
+
+The frame story unfolds the rest of the tales; with each one Shahrazad keeps herself and her sister Dinarzad alive for another night. The stories are told for the sultan; their fantastical nature appeals to his infatuation with wealth, power, women, and violence. It is thus an inflection of "high" and "low" culture - and a mixing of the two. The sultan, who is supposed to represent and seek "high culture," instead enjoys the fantastical, raunchy tales within the cycle. But we can assume that the real-life audience enjoys the latter, "low culture" as well, amused that even their sultan finds himself taken with it:
+
+>"They claim, blessed king, that there once lived a king whose domains stretched far and wide...Arabs and non-Arabs feared him and brought him gifts, whole nations made way for him. All men grovelled before him. He was cultured and eloquent and loved the company of the learned; scholars and wise men gathered around him as they had done for no king before him." ("The Tale of the Ebony Horse," 307).
+
+Now contrast the above excerpt with a raunchy tale told to the king, which inspires a different sort of excitement, more relatable to a "low" folk audience:
+
+>"They say, Your Majesty, a man once had a servant who was a jinni. He had only to ask for whatever it was he wanted." The man proceeds to ask, upon his "wily" wife's advice, to "ask the Almighty God for more penises." His wish was answered: "his body was covered with penises." Then, abruptly, coming out of the tale and back into the frame story, Shahrazad ceases speaking. She continues on the next night, at the king's request, bringing about the end to a comical tale of multiple, then none, then just one, penis. ("The Story of the Vizier and the Seven Prices," 271-73).
 
 **Footnotes**
 
