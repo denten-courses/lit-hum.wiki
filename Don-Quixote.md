@@ -3,9 +3,9 @@
 
 ### Reading Practices
 
-As a result of the low literacy rates as well as the inability to copyright one’s work, there were very few professional writers in Spain at the time. Books were expensive and were typically only accessible to the upper class; thus, it was uncommon for a book to reach a vast audience. Cervantes himself did not have a formal education, but his father was a surgeon and had a vast collection of books, an unusual and highly prized possession during this period.
+As a result of the low literacy rates as well as the inability to copyright one’s work, there were very few professional writers in Spain at the time.<sup>[1](#footnote1)</sup> Books were expensive and were typically only accessible to the upper class; thus, it was uncommon for a book to reach a vast audience. Cervantes himself did not have a formal education, but his father was a surgeon and had a vast collection of books, an unusual and highly prized possession during this period.<sup>[2](#footnote1)</sup>
 
-Due to Spain’s slow development of literacy, communication was dominated almost exclusively by oral and visual means. There is much historical and literary evidence for the prominence of public readings that took place not only in schools and family households, but also in various types of social gatherings. Spanish culture during the sixteenth and seventeenth centuries was rich in songs, stories, proverbs, and tales. Furthermore, the teaching of Christian doctrine promoted the spread of oral culture, as it involved oral or visual tools (such as preaching, confession, images, and ornaments) more so than reading or writing. Knowledge was shared in the environment of confraternities, religious festivals, and the clerical atmosphere of daily life. However, despite this dominance of oral culture, the written culture of the literate minority was not insubstantial. In fact, there were “powerful intermediaries” between the two, such as popular theater, religious poetry, and mystery plays. Written culture preserved the oral, folkloric, and popular tradition; for example, popular versions of stories, songs, and histories were incorporated into printed compilations.
+Due to Spain’s slow development of literacy, communication was dominated almost exclusively by oral and visual means. There is much historical and literary evidence for the prominence of public readings that took place not only in schools and family households, but also in various types of social gatherings.<sup>[3](#footnote1)</sup> Spanish culture during the sixteenth and seventeenth centuries was rich in songs, stories, proverbs, and tales. Furthermore, the teaching of Christian doctrine promoted the spread of oral culture, as it involved oral or visual tools (such as preaching, confession, images, and ornaments) more so than reading or writing. Knowledge was shared in the environment of confraternities, religious festivals, and the clerical atmosphere of daily life.<sup>[4](#footnote1)</sup> However, despite this dominance of oral culture, the written culture of the literate minority was not insubstantial. In fact, there were “powerful intermediaries” between the two, such as popular theater, religious poetry, and mystery plays.<sup>[5](#footnote1)</sup> Written culture preserved the oral, folkloric, and popular tradition; for example, popular versions of stories, songs, and histories were incorporated into printed compilations.
 
 ### Images of Reading in the Novel
 
@@ -81,3 +81,13 @@ Books in Don Quixote’s library: _The Four Books of Amadís of Gaul, The Exploi
 
 “I never have any peace in my house except when you’re listening to somebody read; you get so caught up that you forget about arguing” (267).
 
+### Footnotes
+<a name="footnote1">1</a>. Manuel Duran and Fay R. Rogg, Fighting Windmills: Encounters with Don Quixote (New Haven: Yale University Press, 2006), 31, https://books.google.com/books?id=m2M_uLNqkIUC&dq=statistics+of+don+quixote&lr=&source=gbs_navlinks_s
+
+<a name="footnote1">2</a>. Manuel Duran and Fay R. Rogg, Fighting Windmills: Encounters with Don Quixote (New Haven: Yale University Press, 2006), 21, https://books.google.com/books?id=m2M_uLNqkIUC&dq=statistics+of+don+quixote&lr=&source=gbs_navlinks_s
+
+<a name="footnote1">3</a>. Antonio Vinao Frago, "The History of Literacy in Spain: Evolution, Traits, and Questions," History of Education Quarterly 30, no. 4 (1990): 590, doi:10.2307/368947. http://www.jstor.org/stable/pdf/368947.pdf?refreqid=excelsior%3Aa13d35aa0d62bc836ff2bcd092df133b
+
+<a name="footnote1">4</a>. Antonio Vinao Frago, "The History of Literacy in Spain: Evolution, Traits, and Questions," History of Education Quarterly 30, no. 4 (1990): 583, doi:10.2307/368947. http://www.jstor.org/stable/pdf/368947.pdf?refreqid=excelsior%3Aa13d35aa0d62bc836ff2bcd092df133b
+
+<a name="footnote1">5</a>. Antonio Vinao Frago, "The History of Literacy in Spain: Evolution, Traits, and Questions," History of Education Quarterly 30, no. 4 (1990): 597, doi:10.2307/368947. http://www.jstor.org/stable/pdf/368947.pdf?refreqid=excelsior%3Aa13d35aa0d62bc836ff2bcd092df133b
