@@ -1,14 +1,15 @@
 # **Synthesis**
-**Literacy and Social Context**
+**Social Context**
 
-Zora Neale Hurston's _Their Eyes Were Watching God_ was published in 1937
+Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the abolition of slavery and women were allowed to vote, but discrimination against women and people of color in the United States hardly improved. 
+
 Targeted racial tension in the 40's
-
-
+(ratified December 6, 1865)
+(ratified August 18, 1920)
 Social Context
 
 Published September 18, 1937
-
+Women gained right to vote 1920
 Takes place late 1800s early 1900s,
 Racial Tension (Jim Crow Laws),
 KKK,
@@ -19,7 +20,7 @@ Women’s rights (Lack of power)
 **How many books / manuscripts were published in this period?**
 
 
-**What were the literacy rates?**
+**Literacy rates**
 
 [https://nces.ed.gov/naal/lit_history.asp](https://nces.ed.gov/naal/lit_history.asp)
 
