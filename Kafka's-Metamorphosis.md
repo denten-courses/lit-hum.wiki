@@ -1,6 +1,8 @@
 <h2>A. Synthesis</h2>
+
 ### Historical Context
-_The Metamorphosis_ was written in the early 19th century in the years leading up to the first World War. Throughout the 1800s, there was a phenomenon occurring in Europe stemming from innovations in the production of printing presses. The rotary press, specifically, increased the volume at which printed texts could be published and distributed to the public. This caused a shift in reading demographics tremendously. Prior to the mass amounts print that became available during the 19th century, literature was readily available to much narrower audience. 
+
+The Metamorphosis was written in the early 19th century in the years leading up to the first World War. Throughout the 1800s, there was a phenomenon occurring in Europe stemming from innovations in the production of printing presses. The rotary press, specifically, increased the volume at which printed texts could be published and distributed to the public. This caused a shift in reading demographics tremendously. Prior to the mass amounts print that became available during the 19th century, literature was readily available to much narrower audience. 
 <h2>B. Social Context</h2>
 <h3>How many books / manuscripts were published in this period?</h3>
 
