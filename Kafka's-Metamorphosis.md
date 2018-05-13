@@ -73,6 +73,9 @@ The Metamorphosis was initially published in a German literary magazine entitled
 
 <h3>Footnotes</h3>
 <a name="footnote1">1</a>. Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67. https://doi.org/10.1353/lm.2016.0021.
+
 <a name="footnote1">2</a>. “C7434.Pdf.” n.d. Accessed April 16, 2018. http://www.nber.org/chapters/c7434.pdf.
+
 <a name="footnote1">3</a>. “Europe before 1914.” n.d. The British Library. Accessed May 13, 2018. https://www.bl.uk/world-war-one/articles/europe-before-1914.
+
 <a name="footnote1">4</a>. Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
