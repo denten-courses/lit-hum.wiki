@@ -14,7 +14,7 @@ However, the proliferation of newspapers and advertisements begged the question 
 <h2>B. Social Context</h2>
 <h3>How many books / manuscripts were published in this period?</h3>
 
-_The Metamorphosis_ was published in 1915, which is relatively modern compared to most other works in this course. The Metamorphosis was initially published in a German literary magazine entitled "Die Weißen Blätter". 
+_The Metamorphosis_ was published in 1915, which is relatively modern compared to most other works in this course. _The Metamorphosis_ was initially published in a German literary magazine entitled "Die Weißen Blätter". 
 
 **History of the Book: Disrupting Society from Tablet to Tablet**
 
