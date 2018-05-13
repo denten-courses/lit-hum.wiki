@@ -28,7 +28,7 @@ While England was consumed with the Gunpowder trials for treason against the Kin
 
 Equivocation, which is to evade the truth by using ambiguous language so that the truth remains unclear, was associated with the Catholics who had to deny their association with the Gunpowder Plot.<sup>[1](#footnote1)</sup> In _Macbeth_, the witches are arguably representations of equivocators who speak in ambiguous language. Their use of phrases like 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) show how language can have multiple meanings and underscore the theme of equivocation. <sup>[1](#footnote1)</sup> The most prevalent moment where the witches act as equivocators are when they tell Macbeth of his future using riddles. Their ambiguous language gives Macbeth a false confidence that he is destined to be king, fostering deception and ultimately leading to disaster.<sup>[1](#footnote1)</sup> 
 
-### C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
+### Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
 
 Overall, _Macbeth_ represents reading, storytelling, and interpretation to be flexible and adaptable to a person's will. This can be seen in four moments of the play: The telling of the prophecy, Macbeth's reaction to the prophecy, Lady Macbeth's two reactions to Macbeth's letter about the prophecy.
 
@@ -77,7 +77,7 @@ continued prophecy to Banquo:
 >
 > Banquo and Macbeth, all hail!
 
-The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's fate or just a tale that motivates Macbeth to reach for the throne using free will. The ambiguity of the situation presents the prophecy a story rather than the truth. This instance of storytelling illustrates a story's impact and reach, despite having a small original audience.
+The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's fate or just a tale that motivates Macbeth to reach for the throne using free will. The prophecy never suggests that Macbeth needs to kill Duncan for the crown, but is just a vague statement made by three women. This instance of storytelling illustrates a story's impact and reach as it leads to extreme measures of disaster, despite its original audience of two people.
 
 Macbeth's interpretation/reaction to the prophecy:
 (I.iii.140-155)
@@ -116,7 +116,7 @@ Macbeth's interpretation/reaction to the prophecy:
 >
 > And nothing is but what is not.
 
-The bolded words above are Macbeth's interpretations of the prophecy. He interprets the prophecy as the truth. He believes it foretells the future and is a "prologue" to his future as king. He also interprets the prophecy as giving "the suggestion" of murdering the King, but Macbeth is clearly hesitant to do so. Macbeth's interpretations of the prophecy exemplify how interpretations are personal, can be biased and are difficult to categorize as wrong or right. In Macbeth's case, there are many possible ways to interpret the prophecy and his understanding leads him down a dark path.
+The bolded words above are Macbeth's interpretations of the prophecy. He interprets the prophecy as true. He believes it foretells the future and is a "prologue" to his future as king. He also reads the prophecy as giving "the suggestion" of murdering the King, despite the fact that nothing abut murder is explicitly mentioned. Macbeth's reaction to the prophecy exemplify how a story can be easily adapted and changed through a single person's interpretation. In Macbeth's case, there are many possible ways to interpret the prophecy and his understanding leads him down a dark path.
 
 
 Lady Macbeth reading the letter and interpreting the Prophecy:
@@ -191,9 +191,9 @@ Lady Macbeth reading the letter and interpreting the Prophecy:
 >
 > **To have thee crowned withal.**
 
-The italicized portions is the reading of Macbeth's letter by Lady Macbeth. Not only does this depict an example of reading in the play, but also shows Macbeth's interpretation of the witches's words. The bolded portions of the letter show that Macbeth believes that the witches "saluted" him and "promised" him the good news of his future as king. He believes the prophecy to be a form of fate, without considering that the witches might just be feeding him "riddles" (III.v.5) as Hecate calls it later. 
+The italicized portions is the reading of Macbeth's letter by Lady Macbeth. Not only does this depict an example of reading in the play, but also shows Macbeth's interpretation of the witches's words again. The bolded portions of the letter show that Macbeth believes that the witches "saluted" him and "promised" him the good news of his future as king. He believes the prophecy to be a form of fate, without considering that the witches might just be feeding him "riddles" (III.v.5) as Hecate calls it later. 
 
-The bolded words after the letter highlight Lady Macbeth's immediate interpretation of the news. Her use of the words "shalt be" show her deep belief in the truth of the witches's words. To Lady Macbeth, it is "fate" that will "have [him] crowned." In addition to her surety of the prophecy, she also shows her determination to manipulate Macbeth until he gets the throne. The reading scene is a deeply private (as stage directions indicate she is alone) scene that shows Lady Macbeth's transformation into an agent who chooses to use free will to push for what she believes is fate. The text seems to highlight how there are many ways to read a letter. Lady Macbeth is able to draw multiple conclusions from a relatively short letter.
+The bolded words after the letter highlight Lady Macbeth's immediate interpretation of the news. Her use of the words "shalt be" show her belief in the truth of the witches's words. To Lady Macbeth, it is "fate" that will "have [him] crowned." In addition to her surety of the prophecy, she also shows her determination to manipulate Macbeth until he gets the throne. The reading scene is a deeply private (as stage directions indicate she is alone) scene that shows Lady Macbeth's transformation into an agent who chooses to use free will to push for what she believes is fate. This passage again highlights how there are many ways to read something. Lady Macbeth is able to draw multiple conclusions from a relatively short letter.
 
 I.v.47-61
 Lady Macbeth's second soliloquy and continued reaction to the prophecy:
@@ -308,7 +308,21 @@ Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources,
 > - "Two central themes in _Macbeth_ reflect the urgent political context: reason and equivocation. Treason is the most obvious connection. When all ears in England were tuned to the Gunpowder trials for crimes against England's Scottish-born king, Shakespeare was crafting his own version of Scottish treachery. In the first act of the play, Duncan condemns the Thane of Cawdor to death for conspiring with Norway against Scotland" (56).
 > - "Equivocation is an equally important theme that links the play and the Powder Plot. To equivocate is to evade the truth not by deliberately lying but by answering ambiguously though hairsplitting logic and mental reservations so that the truth remains unclear. Such deception was associated with the Catholics and particularly the Jesuits..." (56).
 > - "The witches are the clear equivocators who speak in riddles to foretell Macbeth's furore and to deceive him with a false sense of security...Lines such s 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) echo throughout the play, emphasizing how ambiguities and uncertainties about language can foster deception and lead to corrupted values and moral chaos" (57).
+***
 
+##C: Images of Reading, Storytelling, Adaptation or Interpretation:
+
+- I.iii.51-53 Witches give Macbeth their prophecy
+- The telling of the prophecy is like storytelling. The witches tell Macbeth a tale about his future
+- The language is confusing & presents the issue of Fate vs. Free Will
+- Presents the issue of interpretation: based on Macbeth's interpretation, the prophecy was actually his fate, or just something he self-interpreted as fate so he can take the crown using free will
+- I.iii.140-155 Macbeth's interpretation/reaction to the prophecy
+- explore Macbeth's interpretation of the prophecy
+- again, the Fate vs. Free Will issue
+- I.v.1-33 Lady Macbeth reading the letter and interpreting the Prophecy
+- shows Macbeth's interpretation of what happened. Shows Lady Macbeth reading 
+- I.v.47-61 Lady Macbeth's second soliloquy and continued reaction to the prophecy:
+- shows how Lady Macbeth takes the statement of how Macbeth will be king and twists to suggest they must kill Duncan
 
 ***
 ## Footnotes:
