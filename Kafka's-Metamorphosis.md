@@ -76,6 +76,7 @@ technological media (Mediengründerzeit).” It was at this historical moment, 
 
 [sorry meant this section]
 [writing this message so we don't both work on this section at the same time]
+[ill get off for a bit to let you work]
 
 > "In the living room, as Gregor saw through the crack in the door, the gas was lit, but where on other occasions at this time of day the father was accustomed to read the afternoon newspaper in a loud voice to his mother and sometimes also to his sister, at the moment not a sound was audible. Now, perhaps  this  reading  aloud,  about  which  his  sister  always spoken and written to him, had recently fallen out of their general routine."<sup>[5](#footnote5)</sup> (Page 28)
 
