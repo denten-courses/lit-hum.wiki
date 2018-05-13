@@ -1,105 +1,36 @@
-Xabier Peralta 
-Social Context
-Note for other people who is editing this page, I am just combining both of our info in order to create one entry. 
-A. Synthesis 
-Literacy Rate and Economy 
-The Decameron was written in a time in which the ability to read was a given but instead a privilege. Statistics notes that this time had an extremely low literacy rate of around 5% in the 1330s. ()There is however some increase in Italy from this percentage to 10% by the 1400s. Due to the amount of education personals in Italy points to the idea that there was a in fact an availability of education.
-	However, education availability was still very much restricted to a certain type of person in the population. People able to study education were 
-
-* What was the literacy rates?
-
-     The literacy rates during this time were extremely low and the ability to read and write was a privilege not to most given to most of the population. By 1330, the percentage of the population that could read was around 5% of the population. (3) In the 1400s, specifically, Italy had a literacy rate of 10 percent.(4)
-
-*  Who was reading?(Class,Gender,age)
-
-    With an extremely low literacy rate, this meant that only a very select small percentage of the population was learning to read and write. As with most situations in which there is a small group more educated than the rest of the population, these people were those with high income. Most of the population had to deal with the majority of the problems that lied in the middle age which often did not give them the leisure of being able to be taught how to read. This is mainly because this was not the main concern of the "poorer" part of the population as evidenced by the rise of the black plague. The black plague was also labeled "the poor plague" which occurred first in the poorer areas of Europe.(5)
-    In terms of gender, the percentage of those that are literate were males. An important part of the culture surrounding medieval Europe was the church. The church often incorporated schooling and taught male students Latin grammar. Some of  onthese students went to become a part of the church permanently as Friars or other people. Because of this, these positions required people to know how to read religious texts.(2)
-
-*  Practices of reading?
-         "there are some very interesting statements tucked into his work, from his earliest days as a writer right to his final output, about how to read, how not to read, and what can be done to help readers."(6)
-       Boccaccio intends for people who read his book to read in a certain manner through key phrases. 
-
- * How many manuscripts were produced?
-  Twenty-two manuscripts were produced in the early diffusion of his work(1)
-
-
-//I struggled to find information on both practices of reading and manuscripts
-
-Sources
-1.  Marco Cursi. "Authorial Strategies and Manuscript Tradition: Boccaccio and the Decameron’s Early Diffusion." Mediaevalia 34, no. 1 (2013): 87-110. https://muse.jhu.edu/ (accessed March 30, 2018).
-2. "Modes of Reading in the Middle Ages." Modes of Reading in the Middle Ages. Accessed March 30, 2018. http://medievalwriting.50megs.com/literacy/reading.htm.
-3. Simkin, John. "Education in the Middle Ages." Spartacus Educational. Accessed March 30, 2018. http://spartacus-educational.com/YALDeducation.htm
-4. "Literacy." Our World in Data. Accessed March 31, 2018. https://ourworldindata.org/literacy#measurement-and-estimation-of-historical-literacy-rates.
-5. "Medieval Europe." Allempires.com. Accessed March 31, 2018. http://www.allempires.com/article/index.php?q=medievaeurope.
-6. "Boccaccio on Readers and Reading - Brown.edu." Brown.edu. Accessed March 30, 2018. https://www.bing.com/cr?IG=3C6A4D52FA4B414997F3FD1039DD1C5F&CID=1EA8374A96446DA81B113C8997EB6CDB&rd=1&h=1UM_yORJkuhRuR0tR3jI5dgNGJ7Y7ASX6VPY_LpgWPs&v=1&r=https://www.brown.edu/Departments/Italian_Studies/heliotropia/01-01/usher.pdf&p=DevEx,5068.1.
-
-
-Images of Reading 
- "
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-yk2760
+The Decameron Wiki Page
 
 Social Context
 
-How many books/manuscripts were published in this period?
+The Decameron was composed sometime between 1353 and 1361 in Italy (https://www-journals-uchicago-edu.ezproxy.cul.columbia.edu/doi/10.1086/689996). During this period, books were traditionally produced in the scriptoria of monasteries, meeting the everlasting demand fo Bibles, patristic works and liturgies. However, the demand for other types of books grew and consequently a new market to satisfy these needs emerged. For example, in universities, books on Law and Medicine were highly desired. Furthermore, the change in technique which employed differently cut pens facilitated the process of writing by allowing fractured gothic letter types of appear. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity). 
 
-https://www.journals.uchicago.edu/doi/10.1086/689996
+There were various types of scribes fulfilling this need. Most scribes were students that needed money and priests seeking to supplement their incomes, but women and young boys also copied books, sometimes from the comfort of their own homes. It is stated that approximately 879,364,000 books were produced in 14th century Italy. (https://ourworldindata.org/books#production-of-manuscripts-and-books-from-500-to-1800). Professional workshops produced only a small numbers of copies of books in the vernacular which made these books quite expensive. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity).
 
-In this intertextual dialogue about uomini di corte, Pucci’s contribution assumes special significance because of its date. The Delle proprietà degli stati del mondo, which contains his discussion of uomini di corte, was composed sometime between 1353 and 1361 (the evidence for dating this work is assessed in the Appendix). This means that Pucci’s reworking of Decameron 1.8 is one of the earliest pieces of evidence we have for the circulation of the Decameron, perhaps even the very earliest.
+Copying for leisure reading happened on a large scale in Northern Italy. Since the merchant class was most responsible for this, the quality of the works suffered, and the copyists frequently lamented the poor quality of their work at the end of a book. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity).
 
-What were the literacy rates?
+Although books of a devotional nature like Gospels and Vitae were common in the houses of merchants of the 13th and 14th centuries, others types of works like romantic tales, rhetorical texts, and those on law and medicine were common as well. Interestingly, a copy of Dante’s Commedia could be found in nearly every house, and Boccaccio was also popular, as well as various other works in French. It is surmised that books were often circulated by lending. Additionally, notes and commentaries were rare in books because in-depth comprehension of texts done for leisure was unnecessary. A common form of books among the merchant class was called the zibaldone, or hodgepodge book, which were notebooks comprised of the owner’s favourite stories, medical recipes, devotional tracts, lauds and love poetry, but also currency exchange rates and gate tolls. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity.)
 
-http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity
+There was very little class difference between rich merchants and the nobility and the nobility possessed books from much of the same genres as the merchants. For the rich, however, books were not merely for reading or entertainment, but they were seen as a form of capital. Therefore, the books in the possession of the nobility were often far richer in material, written on parchment, well-decorated and sturdily bound. The books also employed richer handwriting and gothic textura by professionals. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity.)
 
-"There is no doubt that in Italy in the later Middle Ages there existed a large class of educated professionals, with a good knowledge of Latin. But there is still much controversy about the exact level of education and literacy amongst the laity in this period. Thompson, in his Literacy of the Laity (1963), discusses the subject for the eleventh century, but can draw no further conclusion than the following: it cannot be proven that all or most of the non-professional lay nobility received some form of education, or that this was normal for them. Nor can it be proven that it was remarkable for them to get an education. The presence of a large professional laity is an indication that education was available, and therefore it seems plausible that it was not entirely uncommon for the lay nobility of the eleventh century to receive some education in the liberal arts."
+Without a doubt, there existed numerous classes of educated professionals with a good knowledge of Latin in the late Middle Ages in Italy. However, there is much debate on the exact level of education and literacy among the laity in this period. It cannot be proven most of the lay nobility received some sort of education nor can it be proven that it was unusual for them to get an education. However, the large number of professional laity is an indication that education was available. It seems plausible to assume that it was not uncommon for the lay nobility of the 11th century to be educated. From the 12th century onwards, there is much more evidence about the literacy of the lay people. 
 
-Who (age, gender, class) reads?
+Although literacy rates in the 14th century were extremely low and the ability to read and write was seen as a privilege to most of the population in Europe (Simkin, John. "Education in the Middle Ages." Spartacus Educational. Accessed March 30, 2018. http://spartacus-educational.com/YALDeducation.htm), lay education in Italy is seen to have never completely disappeared after the decline of the Roman Empire. In fact, throughout all of Italian history, there is evidence of laymen who are able to read and write. Since the earliest appearance of a teacher in the late mid-900s, the number of teachers increases steadily. It is stated that in 1339 in Florence, roughly eight to ten thousand boys received elementary education. This suggests that roughly 10% of the population (90,000) received education at some point in their lives. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56). This agrees well with the fact that in the 1400s, Italy had a literacy rate of 10% compared to the 5% for the rest of Europe. ("Literacy." Our World in Data. Accessed March 31, 2018. https://ourworldindata.org/literacy#measurement-and-estimation-of-historical-literacy-rates.). A large percentage of the literate were male. An important part of the culture surrounding medieval Europe was the church as it often incorporated schooling and taught male students Latin grammar. Some of these students went to become a part of the church permanently as Friars or other church-affiliated officials, and these positions required people to know how to read religious texts. (http://medievalwriting.50megs.com/literacy/reading.htm). 
 
-http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity
+There were many lay people who were literate in 14th century Italy, but most of this privilege was held by those who could afford education. Also, literacy was not simply the main concern of the poorer population as evidenced by the rise of The Black Plague, which The Decameron was inspired by page 8(https://etd.ohiolink.edu/!etd.send_file?accession=csu1467369515&disposition=inline). It is noted that “The disease was transmitted primarily by fleas and rats,” which suggests that the poorer population was more likely to be affected. The plague was also known as “The Children’s Plague” because of the large mortality rate in the young” (http://www.allempires.com/article/index.php?q=the_black_plague). 
 
-"Giovanni Villani, the Florentine chronicler, states that in 1339 in Florence, eight to ten thousand boys received elementary education. On a total of about 90,000 inhabitants, this would mean that 10% of the population was receiving some education at any given time. Villani further states that one fourth of the boys would go on to one of six abacco schools in the city to learn commercial mathematics, and a further 550 to 600 of the pupils would receive further education at one of four grammar schools in Florence."
+The values of the Middle Ages such as valour, faith and transcendence yielded to those of the Renaissance such as enjoyment, business and the real when Boccaccio wrote The Decameron. (https://www.newyorker.com/magazine/2013/11/11/renaissance-man-4.) “[T]here are some very interesting statements tucked into his work, from his earliest, days as a writer right to his final output, about how to read, how not to read, and what can be done to help readers” (https://www.brown.edu/Departments/Italian_Studies/heliotropia/01-01/usher.pdf). Boccaccio placed high emphasis on balancing reading for pleasure and reading for work. (https://www.brown.edu/Departments/Italian_Studies/heliotropia/01-01/usher.pdf). 
 
-Where and how?
-
-http://www.jstor.org/stable/43802594?Search=yes&resultItemClick=true&searchText=decameron&searchText=novella&searchUri=%2Faction%2FdoBasicSearch%3FQuery%3Ddecameron%2Bnovella&refreqid=search%3A4e923de463261516a3246d74f124515d&seq=1#page_scan_tab_contents
-
-"The earlier form of tale can be described as a reduced and compact structure developing only in one direction out of a close-knit narrative nucleus, created by brief and condensed syntactical constructions and limited lexical choice and centered around a minimal set of main characters. To exemplify this definition and demonstrate the difference in narrative structure between these earlier tales and the decameronian ones, let us consider a specific tale from the Novellino 2 in a comparative correlation with the third novella of the Prima Giornata of the Decameron which is inspired directly by the former. The result of this critical discussion will provide the basis for our eventual definition of a Boccaccio novella."
-
-What were the practices of reading?
-
-https://www.newyorker.com/magazine/2013/11/11/renaissance-man-4
-
-"Boccaccio wrote the book between 1348 and 1352, when the values of the Middle Ages (valor, faith, transcendence) were yielding to those of the Renaissance (enjoyment, business, the real)"
-
-http://web.a.ebscohost.com/ehost/detail/detail?vid=7&sid=08694451-aace-48f3-985e-f7466c465509%40sessionmgr4007&bdata=JnNpdGU9ZWhvc3QtbGl2ZQ%3d%3d#db=30h&AN=115873588
+Around the time of Boccaccio, a movement known as humanism grew increasingly important. With Florence at its epicentre, Petrarch, Boccaccio and Salutati moved the ideas of humanists, to collect, save and spread as many texts as possible, forward. These ideas of humanists was influential in affecting the libraries of the time. In monasteries and cathedral schools, the libraries became more and more open to the public for consultation and research, and a larger portion of the population had greater access to literature for the sake of leisure and education at a time when literacy was low and story telling was a popular means of communication. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56).
 
 Images of Reading
 
-In this section we will review our texts for passages that explicitly depict scenes of reading, storytelling, translation, adaptation, or interpretation. What can the **primary sources** tell us about the practices and techniques of reading and interpretation?
+Boccaccio’s The Decameron is a book composed of “a hundred stories or fables or parables or histories or whatever you choose to call them” (3). The sheer number of stories and the fact that these short stories are stories within a story is evidence that Boccaccio valued communication and storytelling as means of attaining something more profound. 
 
-I have given some thought to the continuance of our happiness, and consider it necessary for us to choose a leader, drawn from our own ranks, whom we would honour and obey as our superior, and whose sole concern will be that of devising the means whereby we may pass our time agreeably. (20)
+Boccaccio lived during the time of the Black Death pandemic and consequently adapts a similar setting for The Decameron. It is 1348 and Florence is in a state of chaos because of the Black Death in the book. A group of seven women “assembled together during the plague which recently took such heavy toll of wife” (3). They meet three men and the ten of them set out for a two-mile road trip outside of the city walls. They find a palace which happens to have ample living space, luscious gardens, clean water, singing birds and much more. Although only two miles away from the chaos, Boccaccio adapts a sort of Garden of Eden, a paradise, for the party to partake in storytelling and emotionally, as well as physically, remove themselves from their troubles. 
 
-"I desire that on this first day each of us should be free to speak upon whatever topic he prefers" (23).
+Storytelling and “some songs” (3) serve as means of escape, “the means whereby [they] may pass [their] time agreeably” (20). However, storytelling had practical implications as well “[f]or they will learn to recognize what should be avoided and likewise what should be pursued” (3). Storytelling had two purposes: to teach and to entertain. In fact, Boccaccio had a strong opinion on the subject when he inverts the vies of Horace, the Roman theorist. Horace warns that verbal excess would cause readers to find difficult to remember and that forms of communication should be kept concise. However, Boccaccio went on to state that texts needed for work ought to be ideally short, but that the texts read for pleasure, by contrast should be as long as possible. (https://www.brown.edu/Departments/Italian_Studies/heliotropia/01-01/usher.pdf). Then, interestingly, The Decameron is an amalgamation of texts read for pleasure and for work as it is rather extraordinarily long as a whole but encompasses numerous short stories. Perhaps Boccaccio is making the statement that The Decameron is the best of both worlds in that it is educational as well as entertaining. 
 
-
-
+Storytelling is depicted as a form of freedom as “each . . . should be free to speak upon whatever topic he prefers” (23). This quotation also introduces the importance of genre. 
 
 
 
