@@ -1,6 +1,6 @@
 ## A. Synthesis
 
-### Literacy and Economy
+### Literacy and Context
 
 By the time Mary Shelley completed her historic novel Frankenstein in 1817, the industrial revolution was fully under way. It was in this environment of rapid technological and economic development that not only the novel itself was forged, full of anxiety about man’s relationship with scientific progress, but its reception as well.  At the beginning of the 19th century, wages were rising and a burgeoning middle class was emerging. The reading culture and social context surrounding Frankenstein is one that would not look terribly unfamiliar to a modern observer.
 
