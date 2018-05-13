@@ -1,5 +1,8 @@
 Jaron Faulds and Tai Bibbs
 ------------------------------------------------------------------------------------------------------------------
+**Synthesis**
+
+
 Social Context
 
 Published September 18, 1937
