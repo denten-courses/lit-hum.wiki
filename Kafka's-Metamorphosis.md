@@ -72,7 +72,9 @@ The Metamorphosis was initially published in a German literary magazine entitled
 "On  this  very  evening  (Gregor  didn’t  remember  hear-ing the violin all through this period) it sounded from the kitchen. The lodgers had already ended their night meal, the middle one had pulled out a newspaper and had given each of  the  other  two  a  page,  and  they  were  now  leaning  back, reading and smoking." (Page 62)
 
 <h3>Footnotes</h3>
+
 <a name="footnote1">1</a>. Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67. https://doi.org/10.1353/lm.2016.0021.
+
 
 <a name="footnote1">2</a>. “C7434.Pdf.” n.d. Accessed April 16, 2018. http://www.nber.org/chapters/c7434.pdf.
 
