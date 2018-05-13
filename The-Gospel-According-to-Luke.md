@@ -120,7 +120,8 @@ For his life was taken from the earth.'
 
 This imagery of reading and literacy in the Bible is similar to other examples because those who were literate seemed to either be close to Jesus or connected to him in some way. 
 
- 
+In 1 Corinthians chapter 16, Paul writes a greeting to Jesus on behalf of him and the churches in Asia. This display of literacy is different than the other examples because Paul is only writing, not reading. Now back then, Paul may have not been considered "literate" just because he could write, but nowadays he would definitely be considered literate. Also, because he is affiliated with Jesus, we can assume that he was most likely educated, as most of Jesus' apostles and disciples were. 
+
 1 Corinthians: 16:19-21
 "19 The churches in the province of Asia send you greetings. Aquila and Priscilla greet you warmly in the Lord, and so does the church that meets at their house. 20All the brothers and sisters here send you greetings. Greet one another with a holy kiss.
 21I, Paul, write this greeting in my own hand.
