@@ -3,6 +3,11 @@
 ### Historical Context
 
 The Metamorphosis was written in the early 19th century in the years leading up to the first World War. Throughout the 1800s, there was a phenomenon occurring in Europe stemming from innovations in the production of printing presses. The rotary press, specifically, increased the volume at which printed texts could be published and distributed to the public. This caused a shift in reading demographics tremendously. Prior to the mass amounts print that became available during the 19th century, literature was readily available to much narrower audience. 
+
+The shift in reading culture that occurred during the 19th century caused a dramatic change in reading habits and perceptions of reading among the general public. With increased accessibility to books, magazines, and newspapers, the public began to not only read more but also to realize the importance of literary education. As "the general rate of literacy rose rapidly from 25 percent in 1800 to 75 percent in 1870, and to 90 percent by 1900"(Aselmeyer), the number of lower and middle class readers increased, which created more demand for literature to be printed thus creating more readers. 
+
+Kafka's Metamorphosis was first published in Die Weißen Blätter, a german journal that spawned from the literary revolution of the 1800s. Along with novels, newspapers and journals saw a massive spike in popularity and production. Newspaper advertisements changed drastically over the course of the 19th century such that "illustrations began to creep into advertisements, so that by the 1890s they had became far more complex spectacles combining textual and visual elements" (Ross). 
+
 <h2>B. Social Context</h2>
 <h3>How many books / manuscripts were published in this period?</h3>
 
