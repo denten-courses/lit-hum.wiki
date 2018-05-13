@@ -1,5 +1,6 @@
 # **Synthesis**
 **Literacy and Context**
+
 Zora Neale Hurston 
 
 
