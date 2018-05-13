@@ -1,5 +1,7 @@
 # **Synthesis**
-## **Literacy and Context**
+**Literacy and Context**
+Zora Neale Hurston 
+
 
 Social Context
 
