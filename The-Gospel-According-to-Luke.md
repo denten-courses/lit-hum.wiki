@@ -131,13 +131,23 @@ This imagery of reading and literacy in the Bible is similar to other examples b
 ****Footnotes****
 
 1. Wise, Michael Owen. (2012). Language and literacy in Roman Judaea: a study of the Bar Kokhba documents. Retrieved from the University of Minnesota Digital Conservancy, http://hdl.handle.net/11299/168319.``
+
 2. White, Michelle. “The Gospel of Luke.” PBS, Public Broadcasting Service, www.pbs.org/wgbh/pages/frontline/shows/religion/story/luke.html.
+
 3. “Literacy, New Testament - Biblical Studies - Oxford Bibliographies - Obo.” Oxford Bibliographies - Your Best Research Starts Here - Obo, 20 Apr. 2018, www.oxfordbibliographies.com/view/document/obo-9780195393361/obo-9780195393361-0177.xml.
+
 4. Bar-Ilan, Meir. “Illiteracy in the Land of Israel in the First Centuries C.e.” פרופ' מאיר בר-אילן : Six Differences between Two Creation Stories in Genesis, faculty.biu.ac.il/~barilm/articles/to_check/illitera.html.
+
 5. “Literacy, New Testament - Biblical Studies - Oxford Bibliographies - Obo.” Oxford Bibliographies - Your Best Research Starts Here - Obo, 20 Apr. 2018, www.oxfordbibliographies.com/view/document/obo-9780195393361/obo-9780195393361-0177.xml.
+
 6. “Luke 4, New International Version (NIV) | Chapter 4 | The Bible App.” ; A Fool Takes No Pleasure in Understanding, but Only in Expressing His Opinion., www.bible.com/bible/111/LUK.4.NIV.
+
 7. “Luke 10, New International Version (NIV) | Chapter 10 | The Bible App.” ; A Fool Takes No Pleasure in Understanding, but Only in Expressing His Opinion., www.bible.com/bible/111/LUK.10.NIV.
+
 8. “John 7, New International Version (NIV) | Chapter 7 | The Bible App.” ; A Fool Takes No Pleasure in Understanding, but Only in Expressing His Opinion., www.bible.com/bible/111/JHN.7.NIV.
+
 9. “Acts 4, New International Version (NIV) | Chapter 4 | The Bible App.” ; A Fool Takes No Pleasure in Understanding, but Only in Expressing His Opinion., www.bible.com/bible/111/ACT.4.NIV.
+
 10.“Acts 8, New International Version (NIV) | Chapter 8 | The Bible App.” ; A Fool Takes No Pleasure in Understanding, but Only in Expressing His Opinion., www.bible.com/bible/111/ACT.8.NIV.
+
 11. “1 Corinthians 16, New International Version (NIV) | Chapter 16 | The Bible App.” ; A Fool Takes No Pleasure in Understanding, but Only in Expressing His Opinion., www.bible.com/bible/111/1CO.16.niv.
