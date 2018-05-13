@@ -10,17 +10,17 @@ In fact, it was not the printed version of Shelley’s book that made her famous
 
 ### Reception and Practices of Reading
 
-_Frankenstein_ was first published on January 1st 1818 in London. During this time period, popular writing genres were gothic, romanticism, drama and plays. This is also depicted in the novel. Henry Clerval, Victor Frankenstein’s best friend, was “deeply read in books of chivalry and romance (19). Additionally, “he [Henry Clerval] tried to make us [Frankenstein and his siblings] act plays…” (19). However, _Frankenstein_ can’t be characterized into any of these genres. While _Frankenstein_ has gothic elements in it including an emphasis on nature and horror, it does not fit into the gothic genre. Gothic revolves around sinister and evil plots, while _Frankenstein _focuses more on imagination and experimentation with technology.  Another uncommon aspect about _Frankenstein_ is that it is written by a female, something almost unheard of during this time period where the male literacy rate was 70 percent and the female literacy rate was only 55 percent. <sup>[2](#footnote1)</sup>
+_Frankenstein_ was first published on January 1st 1818 in London. During this time period, popular writing genres were gothic, romanticism, drama and plays. This is also depicted in the novel. Henry Clerval, Victor Frankenstein’s best friend, was “deeply read in books of chivalry and romance (19). Additionally, “he [Henry Clerval] tried to make us [Frankenstein and his siblings] act plays…” (19). However, _Frankenstein_ can’t be characterized into any of these genres. While _Frankenstein_ has gothic elements in it including an emphasis on nature and horror, it does not fit into the gothic genre. Gothic revolves around sinister and evil plots, while _Frankenstein _focuses more on imagination and experimentation with technology.  Another uncommon aspect about _Frankenstein_ is that it is written by a female, something almost unheard of during this time period where the female literacy rate was less than 50%.
 
- Thus, _Frankenstein_ was unlike anything anyone had ever seen before. The Bell’s Court and Fashionable Magazine in March of 1818 referred to it as a “very bold fiction” <sup>[3](#footnote1)</sup>  and The Gentleman’s Magazine in April 1818 called it “the production of no ordinary writer.” <sup>[4](#footnote1)</sup> People were shocked that a female wrote it and The London Literary Gazette wrote in November 1831 that _Frankenstein_ is “certainly one of the most original works that ever proceeded from a female pen.” <sup>[5](#footnote1)</sup> _Frankenstein_ is so original that it is even claimed to have formed it’s own genre. Brian Aldiss wrote in “Billion Year Spree” that _Frankenstein_ is the, “first seminal work to which the label science fiction can be logically attached.” <sup>[6](#footnote1)</sup> 
+Thus, _Frankenstein_ was unlike anything anyone had ever seen before. The Bell’s Court and Fashionable Magazine in March of 1818 referred to it as a “very bold fiction” <sup>[6](#footnote1)</sup>  and The Gentleman’s Magazine in April 1818 called it “the production of no ordinary writer.” <sup>[7](#footnote1)</sup> People were shocked that a female wrote it and The London Literary Gazette wrote in November 1831 that _Frankenstein_ is “certainly one of the most original works that ever proceeded from a female pen.” <sup>[8](#footnote1)</sup> _Frankenstein_ is so original that it is even claimed to have formed it’s own genre. Brian Aldiss wrote in “Billion Year Spree” that _Frankenstein_ is the, “first seminal work to which the label science fiction can be logically attached.” <sup>[9](#footnote1)</sup> 
 
-Nonetheless, while different, _Frankenstein_ was admired. The Blackwood Edinburg 2 Magazine wrote in March 1818, “Upon the whole, the work impresses us with a high idea of the author's original genius and happy power of expression.” <sup>[7](#footnote1)</sup>  And The Bell’s Court and Fashionable Magazine in March of 1818 wrote,” …its originality, excellence of language, and peculiar interest, is likely to be very popular.” <sup>[8](#footnote1)</sup>
+Nonetheless, while different, _Frankenstein_ was admired. The Blackwood Edinburg 2 Magazine wrote in March 1818, “Upon the whole, the work impresses us with a high idea of the author's original genius and happy power of expression.” <sup>[10](#footnote1)</sup>  And The Bell’s Court and Fashionable Magazine in March of 1818 wrote,” …its originality, excellence of language, and peculiar interest, is likely to be very popular.” <sup>[11](#footnote1)</sup>
 
-During the eighteenth century cheap novels were becoming very popular, which helped lead to_ Frankenstein's_ success. At the beginning of the nineteenth century, novels were barely made in more than 1,000 or 1,500 copies. Yet, by the 1840s, 5,000 copies of novels was becoming more common. <sup>[9](#footnote1)</sup> This increase in reading is also seen in the novel as in the passage, “I [Victor Frankenstein] was passionately fond of reading. These volumes were my study day and night”(2).  This fluctuation of printed novels allowed _Frankenstein_ to be more accessible to the public and grow in popularity. 
+During the eighteenth century cheap novels were becoming very popular, which helped lead to_ Frankenstein's_ success. At the beginning of the nineteenth century, novels were barely made in more than 1,000 or 1,500 copies. Yet, by the 1840s, 5,000 copies of novels was becoming more common. <sup>[12](#footnote1)</sup> This increase in reading is also seen in the novel as in the passage, “I [Victor Frankenstein] was passionately fond of reading. These volumes were my study day and night”(2). This fluctuation of printed novels allowed _Frankenstein_ to be more accessible to the public and grow in popularity. 
 
 ### Images of Reading in the Novel 
 
-Reading and the absorption of knowledge is a theme throughout _Frankenstein _and can be categorized into three sections: Frankenstein’s childhood, Frankenstein at university and the monster watching the De Lacey family. These moments of reading and knowledge in the novel shed insight to reading practices and social context during the time period this novel was written. 
+Reading and the absorption of knowledge is a theme throughout _Frankenstein_ and can be categorized into three sections: Frankenstein’s childhood, Frankenstein at university and the monster watching the De Lacey family. These moments of reading and knowledge in the novel shed insight to reading practices and social context during the time period this novel was written. 
 
 Frankenstein grew up curious and with a love for knowledge. Frankenstein was “passionately fond of reading. These were my study day and night” (2).  Frankenstein’s best friend, Henry Clerval, had this same thirst for knowledge and was often reading and writing. When Frankenstein went to University and Henry didn’t, Henry “deeply felt the misfortune of being debarred from a liberal education” (25). Both Henry and Frankenstein valued and were intrigued by learning. 
 
@@ -30,65 +30,7 @@ Frankenstein at university and creating the monster.... (Jesse)
 
 Monster watching De Lacey family... (Jesse)
 
- _Frankenstein_ focuses on Frankenstein’s pursuit of knowledge and comes to the conclusion that knowledge is destructive.  Frankenstein says, "Seek happiness in tranquility, and avoid ambition…” (162). In this passage, Frankenstein is advising Robert Walton to not pursue discoveries and new knowledge. It was through attending university, reading and learning that Frankenstein was able to create a monster which led to pain and misery. Perhaps the message of the novel is to warn people of the destructive forces that can be associated with learning and education.  As Frankenstein says, "Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow" (31).
-
-
-Notes:
-
-Frankenstien was written in 1817 in London, England and first published in 1818. 
-
-**How many books / manuscripts were published in this period?**
- 
-http://knarf.english.upenn.edu/Text/history.html 
-
-"Lackington & Co.'s handwritten account of expenses for printing and publishing Frankenstein in January 1818 indicates that of the 500 copies printed, 459 (wi were given gratis to the author [6 copies], reviewers [16], copyright libraries [11], and booksellers who bought more than 25 copies [8]) were sold at 10/6 (ten shillings and six pence) per three volume set."
-
-https://www.bl.uk/romantics-and-victorians/articles/print-culture 
-
-"The printing press already had a long history: it was invented in Germany by Joannes Gutenberg around 1440, and brought to England by William Caxton in the 1470s. Yet the basic technology of printing remained fundamentally the same up to the end of the 18th century, requiring two men to manually operate a wooden screw press, producing about 200 impressions an hour. The 19th century was the period in which this process was mechanised, automated, and made many times faster."
-
- ****What were the literacy rates?**** 
-
-Sanderson, Michael. "Literacy and Social Mobility in the Industrial Revolution in England." Past & Present, no. 56 (1972): 75-104. http://www.jstor.org/stable/650473.> 1. ``
-
-"Given this demographic situation alone a decline in literacy in the late eighteenth century would seem highly probable. To that factor must be added the social changes arising from early industrialization which militated strongly against full-time education"(Sanderson 78). 
-
-"The effect of all these changes caused by the new industrialization was to make it even less likely than before that a child of the lower classes would be able to receive such an efficient full-time day education as to make it permanently literate. Given the conjunction of the demographic factors with these new social factors, it seems an inescapable conclusion that there was a decline in literacy during the later eighteenth century and the first and second decades of the nineteenth century" (Sanderson 80). 
- 
-Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in the West, 340-342.
-
-"In Britain, where literacy rates were higher, male literacy was about 70 per cent in 1850, and 55 per cent of females could read." 
-****Who (age, gender, class) reads? ****
-
-"First, from the late 1790s the wages of the handloom-weavers began to deteriorate. They thus had to work longer hours which removed the possibility of a child working for part of the day and attending school for the remainder" (Sanderson 78).
-
-"In 1819 and the early 1820s many complaints are found that the poverty of weavers prevented them from sending their children to school"(Sanderson 78). 
-
-"Needless to say, the last thing that these juvenile vagrants considered was going to school to get an education" (Sanderson 79)
-
-"Futhermore, although endowed grammar schools increasingly taught reading and writing during the eighteenth century, yet they also increasingly charged fees which diminished their attractiveness to lower orders" (Sanderson 80). 
-
-Hopkins, Eric. "Working Hours and Conditions during the Industrial Revolution: A Re-Appraisal." The Economic History Review, New Series, 35, no. 1 (1982): 52-66. doi:10.2307/2595103.
-
-
-"Instead, the dominant unit of production was the workshop, in which children and young persons were employed in number ranging from three or four up to 50, 60 or even 100" (Hopkins 55).
-
-"By the 1830s the normal working day in Birmingham in the larger establishments was considered to be 12 hours, less two hours for meals, i.e. a ten hour day; though longer hours might be worked by children in domestic workshops" (Hopkins 55).
-
-
-****What were the practices of reading?****
-
-Lyons, M. (1999). New Readers in the Nineteenth Century. A History of Reading in the West, 340-342.
-
-"The new public devoured cheap novels. In the eighteenth century, the novel was not regarded as a respectable art-form, but in the first quarter in the nineteenth century, its status was assured. It became the classic literary expression of triumphant bourgeois society. In the early years of the nineteenth century, novels were rarely produced in print runs of more than 1,000 or 1,500 copies. By the 1840s, edition of 5,000 copies were more common."
-
-"The new readers of the nineteenth century were a source of profit, but they were also a source of anxiety and unease for social elites. The 1848 revolutions were partly blamed on the spread of subversive and socialist literature, which reached the urban worker and a new audience in the countryside. In 1858 the British novelist Wilkie Collins coined the phrase 'The Unknown Public' to describe the 'lost literary tribes' of 3 million lower-class readers, 'right out of the pale of literary civilization'."
-
-****Frankenstein and Industrial Revolution****
-
-"...and expand the suggestion thrown out twenty years ago by Professor Ashton that developments in science and in technology during the eighteenth century were not unrelated and that the Industrial Revolution was also an intellectual movement."
-
-https://books-google-com.ezproxy.cul.columbia.edu/books?hl=en&lr=&id=0c-8AAAAIAAJ&oi=fnd&pg=PR7&dq=industrial+revolution+and+technology&ots=53cO_tokfL&sig=YJocw4EZyL-b-wOC8CSjyXWcYWo#v=onepage&q=industrial%20revolution%20and%20technology&f=false 
+_Frankenstein_ focuses on Frankenstein’s pursuit of knowledge and comes to the conclusion that knowledge is destructive.  Frankenstein says, "Seek happiness in tranquility, and avoid ambition…” (162). In this passage, Frankenstein is advising Robert Walton to not pursue discoveries and new knowledge. It was through attending university, reading and learning that Frankenstein was able to create a monster which led to pain and misery. Perhaps the message of the novel is to warn people of the destructive forces that can be associated with learning and education.  As Frankenstein says, "Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow" (31).
 
 ### C. Images of Reading
 
