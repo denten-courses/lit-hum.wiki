@@ -1,38 +1,36 @@
 
-## Section 1
+## A: Synthesis
 
 ###  Audience:
- _Macbeth_, being a play, is mostly unaffected by literacy rates as it was most consumed as a performance. Like most Shakespeare plays, it was performed in a Elizabethan/Jacobean theatre, with an audiences of around 3000.<sup>[1](#footnote1)</sup> Attendees "included a broad spectrum of society from royalty to laborers, servants and apprentices...[b]ecause the price of admission ranged from one penny for standing room in the yard to sixpence,"  allowing many people with different incomes to attend.<sup>[1](#footnote1)</sup>  Wealthier spectators often paid to sit higher while lower class spectators sat on the ground floor or even on the stage itself. <sup>[1](#footnote1)</sup> In terms of gender, there is "no sufficient evidence to uphold the belief that women did not go freely [to the play]."<sup>[2](#footnote1)</sup> However, since most of the plays were performed in the afternoon, historical tradition suggests that it is likely that many women could not attend. 
-
-Overall, the composition of Shakespeare's audience was likely to be a cross-section of the London population where a variety of classes were present, "youth may have predominated somewhat over age, [and] male over female." <sup>[2](#footnote1)</sup>
+_Macbeth_, being a play, is mostly unaffected by literacy rates as it was most consumed as a performance. Like most Shakespeare plays, it was performed in a Elizabethan/Jacobean theatre, with an audiences of around 3000.<sup>[1](#footnote1)</sup> Attendees were of varied social class, because the prices of the plays varied from "one penny for standing room in the yard to sixpence,"<sup>[1](#footnote1)</sup> allowing many people with different incomes to attend. These ranged from royalty to servants. The wealthier spectators often paid to sit higher while lower class spectators sat on the ground floor or even on the stage itself. <sup>[1](#footnote1)</sup> In terms of gender, there is no evidence that women were not allowed to go, however, since most of the plays were performed in the afternoon, historical tradition suggests that it is likely that many women could not attend. Overall, the audience of _Macbeth_ was likely made of several different classes, with more younger than old citizens and more men than women.<sup>[2](#footnote1)</sup>
 
 **The First Performance and First Intended Audience**
 
-When considering the audience of _Macbeth_, it is also important to consider that the royal play was "written specifically for performance for King James."<sup>[3](#footnote1)</sup> The first performance of _Macbeth_ was on August 7, 1606, in an indoor court for King James I and his brother-in-law. The first audience of the play were described as "discriminating and quick-witted" and of course, "of a sympathetic relation between the court." <sup>[3](#footnote1)</sup>
+When considering the audience of _Macbeth_, it is also important to consider that the royal play was written specifically to be performed for King James.<sup>[3](#footnote1)</sup> The first performance of _Macbeth_ was on August 7, 1606, in an indoor court for King James I and his brother-in-law. The first audience of the play were described as "discriminating and quick-witted" and were of course, "of a sympathetic relation between the court." <sup>[3](#footnote1)</sup>
 
-With King James in mind as the audience, Shakespeare is rumored to have written _Macbeth_ in a "compressed" manner to suit King James's impatience with long plays and to appeal to a Scottish audience instead of English.<sup>[3](#footnote1)</sup> Crucial concepts of the play such as Macbeth's guilt hold reference to the book King James wrote about conscience, which Shakespeare is known to have read, and  characters of the three witches seem to hold relation to the "terror inspired by the witches of Scotland" and King James's own "well-vers[ing] in witchcraft and conjuration." <sup>[3](#footnote1)</sup>
+With King James in mind as the audience, Shakespeare is rumored to have written _Macbeth_ in a "compressed" manner to suit King James's impatience with long plays and to appeal to a Scottish audience instead of English.<sup>[3](#footnote1)</sup> Crucial concepts of the play such as Macbeth's guilt hold reference to the book King James wrote about conscience,and the characters of the three witches are suggested to be both in honor of King James's study of witchcraft and conjuration as well as the famous Scotland witches. <sup>[3](#footnote1)</sup>
 
 ### Staging/Performance
 
-The theaters in which _Macbeth_ and other Shakespeare plays were performed in were large polygonal buildings with multiple levels and often uncovered ceilings. The stage was relatively bare, but costumes "were probably elaborate, particularly for the royal characters."<sup>[1](#footnote1)</sup> Lighting on stage "relied again on audience's imagination," but darkness "would have been created primarily by the language" and "torches to indicate night."<sup>[1](#footnote1)</sup> The actors consisted of "about nine to twelve men," meaning large casts required actors to double up on parts. Since all actors were men, women played by young men or boys "whose voices had not yet changed" (119).<sup>[1](#footnote1)</sup>
+The theaters in which _Macbeth_ and other Shakespeare plays were performed in were large polygonal buildings with multiple levels and often uncovered ceilings. The stage was relatively bare, but costumes were most likely elaborate, especially those of royal characters.<sup>[1](#footnote1)</sup> It was difficult for lighting to be simulated in an open theatre, so it was often left to the audience's imagination, however language and torches were used to help create the appearance and feeling of darkness. <sup>[1](#footnote1)</sup> The actors of Shakespearean plays like _Macbeth_ consisted of around nine to twelve men, where actors sometimes had to double up on parts. Since all actors were men, women played by young men who's voices were not deep.<sup>[1](#footnote1)</sup>
 
 
 ### Social/Historical Background
 **Transition of Rulers**
 
-_Macbeth_ was written during the transitional period between the reigns of Queen Elizabeth of England and King James of Scotland who succeeded Queen Elizabeth in the early 1600s, as she had no heir. The name "Great Britain " was proclaimed in October 1604, new coins "stamped with 'symbols of both nations'" introduced in November 1604, and a new flag combining English and Scottish crosses introduced in April 1606.<sup>[4](#footnote1)</sup>  _Macbeth_ emerged during this "transformative" period of creating a "communal identity."<sup>[4](#footnote1)</sup>  _Macbeth_ reflects many of these elements, and has even been suggested to be a "Scottish play...diplomatically designed to reflect James's own carefully fashioned image."<sup>[4](#footnote1)</sup>
+_Macbeth_ was written during the transitional period between the reigns of Queen Elizabeth of England and King James of Scotland who succeeded Queen Elizabeth in the early 1600s, as she had no heir. The new name of "Great Britain" was proclaimed in October 1604, new coins with symbols of both nations were introduced in November 1604, and a new flag combining English and Scottish crosses introduced in April 1606.<sup>[4](#footnote1)</sup>  _Macbeth_ emerged during this time where England's identity was being combined with Scotland's to form Great Britain and reflects many of these elements. Some even argue that _Macbeth_ is a "Scottish play...diplomatically designed to reflect James's own carefully fashioned image."<sup>[4](#footnote1)</sup>
 
 **The Gunpowder Plot**
 
-On November 5th, 1605 the Gunpowder Plot was exposed. It was "one of the biggest and most controversial events" in England that occurred during the performances of Macbeth.<sup>[1](#footnote1)</sup> The plot was a "treasonous conspiracy initiated by discontent Catholics" who planned to blow up Parliament House with Gunpowder on the first day of the legislative session.<sup>[1](#footnote1)</sup> If Gunpowder plot had succeeded, it would have been a political catastrophe for England as the explosion would have killed the king, all his heirs and all the lords attending the session. Luckily, the plot was uncovered when Guy Fawkes, the man appointed to ignite the explosives, was caught "with a lantern in his hand and several slow-burning matches in his pocket." <sup>[1](#footnote1)</sup> This event marked the "culmination of generations of religious and political tensions in England." <sup>[1](#footnote1)</sup>  
+On November 5th, 1605 a "treasonous conspiracy initiated by discontent Catholics"<sup>[1](#footnote1)</sup> to blow up Parliament House with Gunpowder on the first day of the legislative session was exposed. It a major political scandal and a hugely controversial event England that occurred during the writing of Macbeth.<sup>[1](#footnote1)</sup> If the plot had succeeded, the explosion would have killed the king, all his heirs and all the lords attending the session. Luckily, the plot was uncovered when Guy Fawkes, the man appointed explode the gunpowder, was caught with a lantern and several matches. <sup>[1](#footnote1)</sup> The Gunpowder Plot created generations of religious and political tension in England, which are reflected in two of Macbeth's themes: treason and equivocation. <sup>[1](#footnote1)</sup>  
 
-Such tensions in England's political environment are reflected in two of _Macbeth_'s themes: treason and equivocation. Treason is the most obvious connection. When "all ears in England were tuned to the Gunpowder trials for crimes against England's Scottish-born king, Shakespeare was crafting his own version of Scottish treachery. In the first act of the play, Duncan condemns the Thane of Cawdor to death for conspiring with Norway against Scotland." <sup>[1](#footnote1)</sup> 
+While England was consumed with the Gunpowder trials for treason against the King James, an English King of Scottish descent, Shakespeare wrote a parallel scene in _Macbeth_ where Duncan, the Scottish king, condemns the Thane of Cawdor for a treasonous conspiracy with Norway again Scotland.<sup>[1](#footnote1)</sup> 
 
-Equivocation, which is to evade the truth by using ambiguous language so that the truth remains unclear, was associated with the Catholics and particularly the Jesuits in the Gun Powder Plot who had to deny their association with the plot.<sup>[1](#footnote1)</sup> In _Macbeth_, the witches arguably represent "equivocators who speak in riddles to foretell Macbeth's future and to deceive him with a false sense of security."<sup>[1](#footnote1)</sup> Lines spoken by the witches such as 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) are scattered throughout the play, emphasizing how ambiguities and uncertainties in language can "foster deception and lead to corrupted values and moral chaos." <sup>[1](#footnote1)</sup>
+Equivocation, which is to evade the truth by using ambiguous language so that the truth remains unclear, was associated with the Catholics who had to deny their association with the Gunpowder Plot.<sup>[1](#footnote1)</sup> In _Macbeth_, the witches are arguably representations of equivocators who speak in ambiguous language. They use phrases like 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) which show how language can be ambiguous and represent multiple meanings. <sup>[1](#footnote1)</sup>
+The most prevalent moment where the witches act as equivocators are when they tell Macbeth of his future using riddles. Their ambiguous language gives Macbeth a false confidence that he is destined to king, fostering deception and ultimately leading to disaster.<sup>[1](#footnote1)</sup> 
 
 ***
-
-## Section C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
+## C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
 
 ### The Prophecy
 An example of storytelling, interpretation and reading
@@ -232,7 +230,86 @@ Lady Macbeth's second soliloquy and continued reaction to the prophecy:
 
 
 This is a scene of adaptation. The bolded words show Lady Macbeth's reaction to reading Macbeth's letter and her interpretation of the prophecy. Lady Macbeth adapts the prophecy to suit herself and twists the words to imply that she must kill Duncan for Macbeth to be king. Thus, she also adjusts herself by asking the spirits to "unsex" her and come to her "woman's breasts/and take [her] milk for gall." She asks the spirits to take away the womanhood that may "shake" her purpose, in order to fulfill the prophecy she has internalized as a call for murder.
+***
 
+## Section B: Social Context
+
+LITERACY RATES AND HOW MANY MANUSCRIPTS OR BOOKS WERE PRINTED: 
+not applicable, because _Macbeth_ was a play, and was performed.
+
+**Who attended plays?**
+
+SOCIAL CLASSES THAT WATCHED _MACBETH_:
+
+Nostbakken, Faith, and William Shakespeare. Understanding Macbeth: A Student 
+     Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: 
+     Greenwood Press, 1997.
+
+> - "included a broad spectrum of society from royalty to laborers, servants and apprentices...[b]ecause the price of admission ranged from one penny for standing room in the yard to sixpence...many people with different incomes could attend the same play" (120).
+> - reflects varied interests ranging from "coarse humor of the Porter's scene to Malcolm's philosophizing about the virtues of kingship" in order to "consider a variety of tastes"(120) of different social classes.
+
+GENDER AND AGE OF THE AUDIENCE:
+
+Bennett, H. S. The Review of English Studies 18, no. 72 (1942): 496-98. http://www.jstor.org/stable/510142.
+
+> -"There is no sufficient evidence to uphold the belief that women did not go freely [to the play]...Many could not attend because the plays were performed in the afternoon...All we can say of the composition of Shakespeare's audience is that it was a cross-section of the London population of his day, is that youth may have predominated somewhat over age, male over female" (32).
+ 
+
+THE FIRST INTENDED AUDIENCE:
+
+Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company, 1948.
+
+> - "written specifically for performance for King James" (1).
+> - Written in a "compressed" manner to suit King James's "impatience with long plays" (3).
+> - The first audience of the play were the King and his companions
+> - Audience were described as "discriminating and quick-witted...and of a sympathetic relation between the court" (3).
+> - supposedly written "not for an English but for a Scottish audience" (5). 
+> -Guiltiness and the three witches were to represent "King James's book about conscience, which Shakespeare is known to have read" (5), as well as the "terror inspired by the witches of Scotland" and the King's own "well-vers[ing] in witchcraft and conjuration" (5).
+
+**Where and how did people watch plays?**
+WHERE:
+
+Nostbakken, Faith, and William Shakespeare. Understanding Macbeth: A Student 
+     Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: 
+     Greenwood Press, 1997.
+
+> - Elizabethan or Jacobean theatre
+> - Wealthy "paid to sit higher" while lower class spectators sat low, "even sat on the stage itself" (117).
+
+STAGING AND PERFORMANCE:
+Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997.
+
+> - The theaters were large polygonal buildings with multiple levels and often uncovered ceilings.
+> - Bare stage
+> - costumes "were probably elaborate, particularly for the royal characters" (119). 
+> - Lighting on stage "relied again on audience's imagination," but darkness "would have been created primarily by the language" and "torches to indicate night" (119). 
+> - The actors consisted of "about nine to twelve men," meaning large casts required actors to double up on parts. Since all actors were men, women played by young men or boys "whose voices had not yet changed" (119).
+
+
+
+**Social/Historical Background**:
+
+Sharon Alker, and Holly Faith Nelson. "Macbeth", the Jacobean Scot, and the Politics of the Union." Studies in English Literature, 1500-1900 47, no. 2 (2007): 379-401. http://www.jstor.org/stable/4625116.
+
+> - written between the reigns of Queen Elizabeth of England and King James of Scotland who succeeded Queen Elizabeth, because she had no heir. (early 1600s)
+> - The name "Great Britain" was proclaimed in October 1604
+> - new coins "stamped with 'symbols of both nations'" introduced in November 1604
+> - new flag combining English and Scottish crosses introduced in April 1606. 
+> -  was a "transformative" period of creating a "communal identity" (381).
+> - _Macbeth_ has even been suggested to be a "Scottish play...diplomatically designed to reflect James's own carefully fashioned image"(381).
+
+Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources, and Historical Documents. Westport, Conn.: Greenwood Press, 1997.
+
+> On November 5th, 1605 the Gunpowder Plot was exposed
+> - "one of the biggest and most controversial events in England that appeared around the performance of Macbeth.
+> - "a treasonous conspiracy initiated by a group of discontented Catholics who planned to blow up Parliament House with a large quantity of Gunpowder on the opening day of the legislative session. Had the plot succeeded, it would have been politically catastrophic, for the explosion would have killed not only the king, but also his heirs and all the lords attending the session" (55).
+> - Guy Fawkes, "the man appointed to ignite the explosives, was caught...with a lantern in his hand and several slow-burning matches in his pocket...the conspiracy in 1605 marked the culmination of generations of religious and political tensions in England" (55). 
+> - "Two central themes in _Macbeth_ reflect the urgent political context: reason and equivocation. Treason is the most obvious connection. When all ears in England were tuned to the Gunpowder trials for crimes against England's Scottish-born king, Shakespeare was crafting his own version of Scottish treachery. In the first act of the play, Duncan condemns the Thane of Cawdor to death for conspiring with Norway against Scotland" (56).
+> - "Equivocation is an equally important theme that links the play and the Powder Plot. To equivocate is to evade the truth not by deliberately lying but by answering ambiguously though hairsplitting logic and mental reservations so that the truth remains unclear. Such deception was associated with the Catholics and particularly the Jesuits..." (56).
+> - "The witches are the clear equivocators who speak in riddles to foretell Macbeth's furore and to deceive him with a false sense of security...Lines such s 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) echo throughout the play, emphasizing how ambiguities and uncertainties about language can foster deception and lead to corrupted values and moral chaos" (57).
+
+
+***
 ## Footnotes:
 <a name="footnote1">1</a>.
  Nostbakken, Faith, and William Shakespeare. Understanding Macbeth: A Student 
