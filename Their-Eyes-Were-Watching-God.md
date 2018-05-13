@@ -1,7 +1,8 @@
 # **Synthesis**
-**Literacy and Context**
+**Literacy and Social Context**
 
-Zora Neale Hurston 
+Zora Neale Hurston's _Their Eyes Were Watching God_ was published in 1937
+Targeted racial tension in the 40's
 
 
 Social Context
