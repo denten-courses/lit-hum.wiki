@@ -20,61 +20,15 @@ During the eighteenth century cheap novels were becoming very popular, which hel
 
 ### Images of Reading in the Novel 
 
-Reading and the absorption of knowledge is a theme throughout _Frankenstein_ and can be categorized into three sections: Frankenstein’s childhood, Frankenstein at university and the monster watching the De Lacey family. These moments of reading and knowledge in the novel shed insight to reading practices and social context during the time period this novel was written. 
+There are a few parts of _Frankenstein_ in which the theme of reading and the absorption of knowledge is particularly apparent: Victor’s childhood, his years at the University of Ingolstadt, and the time spent by Frankenstein’s monster watching the De Lacey Family. These moments give insight into reading practices and social context during the time period in which the novel was written.
 
-Frankenstein grew up curious and with a love for knowledge. Frankenstein was “passionately fond of reading. These were my study day and night” (2).  Frankenstein’s best friend, Henry Clerval, had this same thirst for knowledge and was often reading and writing. When Frankenstein went to University and Henry didn’t, Henry “deeply felt the misfortune of being debarred from a liberal education” (25). Both Henry and Frankenstein valued and were intrigued by learning. 
+Frankenstein grew up curious and with a love for knowledge. In his own words, he was “deeply smitten with the thirst for knowledge” (31). However, while Victor was possessed by “Curiosity, earnest research to learn the hidden laws of nature,” his friend Henry Clerval, for example, was “deeply read in books of chivalry and romance,” and when Henry heard that Frankenstein was to depart to study at the University of Ingolstadt, his own request for education denied by his father, Henry “deeply felt the misfortune of being debarred from a liberal education” (25). Though they may have had different interests, knowledge was a treasure to Victor and his childhood companions.
 
-However, not everybody felt this way. Frankenstein’s family did not value education and Frankenstein’s father upon seeing Frankenstein reading a book on alchemy said “do not waste your time upon this, it is sad trash” (26). Without the support of his family, Frankenstein gained most of his knowledge by teaching it to himself. During the day, “I [Frankenstein] worked harder than the common sailors…..and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventure might derive the greatest practical advantage” (3). Frankenstein comments on the juxtaposition of his thirst for knowledge opposed to his peers apathy of knowledge when he says, "It may appear strange that such should arise in the eighteenth century, but while I followed the routine education of schools in Geneva, I was, to a great degree, self-taught with regard to my favorite studies" (21). Frankenstein comments on that while he was curious and fascinated by learning, it was uncommon for the time. 
+Self-teaching is also an important idea in the novel, from the time that Frankenstein picks up his first book on alchemy. Frankenstein goes so far as to say that, "It may appear strange that such should arise in the eighteenth century, but while I followed the routine education of schools in Geneva, I was, to a great degree, self-taught with regard to my favorite studies" (21).  During his time at the university Victor combines the knowledge he gains from his professors with that gleaned from independent study, as his obsession to recreate life takes hold of him: From this day natural philosophy… became nearly my sole occupation. I read with ardour those works, so full of genius and discrimination, which modern inquirers have written on these subjects. I attended the lectures and cultivated the acquaintance of the men of science” (49). Eventually, however, Victor arrives at the frontier of his field, and he must press forward on his own.
 
-Frankenstein at university and creating the monster.... (Jesse)
+The observations that Frankenstein’s monster makes of the De Lacey family provide an excellent window into the relationship between reading and ordinary people of the time. Shelley does not fail to justify Felix’s ability to read; the monster explains to us that they had formerly been aristocrats. Furthermore, their poverty permits them the possession of only one book, “Volney’s Ruins of Empires” (140). Everyone gathers around Felix to hear him read and give “very minute explanations.” Felix chose Volney’s work very carefully, deciding on it because it gave a broad understanding of history and how the world came to be the way it was – a highly useful and informative book for uneducated commoners and autodidactic monsters alike.
 
-Monster watching De Lacey family... (Jesse)
-
-_Frankenstein_ focuses on Frankenstein’s pursuit of knowledge and comes to the conclusion that knowledge is destructive.  Frankenstein says, "Seek happiness in tranquility, and avoid ambition…” (162). In this passage, Frankenstein is advising Robert Walton to not pursue discoveries and new knowledge. It was through attending university, reading and learning that Frankenstein was able to create a monster which led to pain and misery. Perhaps the message of the novel is to warn people of the destructive forces that can be associated with learning and education.  As Frankenstein says, "Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow" (31).
-
-### C. Images of Reading
-
-> "My education was neglected, yet I was passionately fond of reading. These volumes were my study day and night, and with them increased..." (2) 
-
-"I often worked harder than the common sailors during the day, and devoted my nights to the study of mathematics, the theory of medicine, and those branches of physical science from which a naval adventure might derive the greatest practical advantage." (3)
-
-"...I am self-educated: for the first fourteen years of my life I ran wild on a common, and read nothing but our uncle Thomas's books of voyages. At that age I became acquainted with the celebrated poets of our country; but it was only when it had ceased to be in my power to derive its most important benefits from such a conviction, that I perceived the necessity of becoming acquainted with more languages than that of my native country." (4)
-
-"One man's life or death were but a small price to pay for the acquirement of the knowledge which I sought for the dominion I should acquire and transmit over the elemental foes of our race." (11)
-
-"You seek for knowledge and wisdom, as I once did, and I ardently hope that the gratification of your wishes may not be a serpent to sting you, as mine has been." (page 13)
-
-"I was capable of more intense application, and was more deeply smitten with the thirst for knowledge." (18)
-
-"He was deeply read in books of chivalry and romance. He composed heroic songs, and began to write many a tale of enchantment and knightly adventure. He tried to make us act plays and to enter into masquerades, in which the characters were drawn from the heroes of Roncesvalles, of the Round Table of Kinda Arthur, and the chivalrous train who shed their blood to redeem the holy sepuchlre from the hands of the infidels." (19)
-
-"I chanced to find a volume of the works of Cornelius Agrippa. I opened it with apathy; the theory which he attempts to demonstrate, and the wonderful facts which he relates soon changed this feeling into enthusiasm." (20)
-
-"I read and studied the wild fancies of these writers with delight; they appeared to me treasures known to few besides myself." (21)
-
-"It may appear strange that such should arise in the eighteenth century, but while I followed the routine education of schools in Geneva, I was, to a great degree, self-taught with regard to my favorite studies." (21)
-
-"Henry deeply felt the misfortune of being debarred from a liberal education." (25)
-
-"I ardently desired the acquisition of knowledge." (25)
-
-"Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow." (31)
-
-"...but your father and cousin would be very happy if they received a letter from you in your own handwriting." (39)
-
-"...and very often, in imitation of the Persian and Arabic writers, he invented tales of wonderful fancy and passion. At other times, he repeated my favorite poems, or drew me out into arguments, which he supported with great ingenuity." (45)
-
-"...but as there was little to do in the frosty season, he read to the old man and Agatha." (79)
-
-"...but this book developed new and mightier scenes of action. I read of men concerned in public affairs, governing or massacring their species. I felt the greatest ardor for virtue rise within me, and abhorrence for vice, as far as I understood the signification of those terms, relative as they were, I applied them, to pleasure and pain alone." (92)
-
-""But Paradise Lost excited different and far deeper emotions. I read it, as I had read the other volumes which had fallen into my hands, as a true history. It moved every feeling of wonder and awe.." (92)
-
-"Increase of knowledge only discovered to me more clearly what a wretched outcast I was." (93)
-
-"Pardon this gush of sorrow; these ineffectual words are but a slight tribute to the unexampled worth of Henry, but they soothe my heart, overflowing with the anguish which his remembrance creates, I will proceed with my tale." (114)
-
-"Seek happiness in tranquility, and avoid ambition, even if it be only the apparently innocent one of distinguishing yourself in science and discoveries. Yet why do I say this? I have been blasted in these hopes, yet another may succeed." (162)
+Despite the prevalence of reading and the pursuit of knowledge in the novel, Victor in the end concludes that one should, "Seek happiness in tranquility, and avoid ambition…” (162). It was through learning and discovery, after all, that Frankenstein was able to create a monster which brought upon him only pain and misery. In this way, _Frankenstein_ offers a potential rebuttal to the Enlightenment and raises the question of whether man’s quest for progress is always worth the consequences. Perhaps the best place to observe this idea is in Victor’s advice to Robert Walton: "Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge and how much happier that man is who believes his native town to be the world, than he who aspires to become greater than his nature will allow" (31).
 
 ### Footnotes
 
