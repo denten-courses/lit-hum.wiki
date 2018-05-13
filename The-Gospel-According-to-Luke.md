@@ -93,7 +93,6 @@ The act of reading was not only displayed in Luke but was also apparent througho
 
 
 John: 7:14-18
-
 "14 Not until halfway through the festival did Jesus go up to the temple courts and begin to teach. 15The Jews there were amazed and asked, 'How did this man get such learning without having been taught?'
 16 Jesus answered, 'My teaching is not my own. It comes from the one who sent me.17 Anyone who chooses to do the will of God will find out whether my teaching comes from God or whether I speak on my own.18 Whoever speaks on their own does so to gain personal glory, but he who seeks the glory of the one who sent him is a man of truth; there is nothing false about him.'"(8)
 
