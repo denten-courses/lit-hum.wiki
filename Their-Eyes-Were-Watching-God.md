@@ -1,5 +1,5 @@
 # **Synthesis**
-**Literacy and Context**
+## **Literacy and Context**
 
 Social Context
 
