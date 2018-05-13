@@ -56,17 +56,29 @@ See frame story for the initial set-up of the story-within-a-story narrative:
 
 **Footnotes**
 [1] Husain Haddawy, "Dissemination and Manuscripts," in _The Arabian Nights_, (New York: W. W. Norton & Company, 1990), xi.
+
 [2] Ibid., xii.
+
 [3] Ibid., xii-xiii.
+
 [4] Nelly Hanna, "Literacy and the 'Great Divide' in the Islamic World, 1300-1800," _Journal of Global History_ 2 (2007): 175-194, esp. 179-80.
+
 [5] Ibid., 189.
+
 [6] Ibid., 191-93.
+
 [7] Bruce Fudge, Introduction to _A Hundred and One Nights_, trans. and ed. Bruce Fudge (New York: New York University Press, 2016), xiv-xxiii.
+
 [8] Dagmar A. Riedel, "Of Making Many Copies There is No End: The Digitization of Manuscripts and Printed Books in Arabic Script," Columbia University Academic Commons (2016): https://doi.org/10.7916/D82F7NB4.
+
 [9] Marzolph, Ulrich, “Arabian Nights”, in _Encyclopaedia of Islam_, vol. 3, ed. Kate Fleet, Gudrun Krämer, Denis Matringe, John Nawas, and Everett Rowson. Consulted online on 05 April 2018 <http://dx.doi.org/10.1163/1573-3912_ei3_COM_0021>.
+
 [10]
+
 [11]
+
 [12]
+
 [13]
 
 
