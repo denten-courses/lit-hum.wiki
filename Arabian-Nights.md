@@ -10,9 +10,9 @@ We should begin with an encyclopedic textual context and history of the _Nights_
 
 I extracted useful information about the social context of storytelling and the proliferation of manuscripts, with particular emphasis on the _Nights_.
 
->"The stories of the _Nights_ are of various ethnic origins, Indian, Persian, and Arabic. In the process of telling and retelling, they were modified to conform to the general life and customs of the Arab society that adapted them and to the particular conditions of that society at a particular time. They were also modified...to suit the role of the storyteller or the demand of the occasion."[1]
+>"The stories of the _Nights_ are of various ethnic origins, Indian, Persian, and Arabic. In the process of telling and retelling, they were modified to conform to the general life and customs of the Arab society that adapted them and to the particular conditions of that society at a particular time. They were also modified...to suit the role of the storyteller or the demand of the occasion."[3]
 
->"The stories of the _Nights_ circulated in different manuscript copies until they were finally written down in a definite form...in the second half of the thirteenth century, within the Mamluk domain, either in Syria or Egypt...What emerged, of course, was a large heterogeneous, indiscriminate collection of stories by different hands...representing different layers of culture, literary conventions and styles tinged with [different political and social eras] cast of time, a work very different from the homogeneous original."[2]
+>"The stories of the _Nights_ circulated in different manuscript copies until they were finally written down in a definite form...in the second half of the thirteenth century, within the Mamluk domain, either in Syria or Egypt...What emerged, of course, was a large heterogeneous, indiscriminate collection of stories by different hands...representing different layers of culture, literary conventions and styles tinged with [different political and social eras] cast of time, a work very different from the homogeneous original."[4]
 
 I extracted helpful information regarding literacy rates across age groups, social classes, and regions:
 
@@ -24,19 +24,19 @@ I extracted helpful information regarding literacy rates across age groups, soci
 
 >"There were among these various societies many different reasons to become literate and numerous ways in which this literacy was put to practice. Literacy could be limited to specific domains, or it could have multiple purposes in a person’s life, especially in those regions were literacy was more developed." [7]
 
->"In most of these societies where literacy (reading or writing) was prominent, oral culture continued to play an important role, in the transmission of learning and in a literature which remained oral. This is as true of the great bureaucratic centres, which depended heavily on writing, as it is of other regions with less literate societies. Much of the learning process in institutions of higher education depended on oral transmission and oral literature was an important part of cultural exchange, even amongst the highly educated. In other words, many of these cultures used both oral and written forms of expression and communication, and both were vitally important, in different ways. The complex relationship between oral and written, and the impact of the increased use of the written word on oral culture, are subjects that have as yet to be investigated."
+>"In most of these societies where literacy (reading or writing) was prominent, oral culture continued to play an important role, in the transmission of learning and in a literature which remained oral. This is as true of the great bureaucratic centres, which depended heavily on writing, as it is of other regions with less literate societies. Much of the learning process in institutions of higher education depended on oral transmission and oral literature was an important part of cultural exchange, even amongst the highly educated. In other words, many of these cultures used both oral and written forms of expression and communication, and both were vitally important, in different ways. The complex relationship between oral and written, and the impact of the increased use of the written word on oral culture, are subjects that have as yet to be investigated."[8]
 
->"Once one takes into consideration the geographical diversities and the different paths of historical developments of different regions, the picture of literacy that emerges is a complex and multi-faceted one, in which the diversities in time and place cannot be easily enumerated in a few pages. There is room to understand literacy in the context of the social and cultural conditions around it and one can see both their impact on literacy and the impact of literacy on them."[6]
+>"Once one takes into consideration the geographical diversities and the different paths of historical developments of different regions, the picture of literacy that emerges is a complex and multi-faceted one, in which the diversities in time and place cannot be easily enumerated in a few pages. There is room to understand literacy in the context of the social and cultural conditions around it and one can see both their impact on literacy and the impact of literacy on them."[9]
 
 I extracted information about the number of collected manuscripts and linguistic style, specific to the _Nights_:
 
->"There is, however, one aspect of the transmission of the _Nights_ (whether the _Hundred and One_ or the _Thousand and One_) that is beyond dispute and worth stressing here. It consists of a _written transmission_. These collections and the tales they contain were not part of an oral tradition. _A Hundred and One Nights_ exists in seven known manuscripts, and despite a number of differences, sometimes quite significant, between the different versions of a given tale or in the overall contents, much of the material is identical, virtually word for word...The language of these texts is usually very simple in syntax and vocabulary; basic rules of Arabic grammar are treated with often breathtaking insouciance...But despite all this, the tales were read and reread, recopied and rewritten, and this type of literature was widespread."[7]
+>"There is, however, one aspect of the transmission of the _Nights_ (whether the _Hundred and One_ or the _Thousand and One_) that is beyond dispute and worth stressing here. It consists of a _written transmission_. These collections and the tales they contain were not part of an oral tradition. _A Hundred and One Nights_ exists in seven known manuscripts, and despite a number of differences, sometimes quite significant, between the different versions of a given tale or in the overall contents, much of the material is identical, virtually word for word...The language of these texts is usually very simple in syntax and vocabulary; basic rules of Arabic grammar are treated with often breathtaking insouciance...But despite all this, the tales were read and reread, recopied and rewritten, and this type of literature was widespread."[10]
 
 Excerpts from the following study provide insight into the nature of Islamic literary culture (both high and middle), and especially its manuscripts:
 
->"My starting point is the observation that Islamic traditions of the transmission of knowledge favor a textual pragmatism which privileges the written text over the physical book. Despite the intense reliance on writing and literacy in all premodern Muslim societies, the ideal form of communication remained the personal encounter among human beings.
+>"My starting point is the observation that Islamic traditions of the transmission of knowledge favor a textual pragmatism which privileges the written text over the physical book. Despite the intense reliance on writing and literacy in all premodern Muslim societies, the ideal form of communication remained the personal encounter among human beings.[11]
 
->"The Muslim Middle East is praised as 'one of the most bookish of pre-modern cultures,' and Islamic manuscripts are regarded as the most important resource for research on all aspects of Islamic civilization."[8]
+>"The Muslim Middle East is praised as 'one of the most bookish of pre-modern cultures,' and Islamic manuscripts are regarded as the most important resource for research on all aspects of Islamic civilization."[12]
 
 Use "High Culture and Popular Culture in Medieval Islam," by Boaz Shoshan. It's a very good source. That should be enough sources. PDF dowloaded off JSTOR.
 
@@ -56,29 +56,25 @@ See frame story for the initial set-up of the story-within-a-story narrative:
 
 [2] Ibid.
 
-[1] Husain Haddawy, "Dissemination and Manuscripts," in _The Arabian Nights_, (New York: W. W. Norton & Company, 1990), xi.
+[3] Husain Haddawy, "Dissemination and Manuscripts," in _The Arabian Nights_, (New York: W. W. Norton & Company, 1990), xi-xii.
 
-[2] Ibid., xii.
+[4] Ibid., xii-xiii.
 
-[3] Ibid., xii-xiii.
+[5] Nelly Hanna, "Literacy and the 'Great Divide' in the Islamic World, 1300-1800," _Journal of Global History_ 2 (2007): 175-194, esp. 179-80.
 
-[4] Nelly Hanna, "Literacy and the 'Great Divide' in the Islamic World, 1300-1800," _Journal of Global History_ 2 (2007): 175-194, esp. 179-80.
+[6] Ibid., 189.
 
-[5] Ibid., 189.
+[7] Ibid., 191.
 
-[6] Ibid., 191-93.
+[8] Ibid., 192.
 
-[7] Bruce Fudge, Introduction to _A Hundred and One Nights_, trans. and ed. Bruce Fudge (New York: New York University Press, 2016), xiv-xxiii.
+[9] Ibid., 193.
 
-[8] Dagmar A. Riedel, "Of Making Many Copies There is No End: The Digitization of Manuscripts and Printed Books in Arabic Script," Columbia University Academic Commons (2016): https://doi.org/10.7916/D82F7NB4.
+[10] Bruce Fudge, Introduction to _A Hundred and One Nights_, trans. and ed. Bruce Fudge (New York: New York University Press, 2016), xiv-xxiii.
 
-[9] 
+[11] Dagmar A. Riedel, "Of Making Many Copies There is No End: The Digitization of Manuscripts and Printed Books in Arabic Script," Columbia University Academic Commons (2016): https://doi.org/10.7916/D82F7NB4.
 
-[10]
-
-[11]
-
-[12]
+[12] Ibid.
 
 [13]
 
