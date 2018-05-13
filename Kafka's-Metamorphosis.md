@@ -19,7 +19,10 @@ Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Ninete
 
 "The circulation of the weekly magazine Die Gartenlaube, which reached more than 400,000 in the 1870s, was boosted by the introduction of serialized novels"
 
-_The Metamorphosis_ was published in 1915, which is relatively modern compared to most other works in this course. _The Metamorphosis_ was initially published in a German literary magazine entitled "Die Weißen Blätter". 
+Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
+
+"In the span of one hundred years there occurred a 19-fold increase in the number of magazines and newspapers, from 371 in 1826 to 7,303 in 1930"
+
 
 **History of the Book: Disrupting Society from Tablet to Tablet**
 
