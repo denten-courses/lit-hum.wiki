@@ -65,9 +65,9 @@ technological media (Mediengründerzeit).” It was at this historical moment, 
 
 <h2>C. Images of Reading</h2>
 
-> "In the living room, as Gregor saw through the crack in the door, the gas was lit, but where on other occasions at this time of day the father was accustomed to read the afternoon newspaper in a loud voice to his mother and sometimes also to his sister, at the moment not a sound was audible. Now, perhaps  this  reading  aloud,  about  which  his  sister  always spoken and written to him, had recently fallen out of their general routine." (Page 28)
+> "In the living room, as Gregor saw through the crack in the door, the gas was lit, but where on other occasions at this time of day the father was accustomed to read the afternoon newspaper in a loud voice to his mother and sometimes also to his sister, at the moment not a sound was audible. Now, perhaps  this  reading  aloud,  about  which  his  sister  always spoken and written to him, had recently fallen out of their general routine."<sup>[5](#footnote5)</sup> (Page 28)
 
-> "On  this  very  evening  (Gregor  didn’t  remember  hear-ing the violin all through this period) it sounded from the kitchen. The lodgers had already ended their night meal, the middle one had pulled out a newspaper and had given each of  the  other  two  a  page,  and  they  were  now  leaning  back, reading and smoking." (Page 62)
+> "On  this  very  evening  (Gregor  didn’t  remember  hear-ing the violin all through this period) it sounded from the kitchen. The lodgers had already ended their night meal, the middle one had pulled out a newspaper and had given each of  the  other  two  a  page,  and  they  were  now  leaning  back, reading and smoking."<sup>[5](#footnote5)</sup> (Page 62)
 
 <h3>Footnotes</h3>
 
@@ -79,3 +79,6 @@ technological media (Mediengründerzeit).” It was at this historical moment, 
 <a name="footnote1">3</a>. “Europe before 1914.” n.d. The British Library. Accessed May 13, 2018. https://www.bl.uk/world-war-one/articles/europe-before-1914.
 
 <a name="footnote1">4</a>. Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
+
+<a name="footnote5">5</a>. Kafka, Franz. The Metamorphosis. New York: Bantam Books, 1986.
+
