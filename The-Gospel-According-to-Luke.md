@@ -41,8 +41,10 @@ Harris identified a threefold sine quibus non of mass literacy: extensive networ
 
 In the Gospel According to Luke (as well as other books in the Bible) there are multiple situations where reading is depicted. It is interesting because there are multiple examples where characters have no idea what they are reading or they aren’t reading at all. Instead they are listening to Jesus or his disciples deliver a sermon or message. For example, in Luke chapter 4, Jesus delivers a message to his listeners in a synagogue in Nazareth:
 
+
 Luke 4:16-21
 He stood up to read, 17 and the scroll of the prophet Isaiah was handed to him. Unrolling it, he found the place where it is written:
+
 18  “The Spirit of the Lord is on me,
 because he has anointed me
 to proclaim good news to the poor.
@@ -50,39 +52,52 @@ He has sent me to proclaim freedom for the prisoners
 and recovery of sight for the blind,
 to set the oppressed free,
 19  to proclaim the year of the Lord’s favor.”
+
 20 Then he rolled up the scroll, gave it back to the attendant and sat down. The eyes of everyone in the synagogue were fastened on him. 21 He began by saying to them, “Today this scripture is fulfilled in your hearing.”
+
 
 In Luke chapter 10, literacy is depicted differently as Jesus communicates with “an expert in the law.” Jesus asks the “lawyer” not to read the law that talks about eternal life, but for the “lawyer’s” interpretation of the law. This was very interesting because while reading was an extremely important skill, interpreting what was read was a totally different story:
 
+
 Luke 10:25-28
 25 On one occasion an expert in the law stood up to test Jesus. “Teacher,” he asked, “what must I do to inherit eternal life?”
+
 26  “What is written in the Law?”he replied. “How do you read it?”
+
 27He answered, “ ‘Love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind’ and, ‘Love your neighbor as yourself.’”
+
 28  “You have answered correctly,”Jesus replied. “Do this and you will live.”
 
+
 The act of reading was not only displayed in Luke but was also apparent throughout other books in the New Testament. In John chapter 7, Jesus is in the process of teaching the Jews during a festival. It was interesting to see the reaction that the Jews had when Jesus was teaching because they seemed amazed at the fact that Jesus wasn’t just well spoken, but through his speech it was apparent that he was very well educated:
+
 
 John: 7:14-18
 14 Not until halfway through the festival did Jesus go up to the temple courts and begin to teach. 15The Jews there were amazed and asked, “How did this man get such learning without having been taught?”
 16 Jesus answered, “My teaching is not my own. It comes from the one who sent me.17 Anyone who chooses to do the will of God will find out whether my teaching comes from God or whether I speak on my own.18 Whoever speaks on their own does so to gain personal glory, but he who seeks the glory of the one who sent him is a man of truth; there is nothing false about him.”
 
+
 In Acts chapter 4 the idea of education is present as Peter and John, two of the disciples of Jesus, realize that they were not educated, however, the men they were listening too were. In chapter 8 the apostle Philip finds a man reading, but this man has no idea what he is reading and doesn’t understand what is written:
 Acts: 4:13
 13 When they saw the courage of Peter and John and realized that they were unschooled, ordinary men, they were astonished and they took note that these men had been with Jesus.
+
 
 Acts: 8:30-35
 30Then Philip ran up to the chariot and heard the man reading Isaiah the prophet. “Do you understand what you are reading?” Philip asked.
 31“How can I,” he said, “unless someone explains it to me?” So he invited Philip to come up and sit with him.
 32 This is the passage of Scripture the eunuch was reading:
+
 “He was led like a sheep to the slaughter,
 and as a lamb before its shearer is silent,
 so he did not open his mouth.
 33 In his humiliation he was deprived of justice.
 Who can speak of his descendants?
 For his life was taken from the earth.”
+
 34 The eunuch asked Philip, “Tell me, please, who is the prophet talking about, himself or someone else?” 35 Then Philip began with that very passage of Scripture and told him the good news about Jesus.
 This imagery of reading and literacy in the Bible is similar to other examples because those who were literate seemed to either be close to Jesus or connected to him in some way. 
-In 1 Corinthians chapter 16, 
+
+ 
 1 Corinthians: 16:19-21
 19 The churches in the province of Asia send you greetings. Aquila and Priscilla greet you warmly in the Lord, and so does the church that meets at their house. 20All the brothers and sisters here send you greetings. Greet one another with a holy kiss.
 21I, Paul, write this greeting in my own hand.
