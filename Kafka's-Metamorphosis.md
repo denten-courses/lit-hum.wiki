@@ -58,8 +58,6 @@ https://books.google.com/books?id=tT1MDwAAQBAJ&printsec=frontcover&dq=The+Czech+
 <h3>Who (age, gender, class) reads? Where and how? What were the 
 practices of reading?</h3>
 
-[writing this message so we don't both work on this section at the same time]
-
 Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
 
 "The present chapter will explore this alleged transformation of German society by focusing on the close relations between newspaper-reading and advertising. It will show that the discourse on reading was shaped not only by feelings of decline of the educated bourgeoisie and its cultural authority, but was also part of the wider reaction to processes of commercialization and the attempts to organize and tame the emergence of a new consumer culture in Germany"
@@ -75,6 +73,9 @@ technological media (Mediengründerzeit).” It was at this historical moment, 
 
 
 <h2>C. Images of Reading</h2>
+
+[sorry meant this section]
+[writing this message so we don't both work on this section at the same time]
 
 > "In the living room, as Gregor saw through the crack in the door, the gas was lit, but where on other occasions at this time of day the father was accustomed to read the afternoon newspaper in a loud voice to his mother and sometimes also to his sister, at the moment not a sound was audible. Now, perhaps  this  reading  aloud,  about  which  his  sister  always spoken and written to him, had recently fallen out of their general routine."<sup>[5](#footnote5)</sup> (Page 28)
 
