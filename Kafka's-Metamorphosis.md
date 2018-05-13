@@ -17,6 +17,7 @@ _The Metamorphosis_ was published in 1915, which is relatively modern compared t
 <h3>How many books / manuscripts were published in this period?</h3>
 Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
 
+
 "The circulation of the weekly magazine Die Gartenlaube, which reached more than 400,000 in the 1870s, was boosted by the introduction of serialized novels"
 
 Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
