@@ -1,4 +1,4 @@
-## A. Synthesis
+## Synthesis
 
 ### Literacy and Context
 
