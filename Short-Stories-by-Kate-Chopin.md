@@ -1,6 +1,5 @@
 ## A. Synthesis
 
-**** hjg ****
 5-7 paragraphs synthesizing the material in the following sections. Do this part 
 last, in the second stage of the project, after the midterm.
 
