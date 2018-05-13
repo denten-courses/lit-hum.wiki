@@ -3,6 +3,10 @@
 
 ### Reading Practices
 
+As a result of the low literacy rates as well as the inability to copyright one’s work, there were very few professional writers in Spain at the time. Books were expensive and were typically only accessible to the upper class; thus, it was uncommon for a book to reach a vast audience. Cervantes himself did not have a formal education, but his father was a surgeon and had a vast collection of books, an unusual and highly prized possession during this period.
+
+Due to Spain’s slow development of literacy, communication was dominated almost exclusively by oral and visual means. There is much historical and literary evidence for the prominence of public readings that took place not only in schools and family households, but also in various types of social gatherings. Spanish culture during the sixteenth and seventeenth centuries was rich in songs, stories, proverbs, and tales. Furthermore, the teaching of Christian doctrine promoted the spread of oral culture, as it involved oral or visual tools (such as preaching, confession, images, and ornaments) more so than reading or writing. Knowledge was shared in the environment of confraternities, religious festivals, and the clerical atmosphere of daily life. However, despite this dominance of oral culture, the written culture of the literate minority was not insubstantial. In fact, there were “powerful intermediaries” between the two, such as popular theater, religious poetry, and mystery plays. Written culture preserved the oral, folkloric, and popular tradition; for example, popular versions of stories, songs, and histories were incorporated into printed compilations.
+
 ### Images of Reading in the Novel
 
 
