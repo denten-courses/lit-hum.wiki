@@ -1,5 +1,5 @@
 ## A. Synthesis
-### Publications and Literacy Rates
+### Publications and Reception
 
 _Don Quixote_ was published during the Spanish Golden Age (1492-1659), a period marked by flourishing progress in literature, music, and art. During the 1590s, Cervantes was imprisoned for the defalcation of a government agent and for failure to pay his debt. It is believed by most scholars that Cervantes wrote Don Quixote during this time in prison. Because of these circumstances and his poor childhood, his works are considered to be a satirical comedy of Spain's rigid chivalry or a criticism of the social hierarchy prevalent.
 
