@@ -1,4 +1,4 @@
-**A. Synthesis**
+[[my internal link|internal-ref]]**A. Synthesis**
 
 **B. Social Context** (clean up this section)
 
