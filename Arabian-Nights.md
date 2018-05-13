@@ -2,7 +2,7 @@
 
 **B. Social Context** 
 
-I extracted useful information about the social context of storytelling and the proliferation of manuscripts:
+I extracted useful information about the social context of storytelling and the proliferation of manuscripts, with particular emphasis on the _Nights_.
 
 >"The stories of the _Nights_ are of various ethnic origins, Indian, Persian, and Arabic. In the process of telling and retelling, they were modified to conform to the general life and customs of the Arab society that adapted them and to the particular conditions of that society at a particular time. They were also modified...to suit the role of the storyteller or the demand of the occasion."[1]
 
