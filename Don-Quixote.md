@@ -1,7 +1,5 @@
 ## A. Synthesis
-### Publications
-
-### Literacy Rates
+### Publications and Literacy Rates
 
 ### Reading Practices
 
