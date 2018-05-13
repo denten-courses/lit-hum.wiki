@@ -1,12 +1,8 @@
 **A. Synthesis**
 
-**B. Social Context** (clean up this section)
+**B. Social Context** 
 
-(My observations): When we study these folk tales, we should remember that they were not compiled in this collective format until the early eighteenth century, when both British and French Orientalist scholars finished their first translations. Also, these stories were heavily sanitized in translation, though we are now fortunate to have texts closer to the originals. While this intended synthesis is not a study of European disfigurement of the _Arabian Nights_, an analysis of Orientalist representations of the tales' settings and peoples (all the way from North Africa to India) would be quite interesting. 
-
-The main takeaway from my research has been that medieval Islamic society was quite bookish - containing massive amounts of both high, middle, and low literature. Children, women, and men were generally literate, but we need to define "literacy" first. Literacy extended across social classes, just as enjoyment of the _Arabian Nights_ tales extended across social classes. 
-
-From Husain Haddawy, "Dissemination and Manuscripts," in _The Arabian Nights_, (New York: W. W. Norton & Company, 1990), xi-xiii, I extracted useful information about the social context of storytelling and the proliferation of manuscripts:
+From Husain Haddawy, "Dissemination and Manuscripts," in _The Arabian Nights_, (New York: W. W. Norton & Company, 1990), xi-xiii, I extracted useful information about the social context of storytelling and the proliferation of manuscripts:[1]
 
 >"The stories of the _Nights_ are of various ethnic origins, Indian, Persian, and Arabic. In the process of telling and retelling, they were modified to conform to the general life and customs of the Arab society that adapted them and to the particular conditions of that society at a particular time. They were also modified...to suit the role of the storyteller or the demand of the occasion... (p. xi).
 
@@ -78,3 +74,5 @@ See frame story for the initial set-up of the story-within-a-story narrative:
 >"The vizier went down, repeated the king's message to his daughter, and said, 'May God not deprive me of you.' She was very happy and, after preparing herself and packing what she needed, went to her younger sister, Dinarzad, and said, 'Sister, listen well to what I am telling you. When I go to the king, I will send for you, and when you come and see that the king has finished with me, say, '"Sister, if you are not sleepy, tell us a story."' Then I will begin to tell a story, and it will cause the king to stop his practice, save myself, and deliver the people.' Dinarzad replied, 'Very well...'
 
 >...Shahrazad turned to King Shahrayar and said, 'May I have your permission to tell a story?' He replied, 'Yes,' and Shahrazad was very happy and said, 'Listen.'" (p. 16).
+
+[1] john
