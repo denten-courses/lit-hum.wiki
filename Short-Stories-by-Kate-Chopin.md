@@ -5,7 +5,7 @@ last, in the second stage of the project, after the midterm.
 
 ## B. Social Context
 
-Written in 1894
+"The Story of An Hour" was written in 1894 in Louisiana, USA and first published in Vogue as "The Dream of An Hour," then published in St. Louis Life the next year as "The Story of An Hour."
 
 ### Background Information on Short Stories
 
