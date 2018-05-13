@@ -2,7 +2,7 @@
 
 **B. Social Context** 
 
-We should begin with an encyclopedic textual context and history of the _Nights_:
+We should begin with an encyclopedic contextualization and history of the _Nights_:
 
 >"The collection derives from an earlier Persian book [and ancient Indian models] named Hazār Afsāna (A thousand stories)... note that the Arabic translation is commonly known as Alf Layla (A Thousand Nights). Ibn al-Nadīm also mentions the general design of the work's frame-tale and explicitly states that he had seen the book on various occasions 'in its entirety'...Ibn al-Nadīm's evaluation of the collection as 'a poor book with silly tales' characterises the attitude of the learned, both contemporary and modern, and disregards the fact that the collection's tales were obviously enjoyed by the indigenous popular audience."[1]
 
