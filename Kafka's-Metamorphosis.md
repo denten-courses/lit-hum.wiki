@@ -12,7 +12,12 @@ However, the proliferation of newspapers and advertisements begged the question 
 
 
 <h2>B. Social Context</h2>
+_The Metamorphosis_ was published in 1915, which is relatively modern compared to most other works in this course. _The Metamorphosis_ was initially published in a German literary magazine entitled "Die Weißen Blätter". 
+
 <h3>How many books / manuscripts were published in this period?</h3>
+Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
+
+"The circulation of the weekly magazine Die Gartenlaube, which reached more than 400,000 in the 1870s, was boosted by the introduction of serialized novels"
 
 _The Metamorphosis_ was published in 1915, which is relatively modern compared to most other works in this course. _The Metamorphosis_ was initially published in a German literary magazine entitled "Die Weißen Blätter". 
 
