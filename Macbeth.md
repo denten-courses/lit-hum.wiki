@@ -28,8 +28,9 @@ While England was consumed with the Gunpowder trials for treason against the Kin
 
 Equivocation, which is to evade the truth by using ambiguous language so that the truth remains unclear, was associated with the Catholics who had to deny their association with the Gunpowder Plot.<sup>[1](#footnote1)</sup> In _Macbeth_, the witches are arguably representations of equivocators who speak in ambiguous language. Their use of phrases like 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) show how language can have multiple meanings and underscore the theme of equivocation. <sup>[1](#footnote1)</sup> The most prevalent moment where the witches act as equivocators are when they tell Macbeth of his future using riddles. Their ambiguous language gives Macbeth a false confidence that he is destined to be king, fostering deception and ultimately leading to disaster.<sup>[1](#footnote1)</sup> 
 
-***
-## C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
+### C: Images of Reading, Storytelling, Translation, Adaptation, or Interpretation
+
+Overall, _Macbeth_ represents reading, storytelling, and interpretation to be flexible and adaptable to a person's will. This can be seen in four moments of the play: The telling of the prophecy, Macbeth's reaction to the prophecy, Lady Macbeth's two reactions to Macbeth's letter about the prophecy.
 
 ### The Prophecy
 An example of storytelling, interpretation and reading
@@ -76,7 +77,7 @@ continued prophecy to Banquo:
 >
 > Banquo and Macbeth, all hail!
 
-The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's set fate or just a tale that motivates Macbeth to reach for the throne of his free will. The ambiguity of the situation presents the prophecy a story rather than the truth. This instance of storytelling illustrates a story's impact and reach, despite having a small original audience.
+The prophecy can be interpreted as a form of storytelling. A clear conflict in the play is whether the prophecy is Macbeth's fate or just a tale that motivates Macbeth to reach for the throne using free will. The ambiguity of the situation presents the prophecy a story rather than the truth. This instance of storytelling illustrates a story's impact and reach, despite having a small original audience.
 
 Macbeth's interpretation/reaction to the prophecy:
 (I.iii.140-155)
@@ -229,6 +230,7 @@ Lady Macbeth's second soliloquy and continued reaction to the prophecy:
 
 
 This is a scene of adaptation. The bolded words show Lady Macbeth's reaction to reading Macbeth's letter and her interpretation of the prophecy. Lady Macbeth adapts the prophecy to suit herself and twists the words to imply that she must kill Duncan for Macbeth to be king. Thus, she also adjusts herself by asking the spirits to "unsex" her and come to her "woman's breasts/and take [her] milk for gall." She asks the spirits to take away the womanhood that may "shake" her purpose, in order to fulfill the prophecy she has internalized as a call for murder.
+
 ***
 
 ## Section B: Social Context
