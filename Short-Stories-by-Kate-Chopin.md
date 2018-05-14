@@ -45,6 +45,10 @@ Illiteracy rate was 13.3.
 
 National Assessment of Adult Literacy (NAAL). 120 Years of Literacy. National Center for Education Statistics (NCES), n.d. https://nces.ed.gov/naal/lit_history.asp.
 
+>... the society pages indicate that Vogue readers were concerned with [the issue of women having to choose between passion and money] since the magazine copiously reports not only the engagements and alliances of the wealthy, but also the balls and dinners they give and the vacations they take. The magazine thrived on readers having an interest in those who are in the upper class, and yet Chopin laughs at them when she has Nathalie appear the fool.
+
+Ostman, Heather. "Kate Chopin in Vogue: Establishing a Textual Context for A Vocation and a Voice." In Kate Chopin in the Twenty-First Century: New Critical Essays, 53-72. Newcastle: Cambridge Scholars, 2008.
+
 ### Change in Womanhood in the Late 19th Century
 
 Traditional roles of women restricted them in homes, but moral superiority, need for workers, and education paved the road for feminism.
