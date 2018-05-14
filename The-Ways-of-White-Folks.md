@@ -11,6 +11,8 @@ James Mercer Langston Hughes (February 1, 1902 – May 22, 1967), from Joplin, M
 
 The book was written during a time of unprecedented economic and artistic self-determinism for African Americans. Many of the black writers who came before this period were more concerned with the notion of minimizing the perception of African Americans as other by drawing attention away from their blackness and towards their American-ness. This idea was largely rejected by the members of the Harlem Renaissance, who sought to reconcile blackness with American-ness, and thereby bring an end to the double consciousness which W. E. B. DuBois writes about in _Souls of Black Folks_
 
+One thing that sets Hughes apart from his contemporaries was his focus on 'low-class' African Americans. This was in contrast with W.E.B. 
+
 
 ### Images of Reading
 
