@@ -36,7 +36,7 @@ Perhaps the most powerful instance of storytelling occurs in the eighth story of
 
 _The Decameron_ shows that reading/storytelling and its interpretation are much more than empty words. These words bring with them a spirit or intent, and these intentions have very powerful societal consequences. Whether the nature of stories is for education, escapism, or both, what readers take away from the content is in the end up to various forms of interpretation. 
 
-Footnotes
+### Footnotes
 
 1. William Robins, “The Case of the Court Entertainer: Popular Culture, Intertextual Dialogue, and the Early Circulation of Boccaccio’s Decameron,” Speculum 92, no. 1 (2017): 1-35.
 2. “Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
@@ -59,7 +59,7 @@ Footnotes
 19. “Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
 20. Jonathan Usher, “Boccaccio on Readers and Reading,” Heliotropia, Accessed May 13, 2018, http://www.heliotropia.org/01-01/usher.pdf.
 
-Bibliography
+### Bibliography
 
 Acocella, Joan. “Renaissance Man.” The New Yorker. Nov. 11, 2013. 
    https://www.newyorker.com/magazine/2013/11/11/renaissance-man-4.
