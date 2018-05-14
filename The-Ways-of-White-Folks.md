@@ -2,7 +2,7 @@
 
 ### Synthesis
 
-_The Ways of White Folks_ is a collection of short stories by Langston Hughes. It was published in 1934, at a time when illiteracy was at only 4.3 percent in the United States. However the illiteracy rate among white folks was 3 percent, as opposed to the 16.4 percent among non-whites. This reflects a racial disparity in literacy rates, however, not significant enough to affect the reception of the book. The book is part of the Harlem Renaissance which arose as a result of the "Great Migration" of black Americans northward and the economic and social boom of the 1920's.
+_The Ways of White Folks_ is a collection of short stories by Langston Hughes. It was published in 1934, at a time when illiteracy was at only 4.3 percent in the United States. However the illiteracy rate among white folks was 3 percent, as opposed to the 16.4 percent among non-whites.<sup>[2](#footnote1)</sup> This reflects a racial disparity in literacy rates, however, not significant enough to affect the reception of the book. The book is part of the Harlem Renaissance which arose as a result of the "Great Migration" of black Americans northward and the economic and social boom of the 1920's.
 
 James Mercer Langston Hughes (February 1, 1902 – May 22, 1967), from Joplin, Missouri, was one of the most highly regarded African American authors of his time. He captured the culture, the music, and the inequity of 1930's New York through his use of jazz poetry and short fiction. His style is simple, unadorned, bold and poignant. He deals with issues of class, gender, sexuality, and race. 
 
