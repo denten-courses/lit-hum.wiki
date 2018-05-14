@@ -6,7 +6,7 @@ Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the
 
 ### Where and how?
 
-In Eatonville, Florida, an all black city. In a place where Janie went to thinking she had found her natural love and where she would fit in with people of her kind, she got neither. Eatonville seems like a symbol of false hope in the story for Janie. She goes there thinking things will be perfect and thinking that she has found what she has been in search of. In reality going to Eatonville leaves Janie feeling as if she will never end her quest for his true natural connection. In a place where she would seem to be so close to completing this quest, she was still so distant and it seems as if she will give up on her search after being discouraged by this false happiness. 
+In Eatonville, Florida, an all black city. In a place where Janie moved to thinking that she had found her true love and where she would fit in with people of her kind, but got neither. Eatonville seems like a symbol of false hope in the story for Janie. She goes there thinking things will be perfect and thinking that she has found what she has been in search of. In reality, going to Eatonville left Janie feeling as if she would never end her quest for true love and happiness. In this place, it seemed as if Janie was going to give up on her search after being discouraged by this false happiness. 
 
 
 ### Images of Reading in the Novel
