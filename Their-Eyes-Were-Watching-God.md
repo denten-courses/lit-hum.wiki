@@ -52,6 +52,8 @@ Most people could read during this time. Hurston's target audience was African A
 
 Eatonville, Florida
 
+An all black city. A place where Janie went to thinking she had found her natural love and where she would fit in with people of her kind, she got neither. Eatonville seems like a symbol of false hope in the story for Janie. She goes there thinking things will be perfect and thinking that she has found what she has been in search of. In reality going to Eatonville leaves Janie feeling as if she will never end her quest for his true natural connection. In a place where she would seem to be so close to completing this quest, she was still so distant and it seems as if she will give up on her search after being discouraged by this false happiness. 
+
 **What were the practices of reading?**
 
 *Quote*: > "She was stretched on her back beneath the pear tree soaking in
