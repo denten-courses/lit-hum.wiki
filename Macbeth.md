@@ -310,6 +310,20 @@ Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources,
 > - "The witches are the clear equivocators who speak in riddles to foretell Macbeth's furore and to deceive him with a false sense of security...Lines such s 'Fair is foul and foul is fair' (I.i.11) and 'nothing is, but what is not'(I.iii.142) echo throughout the play, emphasizing how ambiguities and uncertainties about language can foster deception and lead to corrupted values and moral chaos" (57).
 ***
 
+Wills, Gary. "Witches and Jesuits: Shakespeare's Macbeth." Oxford University Press, 1996: https://books.google.com/books?id=7vXV585BiYYC&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false.
+
+> “If we were to see “sneak attack” used over and over in 1942, no matter what the context, we would recognize that those hearing the words could not help but connect them somehow with the 1941 raid on Pearl Harbor. In the same way, when we see words like “vault” and “train” (noun) and “min” (verb) repeatedly used in the literature (in and outside the theater) of 1606, we have to catch echoes of those words’ canonical use to describe what the Powder Plotters tried to do - blow up the entire government of England. The event and its aftermath … established the atmosphere in which people attended the theater in 1606 (just as surely as Pearl Harbor established the atmosphere in which people attended movies in 1942 and 1943)” (8-9).
+
+> “King James and his counselors promoted an official interpretation of the Powder Treason. Their aim was to achieve a quick consensus in the interpretation of unsettling events, so the nation would not be riven by random energies of doubt, or recrimination, or retaliation. Jack Ruby reacted to the killing of John Kennedy with his own reciprocating crime, and President Johnson did not want a nation full of Jack Rubys. Nor did King James want a country full of private vengeance-seekers initiating a reign of terror against Catholics. In fact, the Plot gave him his best opportunity to separate loyal and moderate Catholics from the mad extremists of the Plot … For this effort, the isolation of Jesuits as the specific source of evil was very important” (15).
+
+> “The proof that God delivered James was the inspiration - beyond even his normal capacity - that allowed the King to divine the hidden meaning in the letter that betrayed the Plot. That letter, sent to warn a friend of the Plotters away from the Parliament on the fifth, spoke of a “blow” to be “received” during this session of Parliament. A blow struck is the obvious sense. But the Kind, whose father died by gunpowder, had a mysterious hunch that “blow up” was meant, and he ordered a search to be made for blowing-up materials. This was a mystical experience his preachers would celebrate and elaborate on for years to come; but he set the theme for all their variations” (19).
+
+> “Wordplay on the various forms of “blow” would be common in accounts of the Plot, or in references to it” (20).
+
+> “Barlow also began the long playing of Fawkes’ name, which rhymed at the time with fox” (21).
+
+> “Another theme that would become a staple of Plot ideology was that of ‘the pit they dug, they fell in’” (21).
+
 ##C: Images of Reading, Storytelling, Adaptation or Interpretation:
 
 - I.iii.51-53 Witches give Macbeth their prophecy
