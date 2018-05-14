@@ -336,3 +336,5 @@ Nostbakken, Faith. Understanding Macbeth: A Student Casebook to Issues, Sources,
 <a name="footnote1">3</a>. Paul, Henry N. The Royal Play of Macbeth. New York, New York: Macmillan Company, 1948.
 
 <a name="footnote1">4</a>. Sharon Alker, and Holly Faith Nelson. "Macbeth", the Jacobean Scot, and the Politics of the Union." Studies in English Literature, 1500-1900 47, no. 2 (2007): 379-401. http://www.jstor.org/stable/4625116.
+
+<a name="footnote1">5</a>. Wills, Gary. "Witches and Jesuits: Shakespeare's Macbeth.": Oxford University Press 1996. https://books.google.com/books?id=7vXV585BiYYC&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false.
