@@ -70,7 +70,7 @@ In Eatonville, Florida, an all black city. In a place where Janie went to thinki
 *Explanation*: Here Janie has gained freedom. Most of the time a woman would be distraught if they lost their husband but Janie here seems to be relieved. She lets her hair down symbolizing her freedom and lack of need to be woman-like for anyone. Jody passes and she now has no responsibilities to be a perfect wife. This quote represents the pressures of women in marriage at the time. Women were constantly judged and challenged to be perfect and to fit the image of what a woman was supposed to be like, Janie letting her hair down shows how women at the time were in a way set free when they no longer had this pressure to be a perfect lady or wife. 
 
 
-### Foot Notes
+### Footnotes
 
 <a name="footnote1">1</a>. https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
 
