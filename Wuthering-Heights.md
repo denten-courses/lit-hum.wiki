@@ -1,4 +1,4 @@
-**Synthesis**
+### Synthesis
 Victorian England was notable for its increase in literacy rates and the popularization of novels that occurred (and the culture of reading for pleasure that developed with it). Reading grew more common across all classes. The female literacy rate shot up, though women still lagged slightly behind men. And, due to the rise of charitable institutions funded by philanthropists/religious groups that wanted to educate the masses, more and more working-class citizens learned how to read and write as well. Books grew cheaper, too, and were more frequently borrowed and lent by people and small libraries.
 
 As reading grew more popular, illiteracy grew to be an embarrassment, a laughable offense in the eyes of more than just the upper crust. This is visible in _Wuthering Heights_: Hareton is alienated because he cannot read. He becomes more civil and acceptable once Catherine teaches him to; moreover, he develops as a person, reflecting the Victorian-era belief in self-improvement through education.
@@ -8,7 +8,7 @@ This time period is also notable for the rise of the novel. Though not a new gen
 In this way, the developments during the Victorian era formed today's "reading culture": high literacy rates, relatively easy access to texts, and the development of the novel all were visible in this time and are still today.
 
 
-**Social context**
+### Social context
 Victorian England saw a rise in literacy rates, especially among upper-class men (though women caught up in the 1890s). The overall rate jumped from 53% in 1820 to 76% in 1870 (2). This is likely due to the increased standards of education for the lower classes in England in the late eighteenth and early nineteenth centuries.
 
 From Devon Lemire, "A Historiographical Survey of Literacy in Britain between 1780 and 1830": "It seems probable the increased education for the poor and working classes in Britain in the late eighteenth and early nineteenth centuries was an important factor contributing to the rise of literacy. The upper classes, of course, were able to send their sons to public schools and universities, which had become fairly restrictive. Conversely, the lower classes, who usually couldn’t afford the public schools, sent their children to charity schools or slightly higher class schools that had been endowed. Religious organizations or secular philanthropists who supported elementary education for the masses generally ran these schools." (1)
@@ -30,7 +30,7 @@ Flint: "Other novels were published from the first in volume form. Until the ear
 2. Roser, Max and Ortiz-Ospina, Esteban. "Literacy." OurWorldInData.org, 2018, https://ourworldindata.org/literacy.
 3. Flint, Kate. "Victorian readers." Discovering Literature, 15 May 2014, https://www.bl.uk/romantics-and-victorians/articles/victorian-readers.
 
-**Images of reading**
+### Images of reading
 The most important scenes involving books and reading take place towards the end of the novel, when the young Catherine teaches Hareton how to read. Literacy is clearly a civilizing marker, as the characters who can read are consistently portrayed as more socially acceptable - and more human - than those who cannot or do not. Reading allows for refinement, for better communication, and for a better connection with one's own emotions.
 
 Chapter 21: Hareton can't read
@@ -51,7 +51,7 @@ In the end, Hareton transforms from a dirty, uncared-for wretch to a "respectabl
 
 
 
-**Theme of Landscape**
+### Theme of Landscape
 
 Furthermore on the discussion of Heathcliff's inability to read and how it reflects his social class, this recognition of illiteracy is a strong indicator of the differences between the portrayed landscapes of Wuthering Heights vs the Thrushcross Grange. Heathcliff's background alone is very important as it sets the tone for Wuthering Heights and the expectations of the people who live there. Being an orphan who was once brought to the Trushcross Grange, Heathcliff never truly felt like he belonged at the Trushcross Grange, nor was he very welcome there either, specifically by Hindley. 
 
