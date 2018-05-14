@@ -73,9 +73,10 @@ Ortiz-Ospina, Esteban and Max Roser. “Literacy.” Our World in Data. Accessed
 
 Rickel, Rachel D. “The Black Death and Giovanni Boccaccio’s The Decameron’s Portrayal of 			Merchant Mentality,” (2013): 8.
 
-Robins, William. “The Case of the Court Entertainer: Popular Culture, Intertextual Dialogue, and 	the Early Circulation of Boccaccio’s Decameron.” Speculum 92, no. 1 (2017): 1-35.
+Robins, William. “The Case of the Court Entertainer: Popular Culture, Intertextual Dialogue, and the Early Circulation of Boccaccio’s Decameron.” Speculum 92, no. 1 (2017): 1-35.
 
-Roser, Max. “Books.” Our World in Data. Accessed May 13, 2018. http://						www.ourworldindata.org/books#production-of-manuscripts-and-books-from-500-				to-1800.
+Roser, Max. “Books.” Our World in Data. Accessed May 13, 2018. http://						www.ourworldindata.org/books#production-of-manuscripts-and-books-from-500-to-1800.
+
 Simkin, John. “Education in the Middle Ages.” Spartacus Educational. Accessed May 13, 2018. 			http://www.spartacus-educational.com/YALDeducation.htm.
 
 “The Black Plague.” All Empires. Accessed May 13, 2018. http://www.allempires.com/article/			index.php?q=the_black_plague.
