@@ -45,9 +45,17 @@ Illiteracy rate was 13.3.
 
 National Assessment of Adult Literacy (NAAL). 120 Years of Literacy. National Center for Education Statistics (NCES), n.d. https://nces.ed.gov/naal/lit_history.asp.
 
+### Reception of Kate Chopin and the Short Story
+
 >... the society pages indicate that _Vogue_ readers were concerned with [the issue of women having to choose between passion and money] since the magazine copiously reports not only the engagements and alliances of the wealthy, but also the balls and dinners they give and the vacations they take. The magazine thrived on readers having an interest in those who are in the upper class, and yet Chopin laughs at them when she has Nathalie appear the fool.
 
 Ostman, Heather. "Kate Chopin in _Vogue_: Establishing a Textual Context for _A Vocation and a Voice_." In Kate Chopin in the Twenty-First Century: New Critical Essays, 53-72. Newcastle: Cambridge Scholars, 2008.
+
+Critics suggest that Kate Chopin... 
+
+>had to have her heroine die in order to make the story publishable
+
+Toth, Emily. Unveiling Kate Chopin, 10. Jackson: University Press of Mississippi, 1999.
 
 ### Change in Womanhood in the Late 19th Century
 
