@@ -1,12 +1,10 @@
 **A. Synthesis**
 
-Preface: 
+_Preface _
 
 The Arabian Nights tales were not compiled in the collective format known to contemporary readers until the early eighteenth century, when British and French Orientalists finished their first translations.  The stories originated in Persian and Indian oral traditions, gradually moving into the Arab literary scene from the ninth century onward, when they were translated and repurposed for Arab societies’ pleasure. The frame narrative, which was the nucleus of the stories, however remained undisturbed. Also, these stories were heavily sanitized in translation, though we are now fortunate to have texts closer to the originals. While this intended synthesis is not a study of European disfigurement of the Arabian Nights, an analysis of Orientalist representations of the tales' settings and peoples (all the way from North Africa to India) would be important.
 
-Cite Marzloph and Haddaway
-
-Reading Culture:
+_Reading Cultures_
 
 The medieval Islamic society in which the Nights were compiled and circulated was characteristically literate – meaning, it featured massive amounts of high, middle, and low culture that spanned many literary and artistic forms (Shoshan). Literacy, however, must be evaluated carefully with a conscious attempt to avoid an anachronistic historical construction of a premodern society. The definition of the scope of literacy, moreover, should not be constrained merely to “reading.” Doing so would, as the following synthesis argues, unfairly limit the thriving literary culture of medieval Islamic society.
 
