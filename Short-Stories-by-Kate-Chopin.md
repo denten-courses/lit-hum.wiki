@@ -76,7 +76,68 @@ engaged in producing fiction which sought to initiate social change.
 Stowe and Warner, in particular, produced two of the most socially influential
 novels of the time with Uncle Tom's Cabin (1852) and The Wide, Wide
 World (1851), respectively.
-...Yet the most important trait of the New Woman was her assertion of her right, not just to an education or a job outside the home, but to a career, which met her personal needs and fulfilled her interests.' Rejecting
+...Though the Public Woman image led to increased freedom for women,
+for the generation of women who sprang from their "public" mothers, it
+was not enough. During the 1880s and 1890s, the New Woman emerged,
+as the daughters who had watched their mothers struggle for public access
+came into adulthood. While their mothers had been satisfied with gaining
+a minimal amount of public stature and some independence and control
+over their lives, their daughters were not willing to settle for these:
+They were the daughters of the new bourgeois matrons, and their dreeuns
+were heralded by die clubs and organizations their mothers had created
+and the role expansion those mothers had secured. Yet, ironically, their
+mothers' achievements only spurred the daughters' determination to
+create radically different roles for themselves. (Smith-Rosenberg 247)
+Primarily middle- and upper-class, these young women demanded rights
+which their mothers would barely have imagined. The New Woman phase
+of the Woman Movement focused primarily on entirely "emancipating"
+women from the social expectations and conventions forced upon them
+by tradition. Based on the Enlightenment Rationalists' belief in "the natural
+rights and liberties of all humans [and aknowledging] women's demands
+for the removal of social barriers 'arbitrarily' designated by sex," it
+Changing Ideals of Womanhood 199
+"provoked ... analyses of gender differences, and justified claims to liberties
+and opportunities equal to men" for women (Cott 16-17). Participants
+in this phase of the Woman Movement were interested in gaining greater
+access to education, employment, and economic and civic rights, and in
+changing expectations concerning personal behavior. They believed that
+gender, no more than race, should determine human rights or a person's
+sphere of living.
+The New Woman is closely associated with the new women's colleges
+that emerged in the late nineteenth century. Education was one of the
+New Woman's "first self-conscious demands," and she turned these institutions
+into "a potentially revolutionary social force" (Smith-Rosenberg
+247). The New Woman demanded the right to attend college, and not just
+at women's colleges. For the first time, young women began to venture
+into male universities:
+Laden with hatboxes, ball gowns, and lace antimacassars, they searched
+[at these centers of learrung] for .. . intellectual exdtement[,].. for roles
+that were not ladylike and were fulfilling. . . . [T]he coeds' demands
+were .. . radical. They sought not an equal education but an identical
+education. The same ceremonies would mark their acquisition of the
+same degree. On a daily basis they would meet with young men to
+assert their intellectual equality, perhaps to demonstrate their scholarly
+superiority. And they would do so witiiout any of the protective rituals
+that surrounded "visiting" between young women and men within the
+Victorian home. (Smith-Rosenberg 249-50)
+The New Woman met a great deal of resistance within male universities.
+Not only did she suffer from homesickness, but she was snubbed by her
+male peers, who greatly resented her "invasion," and subjected her to
+ridicule and harassment. However, she persisted in her desire to attain
+educational equality.
+In an effort to gain emotional support as she pursued education, the
+New Woman turned to other female students. A "sisterhood" was established
+in which jimior and senior women adopted freshman and sophomore
+women as "sisters." Within this sisterhood, female students who
+were successfully navigating the male-dominated academia served as
+mentors for other women determined to do the same. Small gifts, such as
+"fruit and flowers," combined with social events and other planned activities,
+brought young women together: "In a strange and, at times, frightening
+environment, rituals that drew on traditional female expressions of
+affection eased the way for the New Woman pioneers" (Smith-Rosenberg
+250). These women relied on support from each other in order to withstand
+the trials of paving new paths for all women.
+Yet the most important trait of the New Woman was her assertion of her right, not just to an education or a job outside the home, but to a career, which met her personal needs and fulfilled her interests.' Rejecting
 marriage and motherhood, she turned to a career for emotional and
 intellectual fulfillment: "From the 1870s through the 1920s, between 40
 and 60 percent of women college graduates did not marry, at a time when
