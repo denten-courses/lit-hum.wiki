@@ -23,6 +23,7 @@ guilds were no longer in control.
  A guild is an organized group of people who have joined together because they share the same job or interest.
  Publishers no longer needed a background in printing. Instead they needed to be creative, independent, and adventurous entrepreneurs. They now had to be knowledgeable about the market in order to make decisions that fit the demand. Their role was to make decisions about price, paper quality, format, advertising, and distribution. It was also at this time that publishers started to develop their own niches. Karl Baedeker, for instance published guidebooks. This more specialized way of publishing replaced what came before it and is similar to what we still see today. By disrupting the publishing industry we now have publishers who are experts in their areas."<sup>[5]</sup> (Pages 93-94)
 
+Changing attitudes towards and purposes for publication were also influenced by the development of new not necessarily textual forms of media such as the gramophone, film, and the typewriter. These technologies eliminated print media's monopoly on the representation of information and forced publications to seek new strategies to create and maintain their readership<sup>[6]</sup>.
 
 <h3>What were the literacy rates?</h3>
 
@@ -105,6 +106,8 @@ Both explicit images of reading that appear in Kafka's Metamorphosis depict the 
 
 <a name="footnote1">4</a>. Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
 
-<a name="footnote7">7</a>. Kafka, Franz. The Metamorphosis. New York: Bantam Books, 1986.
+<a name="footnote5">5</a>. Adams, Alyssa et al. History of the Book: Disrupting Society from Tablet to Tablet. Monmouth, OR: Western Oregon University, 2015.
 
-<a name="footnote9">5</a>. 
+<a name="footnote6">6</a>. Whitney, Tyler. "Spaces of the Ear: Literature, Media, and the Science of Sound, 1870-1930." Master's thesis, Columbia University, 2013.
+
+<a name="footnote7">7</a>. Kafka, Franz. The Metamorphosis. New York: Bantam Books, 1986.
