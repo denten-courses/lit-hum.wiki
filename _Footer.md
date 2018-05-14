@@ -1,6 +1,6 @@
 <a name="footnote1">1</a>. 
 
-<a name="footnote1">2</a>. `
+<a name="footnote1">2</a>. 
 
 <a name="footnote1">3</a>. 
 
