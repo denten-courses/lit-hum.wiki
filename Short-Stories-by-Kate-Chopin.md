@@ -17,7 +17,8 @@ Gibbs, Beverly Jean. "Impressionism as a Literary Movement." The Modern Language
 
 Modernism began in the late 19th and early 20th centuries, mainly in Europe and North America, and is characterized by a very self-conscious break with traditional ways of writing, motivated by a loss of innocence and a strong disillusionment with tradition.
 
->From a literary perspective, the main characteristics of modernism include: * an emphasis on impressionism and subjectivity in writing (and in visual arts as well); an emphasis on HOW seeing (or reading or perception itself) takes place, rather than on WHAT is perceived. An example of this would be stream-of-consciousness writing.
+>From a literary perspective, the main characteristics of modernism include:
+* an emphasis on impressionism and subjectivity in writing (and in visual arts as well); an emphasis on HOW seeing (or reading or perception itself) takes place, rather than on WHAT is perceived. An example of this would be stream-of-consciousness writing.
 * a movement away from the apparent objectivity provided by omniscient third-person narrators, fixed narrative points of view, and clear-cut moral positions. Faulkner's multiply-narrated stories are an example of this aspect of modernism.
 * a blurring of distinctions between genres, so that poetry seems more documentary (as in T.S. Eliot or ee cummings) and prose seems more poetic (as in Woolf or Joyce).
 * an emphasis on fragmented forms, discontinuous narratives, and random-seeming collages of different materials.
