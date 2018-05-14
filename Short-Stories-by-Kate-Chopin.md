@@ -78,3 +78,25 @@ Cruea, Susan M. Changing Ideals of Womanhood During the Nineteenth-Century Woman
 ... But now there was a dull stare in her eyes, whose gaze was fixed away off yonder on one of those patches of blue sky. It was not a glance of reflection, but rather indicated a suspension of intelligent thought.
 There was something coming to her and she was waiting for it, fearfully. What was it? She did not know; it was too subtle and elusive to name. But she felt it, creeping out of the sky, reaching toward her through the sounds, the scents, the color that filled the air.
 Now her bosom rose and fell tumultuously. She was beginning to recognize this thing that was approaching to possess her, and she was striving to beat it back with her will--as powerless as her two white slender hands would have been. When she abandoned herself a little whispered word escaped her slightly parted lips. She said it over and over under the breath: "free, free, free!"
+
+## Footnotes
+
+<a name="footnote1">1</a>. 
+
+<a name="footnote1">2</a>. 
+
+<a name="footnote1">3</a>. 
+
+<a name="footnote1">4</a>. 
+
+<a name="footnote1">5</a>. 
+
+<a name="footnote1">6</a>. 
+
+<a name="footnote1">7</a>. 
+ 
+<a name="footnote1">8</a>. 
+
+<a name="footnote1">9</a>. 
+
+<a name="footnote1">10</a>. 
