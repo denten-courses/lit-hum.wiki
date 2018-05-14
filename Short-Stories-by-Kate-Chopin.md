@@ -5,7 +5,7 @@ last, in the second stage of the project, after the midterm.
 
 ## B. Secondary Sources
 
-"The Story of An Hour" was written in 1894 in Louisiana, USA and first published in Vogue as "The Dream of An Hour," then published in St. Louis Life the next year as "The Story of An Hour."
+"The Story of an Hour" was written in 1894 in Louisiana, USA and first published in Vogue as "The Dream of an Hour," then published in St. Louis Life the next year as "The Story of an Hour."
 
 ### Literary Impressionism and Modernism
 
