@@ -48,6 +48,6 @@ Eatonville, Florida
 
 **What were the practices of reading?**
 
-1 https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
-2 https://en.wikipedia.org/wiki/Jim_Crow_laws
-3 
+<sup>1</sup> https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
+<sup>2</sup> https://en.wikipedia.org/wiki/Jim_Crow_laws
+<sup>3</sup> 
