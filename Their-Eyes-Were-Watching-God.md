@@ -44,3 +44,15 @@ Most people could read during this time. Hurston's target audience was African A
 Eatonville, Florida
 
 **What were the practices of reading?**
+
+*Quote*: > "She was stretched on her back beneath the pear tree soaking in
+> the alto chant of the visiting bees, the gold of the sun and the panting
+> breath of the breeze when the inaudible voice of it all came to
+> her. She saw a dust-bearing bee sink into the sanctum of a bloom;
+> the thousand sister-calyxes arch to meet the love embrace and the
+> ecstatic shiver of the tree from root to tiniest branch creaming in
+> every blossom and frothing with delight. So this was a marriage!
+> She had been summoned to behold a revelation. Then Janie felt a
+> pain remorseless sweet that left her limp and languid" (Hurston, 11).
+
+*Explanation*: The quote displays the writing style of Hurston. Heavy in the use of personification and symbolism. The image of the interaction between the pear tree and the bees is a beautiful interaction within nature. Janie represents women of the time period. Women did not have many rights and in this case not even given the opportunity to choose who they married, Janie's view of the pear tree symbolizes what she longs for in a true marriage. Janie represents women of the time period, they lacked rights and often could not peak their mind. She lies under this pear tree and as the reader is introduced to her thoughts, they are introduced with this common though of all women of the time period wanting a natural connection within a marriage. 
