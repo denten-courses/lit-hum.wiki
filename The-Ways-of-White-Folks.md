@@ -39,10 +39,9 @@ Old Aunt Tobie, the grandma, before she died, used to keep on saying that the Le
 "Miss Briggs came home from work every night at eight, unless she went to the movies or the Women's Civics Club. On Sunday evenings she sometimes went to a lecture on Theosophy. But she was never one to gad about, Miss Briggs. Besides she worked too hard. She was the head bookkeeper for the firm of Wilkins and Bryant, Wood, Coal and Coke. And since 1930, when they had cut down the staff, she had only one assistant. Just two of them now to take care of the books, bills, and everything. But Miss Briggs was very efficient. She had been head bookkeeper for twenty-one years. Wilkins and Bryant didn't know what they would do without her." (Hughes, 89)
 
 ### Footnotes
-<a name="footnote1">1</a> . Nifong http://www.jstor.org/stable/2904255?Search=yes&resultItemClick=true&searchText=ways&searchText=of&searchText=white&searchText=folks&searchUri=%2Faction%2FdoBasicSearch%3FQuery%3Dways%2Bof%2Bwhite%2Bfolks%26amp%3Bfc%3Doff%26amp%3Bacc%3Don%26amp%3Bgroup%3Dnone%26amp%3Bwc%3Don&refreqid=search%3A337e91f0a500e8adaaf09dd92da3c1b8
-
-
-2.
-3.
-
-
+<a name="footnote1">1</a>. Nifong, David Michael. "Narrative Technique and Theory in The Ways of White Folks." Black American Literature Forum 15, no. 3 (1981): 93-96. doi:10.2307/2904255.
+2. National Assessment of Adult Literacy. 2017. "120 Years Of Literacy". Nces.Ed.Gov. https://nces.ed.gov/naal/lit_history.asp. 
+3. Rampersad, Arnold, ed. _The Collected Poems of Langston Hughes_. New York: Vintage Books, 1995. 
+4. Rampersad, Arnold. _The Life of Langston Hughes_. 2 vols. Oxford: Oxford University Press, 2002.
+Hughes, Langston. _I wonder as I wander: An autobiographical journey_. Macmillan, 1993.
+Hughes, Langston. _The Ways of White Folks: Stories_. Vintage, 2011.
