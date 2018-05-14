@@ -57,3 +57,15 @@ Eatonville, Florida
 > pain remorseless sweet that left her limp and languid" (Hurston, 11).
 
 *Explanation*: The quote displays the writing style of Hurston. Heavy in the use of personification and symbolism. The image of the interaction between the pear tree and the bees is a beautiful interaction within nature. Janie represents women of the time period. Women did not have many rights and in this case not even given the opportunity to choose who they married, Janie's view of the pear tree symbolizes what she longs for in a true marriage. Janie represents women of the time period, they lacked rights and often could not peak their mind. She lies under this pear tree and as the reader is introduced to her thoughts, they are introduced with this common though of all women of the time period wanting a natural connection within a marriage. 
+
+
+
+*Quote*:
+> The wind came back with triple fury, and put out the light
+> for the last time. They sat in company with the others in other
+> shanties, their eyes straining against crude walls and their souls
+> asking if He meant to measure their puny might against His.
+> They seemed to be staring at the dark, but their eyes were
+> watching God.
+
+*Explanation*: The quote ties together a big theme of the novel but also of black citizens of the time period. Throughput the novel Janie's faith has seemed to be challenged. She constantly gets into unhealthy relationships and is never happy. Janie seems to always be looking into the horizon; this idea that someday she will reach it, someday she will find this true happiness and her faith in God in a way keeps her going. At the time period black folks had a lot of struggle, segregation was still alive and well. Racism still raged on. Slavery had been abolished, but blacks were still forced to work in poor conditions for little to no wages. All of this struggle and black folks still just kept their faith in God believing that one day he would save them and all of the hate would be washed away. The hurricane is God challenging them in the story. They must sit there and have faith that he will watch over them, even though the raging hurricane threatens their lives more and more every second. The symbolism in the quote reperesents how in the time many black folks got through rough times by sitting with "their eyes watching God" believing that he would one day be their savior and having faith that he would get them through the tougher times.
