@@ -76,7 +76,7 @@ engaged in producing fiction which sought to initiate social change.
 Stowe and Warner, in particular, produced two of the most socially influential
 novels of the time with Uncle Tom's Cabin (1852) and The Wide, Wide
 World (1851), respectively.
-...Though the Public Woman image led to increased freedom for women,
+... Though the Public Woman image led to increased freedom for women,
 for the generation of women who sprang from their "public" mothers, it
 was not enough. During the 1880s and 1890s, the New Woman emerged,
 as the daughters who had watched their mothers struggle for public access
