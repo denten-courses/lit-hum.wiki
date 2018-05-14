@@ -1,9 +1,17 @@
 # **Synthesis**
-**Social Context**
+**Social Context and Literacy**
 
-Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the abolition of slavery and women were allowed to vote, but discrimination against women and people of color in the United States hardly improved and racial tension in America was still very prevalent. In 1937, the Ku Klux Klan's influence was increasing exponentially and African Americans in the south were confronted with state laws that enforced racial segregation in the South (Jim Crow Laws). 
+Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the abolition of slavery and women were allowed to vote<sup>1</sup>, but discrimination against women and people of color in the United States hardly improved and racial tension in America was still very prevalent. African Americans were not only experiencing mistreatment from bigoted individuals, but from the United States government as well. In 1937, the Ku Klux Klan's influence was increasing exponentially<sup>2</sup> and African Americans in the south were confronted with state laws that enforced racial segregation in the South (Jim Crow Laws)<sup>3</sup>. Although slavery was abolished nearly 72 years prior to Hurston's novel, equality in the United States was still far from reach. Similarly, women during this time were forced to surrender their rights to conform to societal gender roles. 
 
-Hurston used this novel to shed light on the injustice that was prevailing.
+most African Americans were being mistreated not only by bigoted individuals,
+
+Equality -- America was far from it. 
+
+"Equal opportunity" 
+
+
+
+Hurston used this novel to shed light on the injustice that was prevailing nationwide during this time.
 
 Targeted racial tension in the 40's
 https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
@@ -13,9 +21,7 @@ Social Context
 
 Published September 18, 1937
 Women gained right to vote 1920
-Takes place late 1800s early 1900s,
-Racial Tension (Jim Crow Laws),
-KKK,
+Takes place late 1800s early 1900s
 Segregation,
 Gender Roles,
 Women’s rights (Lack of power)
@@ -48,6 +54,10 @@ Eatonville, Florida
 
 **What were the practices of reading?**
 
-<sup>1</sup> https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
-<sup>2</sup> https://en.wikipedia.org/wiki/Jim_Crow_laws
-<sup>3</sup> 
+<sup>1</sup> https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
+
+<sup>2</sup> https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
+
+<sup>3</sup> https://en.wikipedia.org/wiki/Jim_Crow_laws
+
+<sup>4</sup> 
