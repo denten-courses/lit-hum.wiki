@@ -1,9 +1,12 @@
 # **Synthesis**
 **Social Context**
 
-Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the abolition of slavery and women were allowed to vote, but discrimination against women and people of color in the United States hardly improved. 
+Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the abolition of slavery and women were allowed to vote, but discrimination against women and people of color in the United States hardly improved and racial tension in America was still very prevalent. In 1937, the Ku Klux Klan's influence was increasing exponentially and African Americans in the south were confronted with state laws that enforced racial segregation in the South (Jim Crow Laws). 
+
+Hurston used this novel to shed light on the injustice that was prevailing.
 
 Targeted racial tension in the 40's
+https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
 (ratified December 6, 1865)
 (ratified August 18, 1920)
 Social Context
@@ -45,57 +48,6 @@ Eatonville, Florida
 
 **What were the practices of reading?**
 
-*Quote*: 
-> "She was stretched on her back beneath the pear tree soaking in
-> the alto chant of the visiting bees, the gold of the sun and the panting
-> breath of the breeze when the inaudible voice of it all came to
-> her. She saw a dust-bearing bee sink into the sanctum of a bloom;
-> the thousand sister-calyxes arch to meet the love embrace and the
-> ecstatic shiver of the tree from root to tiniest branch creaming in
-> every blossom and frothing with delight. So this was a marriage!
-> She had been summoned to behold a revelation. Then Janie felt a
-> pain remorseless sweet that left her limp and languid" (Hurston, 11).
-
-*Explanation*: The quote displays the writing style of Hurston. Heavy in the use of personification and symbolism. The image of the interaction between the pear tree and the bees is a beautiful interaction within nature. Janie represents women of the time period. Women did not have many rights and in this case not even given the opportunity to choose who they married, Janie's view of the pear tree symbolizes what she longs for in a true marriage. Janie represents women of the time period, they lacked rights and often could not peak their mind. She lies under this pear tree and as the reader is introduced to her thoughts, they are introduced with this common though of all women of the time period wanting a natural connection within a marriage. 
-
-
-
-*Quote*:
-> The wind came back with triple fury, and put out the light
-> for the last time. They sat in company with the others in other
-> shanties, their eyes straining against crude walls and their souls
-> asking if He meant to measure their puny might against His.
-> They seemed to be staring at the dark, but their eyes were
-> watching God. (Hurston, 160)
-
-*Explanation*: The quote ties together a big theme of the novel but also of black citizens of the time period. Throughput the novel Janie's faith has seemed to be challenged. She constantly gets into unhealthy relationships and is never happy. Janie seems to always be looking into the horizon; this idea that someday she will reach it, someday she will find this true happiness and her faith in God in a way keeps her going. At the time period black folks had a lot of struggle, segregation was still alive and well. Racism still raged on. Slavery had been abolished, but blacks were still forced to work in poor conditions for little to no wages. All of this struggle and black folks still just kept their faith in God believing that one day he would save them and all of the hate would be washed away. The hurricane is God challenging them in the story. They must sit there and have faith that he will watch over them, even though the raging hurricane threatens their lives more and more every second. The symbolism in the quote represents how in the time many black folks got through rough times by sitting with "their eyes watching God" believing that he would one day be their savior and having faith that he would get them through the tougher times.
-
-
-
-*Quote*: 
-> "What she doin coming back here in dem overhalls? Can't
-> she find no dress to put on? Where's dat blue satin dress she left
-> here in? Where all dat money her husband took and died and
-> left her?—What dat ole forty year ole 'oman doin' wid her hair
-> swingin' down her back lak some young gal?—Where she left dat
-> young lad of a boy she went off here wid?—Thought she was
-> going to marry?—Where he left her ?—What he done wid all her
-> money?—Betcha he off wid some gal so young she ain't even got
-> no hairs—why she don't stay in her class?—" (Hurston, 2)
-
-*Explanation*: In the time, women were judged very strongly based on their appearance and their actions. If they did not act like a "woman" then people would look down upon them and speak poorly about them. In this quote we are shown how even their own people would turn against them if women did not act how they were supposed to act. The pressure for women to be perfect, and elegant, and have a good marriage was so high and if they did not have these things it often created a poor image for themselves.
-
-
-
-*Quote*:
-> Honey, de white
-> man is de ruler of everything as fur as Ah been able tuh find out.
-> Maybe it's some place way off in de ocean where de black man is
-> in power, but we don't know nothin' but what we see. So de
-> white man throw down de load and tell de nigger man tuh pick it
-> up. He pick it up because he have to, but he don't tote it. He
-> hand it to his womenfolks. De nigger woman is de mule uh de
-> world so fur as Ah can see. Ah been prayin' fah it tuh be different
-> wid you. Lawd, Lawd, Lawd!"
-
-*Explanation*: It is known that at the time whites were superior to blacks, also women were often seen as less of human being than a man. Here Nanny explains to Janie how black women are at even more of a disadvantage. They are the inferior race and they are women. The quote represents how the attitude at the time to this inferiority was acceptance. Nanny was teaching to her granddaughter that they are less of humans that any other group and although she doesn't seem okay with that, she doesn't seem to fight it. This is unlike the idea today that black citizens fight back against the injustice and inequality.  
+1 https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
+2 https://en.wikipedia.org/wiki/Jim_Crow_laws
+3 
