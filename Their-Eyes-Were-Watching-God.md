@@ -76,6 +76,20 @@ Eatonville, Florida
 
 *Explanation*: The quote ties together a big theme of the novel but also of black citizens of the time period. Throughput the novel Janie's faith has seemed to be challenged. She constantly gets into unhealthy relationships and is never happy. Janie seems to always be looking into the horizon; this idea that someday she will reach it, someday she will find this true happiness and her faith in God in a way keeps her going. At the time period black folks had a lot of struggle, segregation was still alive and well. Racism still raged on. Slavery had been abolished, but blacks were still forced to work in poor conditions for little to no wages. All of this struggle and black folks still just kept their faith in God believing that one day he would save them and all of the hate would be washed away. The hurricane is God challenging them in the story. They must sit there and have faith that he will watch over them, even though the raging hurricane threatens their lives more and more every second. The symbolism in the quote reperesents how in the time many black folks got through rough times by sitting with "their eyes watching God" believing that he would one day be their savior and having faith that he would get them through the tougher times.
 
+*Quote*: 
+> "What she doin coming back here in dem overhalls? Can't
+> she find no dress to put on? Where's dat blue satin dress she left
+> here in? Where all dat money her husband took and died and
+> left her?—What dat ole forty year ole 'oman doin' wid her hair
+> swingin' down her back lak some young gal?—Where she left dat
+> young lad of a boy she went off here wid?—Thought she was
+> going to marry?—Where he left her ?—What he done wid all her
+> money?—Betcha he off wid some gal so young she ain't even got
+> no hairs—why she don't stay in her class?—" (Hurston, 2)
+
+*Explanation*: In the time, women were judged very strongly based on their appearance and their actions. If they did not act like a "woman" then people would look down upon them and speak poorly about them. In this quote we are shown how even their own people would turn against them if women did not act how they were supposed to act. The pressure for women to be perfect, and elegant, and have a good marriage was so high and if they did not have these things it often created a poor image for themselves.
+
+
 
 <sup>1</sup> https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
 
