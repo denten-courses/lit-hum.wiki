@@ -32,6 +32,8 @@ There are many instances in the Bible were literacy is depicted, however, it is 
 
 "He said this while teaching in the synagogue in Capernaum." (John 6, 59) [13]
 
+"Not until halfway through the festival did Jesus go up to the temple courts and begin to teach." (John 7, 14) [14]
+
 Footnotes:
 1. "When Was the Bible Written?" The International Bible Society, August 10, 2017, , accessed May 14, 2018, 
     https://www.biblica.com/resources/bible-faqs/when-was-the-bible-written/.
