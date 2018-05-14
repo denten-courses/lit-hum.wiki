@@ -66,6 +66,6 @@ Eatonville, Florida
 > shanties, their eyes straining against crude walls and their souls
 > asking if He meant to measure their puny might against His.
 > They seemed to be staring at the dark, but their eyes were
-> watching God.
+> watching God. (Hurston, 160)
 
 *Explanation*: The quote ties together a big theme of the novel but also of black citizens of the time period. Throughput the novel Janie's faith has seemed to be challenged. She constantly gets into unhealthy relationships and is never happy. Janie seems to always be looking into the horizon; this idea that someday she will reach it, someday she will find this true happiness and her faith in God in a way keeps her going. At the time period black folks had a lot of struggle, segregation was still alive and well. Racism still raged on. Slavery had been abolished, but blacks were still forced to work in poor conditions for little to no wages. All of this struggle and black folks still just kept their faith in God believing that one day he would save them and all of the hate would be washed away. The hurricane is God challenging them in the story. They must sit there and have faith that he will watch over them, even though the raging hurricane threatens their lives more and more every second. The symbolism in the quote represents how in the time many black folks got through rough times by sitting with "their eyes watching God" believing that he would one day be their savior and having faith that he would get them through the tougher times.
