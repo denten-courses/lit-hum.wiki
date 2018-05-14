@@ -7,12 +7,6 @@ last, in the second stage of the project, after the midterm.
 
 "The Story of An Hour" was written in 1894 in Louisiana, USA and first published in Vogue as "The Dream of An Hour," then published in St. Louis Life the next year as "The Story of An Hour."
 
-### Background Information on Short Stories
-
->In the United States, the short story, as in Germany, evolved in two strains. On the one hand there appeared the realistic story that sought objectively to deal with seemingly real places, events, or persons. The regionalist stories of the second half of the 19th century (including those by George W. Cable, Bret Harte, Sarah Orne Jewett) are of this kind. On the other hand, there developed the impressionist story, a tale shaped and given meaning by the consciousness and psychological attitudes of the narrator. Predicated upon this element of subjectivity, these stories seem less objective and are less realistic in the outward sense. Of this sort are Poe’s tales in which the hallucinations of a central character or narrator provide the details and facts of the story. Like the narrators in “The Tell-Tale Heart” (1843) and “The Imp of the Perverse” (1845), the narrator of “The Fall of the House of Usher” (1839) so distorts and transforms what he sees that the reader cannot hope to look objectively at the scene. Looking through an intermediary’s eyes, the reader can see only the narrator’s impressions of the scene.
-
-Hansen, Arlen J. "Short Story | Literature." In Encyclopedia Britannica, n.d. Accessed March 30, 2018. https://www.britannica.com/art/short-story#ref51052.
-
 ### Literary Impressionism and Modernism
 
 Literary impressionism is the late nineteenth- and early twentieth-century movement featuring narratives that paint pictures in readers' minds.
