@@ -12,7 +12,19 @@ However, the proliferation of newspapers and advertisements begged the question 
 
 
 <h2>B. Social Context</h2>
-The Metamorphosis was published in the German literary magazine "Die Weißen Blätter in 1915, which is relatively modern compared to most other works in this course. By this time, literacy was no longer exclusive to the upper class/clergy or men, with literacy rates in Germany surpassing 90% by 1900<sup>[5]</sup> and being almost 100% by the time of The Metamorphosis' publication<sup>[6]</sup>. To naturally mirror this trend, the number of publications, whether newspapers, journals, magazines, or pulp novels rapidly grew to satiate the demand from their dramatically expanded audiences. Put more concretely, "In the span of one hundred years there occurred a 19-fold increase in the number of magazines and newspapers, from 371 in 1826 to 7,303 in 1930"<sup>[8]</sup>, with other types of print media experiencing similarly large expansions. 
+
+
+The Metamorphosis was published in the German literary magazine "Die Weißen Blätter in 1915, which is relatively modern compared to most other works in this course. By this time, literacy was no longer exclusive to the upper class/clergy or men, with literacy rates in Germany surpassing 90% by 1900<sup>[1]</sup> and being almost 100% by the time of The Metamorphosis' publication<sup>[2]</sup>. To naturally mirror this trend, the number of publications, whether newspapers, journals, magazines, or pulp novels rapidly grew to satiate the demand from their dramatically expanded audiences. Put more concretely, "In the span of one hundred years there occurred a 19-fold increase in the number of magazines and newspapers, from 371 in 1826 to 7,303 in 1930"<sup>[4]</sup>, with other types of print media experiencing similarly large expansions. The most influential and popular publications of the day grew to have extremely large (for the time, at least) readerships that had previously not been possible, with the weekly magazine Die Gartenlaube for example reaching over 400,000 weekly readers by the 1870's<sup>[1]</sup>.
+
+Along with the growth of the general literate public, there were similar increases in the publication and reading of specialized media created for and marketed towards a specific sector of society: 
+
+> "Historically, there was no clear distinction between the printer, publisher, and bookseller. In the nineteenth century, this changed as publishing roles started to become more specialized. Around the mid 1820’s, booksellers started to create their own associations separate from the printer’s guilds. The publisher was no longer just a position that was passed down the family tree; it was now open to outsiders as well since the
+guilds were no longer in control.
+ A guild is an organized group of people who have joined together because they share the same job or interest.
+ Publishers no longer needed a background in printing. Instead they needed to be creative, independent, and adventurous entrepreneurs. They now had to be knowledgeable about the market in order to make decisions that fit the demand. Their role was to make decisions about price, paper quality, format, advertising, and distribution. It was also at this time that publishers started to develop their own niches. Karl Baedeker, for instance published guidebooks. This more specialized way of publishing replaced what came before it and is similar to what we still see today. By disrupting the publishing industry we now have publishers who are experts in their areas."<sup>[5]</sup> (Pages 93-94)
+
+
+<h3>What were the literacy rates?</h3>
 
 
 <h3>How many books / manuscripts were published in this period?</h3>
@@ -31,7 +43,7 @@ Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Cen
 "Historically, there was no clear distinction between the printer, publisher, and bookseller. In the nineteenth century, this changed as publishing roles started to become more specialized. Around the mid 1820’s, booksellers started to create their own associations separate from the printer’s guilds. The publisher was no longer just a position that was passed down the family tree; it was now open to outsiders as well since the
 guilds were no longer in control.
  A guild is an organized group of people who have joined together because they share the same job or interest2.
- Publishers no longer needed a background in printing. Instead they needed to be creative, independent, and adventurous entrepreneurs. They now had to be knowledgeable about the market in order to make decisions that fit the demand. Their role was to make decisions about price, paper quality, format, advertising, and distribution. It was also at this time that publishers started to develop their own niches. Karl Baedeker, for instance published guidebooks3. This more specialized way of publishing replaced what came before it and is similar to what we still see today. By disrupting the publishing industry we now have publishers who are experts in their areas." (Pages 93-94)
+ Publishers no longer needed a background in printing. Instead they needed to be creative, independent, and adventurous entrepreneurs. They now had to be knowledgeable about the market in order to make decisions that fit the demand. Their role was to make decisions about price, paper quality, format, advertising, and distribution. It was also at this time that publishers started to develop their own niches. Karl Baedeker, for instance published guidebooks. This more specialized way of publishing replaced what came before it and is similar to what we still see today. By disrupting the publishing industry we now have publishers who are experts in their areas." (Pages 93-94)
 
 
 <h3>What were the literacy rates?</h3>
@@ -87,17 +99,12 @@ Both explicit images of reading that appear in Kafka's Metamorphosis depict the 
 
 <a name="footnote1">1</a>. Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67. https://doi.org/10.1353/lm.2016.0021.
 
-
 <a name="footnote1">2</a>. Twarog, Sophia. "Heights and Living Standards in Germany, 1850-1939: The Case of Wurttemberg." Health and Welfare during Industrialization, January 1997, 285-330. http://www.nber.org/chapters/c7434.pdf.
 
 <a name="footnote1">3</a>. “Europe before 1914.” n.d. The British Library. Accessed May 13, 2018. https://www.bl.uk/world-war-one/articles/europe-before-1914.
 
 <a name="footnote1">4</a>. Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
 
-<a name="fn5">5</a>. Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
-
-<a name="fn6">6</a>. Twarog, Sophia. "Heights and Living Standards in Germany, 1850-1939: The Case of Wurttemberg." Health and Welfare during Industrialization, January 1997, 285-330. 
-
 <a name="footnote7">7</a>. Kafka, Franz. The Metamorphosis. New York: Bantam Books, 1986.
 
-<a name="footnote8">8</a>. Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
+<a name="footnote9">5</a>. 
