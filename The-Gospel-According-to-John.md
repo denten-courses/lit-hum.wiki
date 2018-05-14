@@ -16,6 +16,11 @@ SOCIAL CONTEXT
 
 > “Such a perspective has breathed fresh life into old debates, such as the education of Jesus and his followers or the identity of Jewish scribes, and has introduced, or participated in, new perspectives, such as “performance criticism” and the “material turn” in studies of early Christian book culture. Most of these studies accept that the majority of the population in Second Temple Judaism and early Christianity was illiterate and proceed to understand the social consequences of the use of books and literate skills in a predominantly oral environment. Along these lines, further studies have increasingly come to indicate the overall inadequacy of the terms “literate” and “illiterate” for understanding the complex manifestations of literate skills in practice.” [6]
 
+IMAGES OF READING
+
+There are many instances in the Bible were literacy is depicted, however, it is not the disciple who is able to read or write, but of a message being brought to them by a third party from Jesus or God. Here are some examples:
+
+"Jesus said to the servants, 'Fill the jars with water'; so they filled them to the brim. 8 Then he told them, 'Now draw some out and take it to the master of the banquet.' They did so, 9 and the master of the banquet tasted the water that had been turned into wine." (John 2, 7-9)
 
 
 Footnotes:
