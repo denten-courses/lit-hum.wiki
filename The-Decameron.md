@@ -43,8 +43,7 @@ _The Decameron_ shows that reading/storytelling and its interpretation are much 
 3. Max Roser, “Books,” Our World in Data. http://www.ourworldindata.org/books#production-of-manuscripts-and-books-from-500-to-1800.
 4. “Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
 5. “Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
-
-6.“Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
+6. “Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
 7. “Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
 8. “Literacy and Education of the Later Medieval Italian Laity,” All Empires, last modified Sep. 26, 2007, http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
 9. John Simkin, “Education in the Middle Ages,” Spartacus Educational, http://www.spartacus-educational.com/YALDeducation.htm.
