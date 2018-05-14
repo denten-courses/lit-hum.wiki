@@ -86,3 +86,4 @@ Tillotson, Dianne. “Modes of Reading in the Middle Ages.” Medieval Writing. 
 Usher, Jonathan. “Boccaccio on Readers and Reading,” Heliotropia. Accessed May 13, 2018. 			http://www.heliotropia.org/01-01/usher.pdf.
 
 
+Professor, I realize the bibliography should be indented after the first line for each entry but I am not able to do that here. When I save page, the spacing disappears. Please keep that in mind as you look at the formatting. Thank you!
