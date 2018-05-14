@@ -6,7 +6,7 @@
 | year        | text                                       | signup here                     |
 | ------------| ------------------------------------------ | ------------------------------- |
 | ~100 CE     | [[Gospel of Luke]]                         |  @MylesHanson                   |
-| ~100 CE     | [[Gospel of John]]                         |                                 |              
+| ~100 CE     | [[Gospel of John]]                         |  @lolawilliams                               |              
 | 400 CE      | Augustine's [[Confessions]]                |  @yk2760                              |
 | 900-1200 CE | [[Arabian Nights]]                         | @mehrdaddariush                 |
 | ~1200 CE    | Ibn Tufayl's [[A Philosophical Tale]]      |                                 |
