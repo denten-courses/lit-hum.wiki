@@ -45,7 +45,8 @@ Eatonville, Florida
 
 **What were the practices of reading?**
 
-*Quote*: > "She was stretched on her back beneath the pear tree soaking in
+*Quote*: 
+> "She was stretched on her back beneath the pear tree soaking in
 > the alto chant of the visiting bees, the gold of the sun and the panting
 > breath of the breeze when the inaudible voice of it all came to
 > her. She saw a dust-bearing bee sink into the sanctum of a bloom;
