@@ -18,16 +18,19 @@ SOCIAL CONTEXT
 
 IMAGES OF READING
 
-There are many instances in the Bible were literacy is depicted, however, it is not the disciple who is able to read or write, but of a message being brought to them by a third party from Jesus or God or referencing a Scripture that God or another prohet has written. Here are some examples:
+There are many instances in the Bible were literacy is depicted, however, it is not the disciple who is able to read or write, but of a message being brought to them by a third party from Jesus or God or referencing a Scripture that God or another prophet has written. The theme of literacy also surfaces in dialogue and through the action of teaching as to speak one must understand language, and to teach one must master language. Here are some examples:
 
 "Jesus said to the servants, 'Fill the jars with water'; so they filled them to the brim. Then he told them, 'Now draw some out and take it to the master of the banquet.' They did so, and the master of the banquet tasted the water that had been turned into wine." (John 2, 7-9)[7]
 
 "'If I testify about myself, my testimony is not true. There is another who testifies in my favor, and I know that his testimony about me is true. You have sent to John and he has testified to the truth. Not that I accept human testimony; but I mention it that you may be saved. John was a lamp that burned and gave light, and you chose for a time to enjoy his light.“I have testimony weightier than that of John. For the works that the Father has given me to finish—the very works that I am doing—testify that the Father has sent me. And the Father who sent me has himself testified concerning me.'" (John 5, 33-37) [9]
 
-"'You study the Scriptures diligently because you think that in them you have eternal life. These are the very Scriptures that testify about me, yet you refuse to come to me to have life.'" (John 5, 39-41)
+"'You study the Scriptures diligently because you think that in them you have eternal life. These are the very Scriptures that testify about me, yet you refuse to come to me to have life.'" (John 5, 39-41) [10]
 
-"'But since you do not believe what he wrote, how are you going to believe what I say?'” (John 5, 47)
+"'But since you do not believe what he wrote, how are you going to believe what I say?'” (John 5, 47) [11]
 
+"'It is written in the Prophets: ‘They will all be taught by God.’Everyone who has heard the Father and learned from him comes to me.'" (John 6, 45) [12]
+
+"He said this while teaching in the synagogue in Capernaum." (John 6, 59) [13]
 
 Footnotes:
 1. "When Was the Bible Written?" The International Bible Society, August 10, 2017, , accessed May 14, 2018, 
