@@ -12,7 +12,7 @@ However, the proliferation of newspapers and advertisements begged the question 
 
 
 <h2>B. Social Context</h2>
-_The Metamorphosis_ was published in 1915, which is relatively modern compared to most other works in this course. _The Metamorphosis_ was initially published in a German literary magazine entitled "Die Weißen Blätter". 
+The Metamorphosis was published in the German literary magazine "Die Weißen Blätter in 1915, which is relatively modern compared to most other works in this course. By this time, literacy was no longer exclusive to the upper class/clergy or men, with literacy rates in Germany surpassing 90% by 1900<sup>[6](#footnote6) and being almost 100% by the time of The Metamorphosis' publication<sup>[7](#footnote7)</sup>.
 
 <h3>How many books / manuscripts were published in this period?</h3>
 Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
@@ -95,3 +95,6 @@ Both explicit images of reading that appear in Kafka's Metamorphosis depict the 
 
 <a name="footnote5">5</a>. Kafka, Franz. The Metamorphosis. New York: Bantam Books, 1986.
 
+<a name="footnote6">6</a>. Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
+
+<a name="footnote7">7</a>. Twarog, Sophia. "Heights and Living Standards in Germany, 1850-1939: The Case of Wurttemberg." Health and Welfare during Industrialization, January 1997, 285-330. 
