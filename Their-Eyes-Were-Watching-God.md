@@ -84,3 +84,18 @@ Eatonville, Florida
 > no hairs—why she don't stay in her class?—" (Hurston, 2)
 
 *Explanation*: In the time, women were judged very strongly based on their appearance and their actions. If they did not act like a "woman" then people would look down upon them and speak poorly about them. In this quote we are shown how even their own people would turn against them if women did not act how they were supposed to act. The pressure for women to be perfect, and elegant, and have a good marriage was so high and if they did not have these things it often created a poor image for themselves.
+
+
+
+*Quote*:
+> Honey, de white
+> man is de ruler of everything as fur as Ah been able tuh find out.
+> Maybe it's some place way off in de ocean where de black man is
+> in power, but we don't know nothin' but what we see. So de
+> white man throw down de load and tell de nigger man tuh pick it
+> up. He pick it up because he have to, but he don't tote it. He
+> hand it to his womenfolks. De nigger woman is de mule uh de
+> world so fur as Ah can see. Ah been prayin' fah it tuh be different
+> wid you. Lawd, Lawd, Lawd!"
+
+*Explanation*: It is known that at the time whites were superior to blacks, also women were often seen as less of human being than a man. Here Nanny explains to Janie how black women are at even more of a disadvantage. They are the inferior race and they are women. The quote represents how the attitude at the time to this inferiority was acceptance. Nanny was teaching to her granddaughter that they are less of humans that any other group and although she doesn't seem okay with that, she doesn't seem to fight it. This is unlike the idea today that black citizens fight back against the injustice and inequality.  
