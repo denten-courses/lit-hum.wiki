@@ -98,11 +98,16 @@ Eatonville, Florida
 > up. He pick it up because he have to, but he don't tote it. He
 > hand it to his womenfolks. De nigger woman is de mule uh de
 > world so fur as Ah can see. Ah been prayin' fah it tuh be different
-> wid you. Lawd, Lawd, Lawd!"
+> wid you. Lawd, Lawd, Lawd!" (Hurston, 14)
 
 *Explanation*: It is known that at the time whites were superior to blacks, also women were often seen as less of human being than a man. Here Nanny explains to Janie how black women are at even more of a disadvantage. They are the inferior race and they are women. The quote represents how the attitude at the time to this inferiority was acceptance. Nanny was teaching to her granddaughter that they are less of humans that any other group and although she doesn't seem okay with that, she doesn't seem to fight it. This is unlike the idea today that black citizens fight back against the injustice and inequality.  
 
+*Quotes*:
+> She tore off the kerchief
+> from her head and let down her plentiful hair. The weight, the
+> length, the glory was there. 
 
+*Explanation*: Here Janie has gained freedom. Most of the time a woman would be distraught if they lost their husband but Janie here seems to be relieved. She lets her hair down symbolizing her freedom and lack of need to be woman-like for anyone. Jody passes and she now has no responsibilities to be a perfect wife. This quote represents the pressures of women in marriage at the time. Women were constantly judged and challenged to be perfect and to fit the image of what a woman was supposed to be like, Janie letting her hair down shows how women at the time were in a way set free when they no longer had this pressure to be a perfect lady or wife. 
 <sup>1</sup> https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
 
 <sup>2</sup> https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
