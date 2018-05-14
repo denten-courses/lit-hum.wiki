@@ -1,62 +1,20 @@
 # **Synthesis**
-**Social Context and Literacy**
+### Social Context and Literacy
 
-Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the abolition of slavery and women were allowed to vote<sup>1</sup>, but discrimination against women and people of color in the United States hardly improved and racial tension in America was still very prevalent. African Americans were not only experiencing mistreatment from bigoted individuals, but from the United States government as well. In 1937, the Ku Klux Klan's influence was increasing exponentially<sup>2</sup> and African Americans in the south were confronted with state laws that enforced racial segregation in the South (Jim Crow Laws)<sup>3</sup>. Although slavery was abolished nearly 72 years prior to Hurston's novel, equality in the United States was still far from reach. Similarly, women during this time were forced to surrender their rights to conform to societal gender roles. 
-
-most African Americans were being mistreated not only by bigoted individuals,
-
-Equality -- America was far from it. 
-
-"Equal opportunity" 
+Zora Neale Hurston's _Their Eyes Were Watching God_ was published well after the abolition of slavery and women were allowed to vote<sup>[1](#footnote1)</sup>, but discrimination against women and people of color in the United States hardly improved and racial tension in America was still very prevalent. African Americans were not only experiencing mistreatment from bigoted individuals, but from the United States government as well. In 1937, the Ku Klux Klan's influence was increasing exponentially<sup>[2](#footnote1)</sup> and African Americans were confronted with state laws that enforced racial segregation in the South (Jim Crow Laws)<sup>[3](#footnote1)</sup>. Although slavery was abolished nearly 72 years prior to Hurston's novel, equality in the United States was still far from reach. Similar to African Americans, women during this time were forced to surrender their rights to conform to societal gender roles. While women _were_ able to express their new voting rights, they still were being treated very poorly. _Their Eyes Were Watching God_ was Zora Neale Hurston's best attempt to shed light on the injustice that was prevailing nationwide during this time. Hurston was a well respected author who many people looked to for well-written political ideals. She used her influence to speak for the people who could not speak for themselves. In 1940, 97.1% of Americans and 88.5% of African Americans were literate<sup>[4](#footnote1)</sup>. These high literacy rates allowed Hurston's work to serve two main purposes: to serve as a beacon for African Americans as well as to reflect open-mindedness amongst non-African American people and men. 
 
 
+### Where and how?
 
-Hurston used this novel to shed light on the injustice that was prevailing nationwide during this time.
-
-Targeted racial tension in the 40's
-https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
-(ratified December 6, 1865)
-(ratified August 18, 1920)
-Social Context
-
-Published September 18, 1937
-Women gained right to vote 1920
-Takes place late 1800s early 1900s
-Segregation,
-Gender Roles,
-Women’s rights (Lack of power)
-
-**How many books / manuscripts were published in this period?**
+In Eatonville, Florida, an all black city. In a place where Janie went to thinking she had found her natural love and where she would fit in with people of her kind, she got neither. Eatonville seems like a symbol of false hope in the story for Janie. She goes there thinking things will be perfect and thinking that she has found what she has been in search of. In reality going to Eatonville leaves Janie feeling as if she will never end her quest for his true natural connection. In a place where she would seem to be so close to completing this quest, she was still so distant and it seems as if she will give up on her search after being discouraged by this false happiness. 
 
 
-**Literacy rates**
-
-[https://nces.ed.gov/naal/lit_history.asp](https://nces.ed.gov/naal/lit_history.asp)
-
-2.9% of Americans were illiterate in 1940,
-11.5% of African Americans were illiterate in 1940
-
-**Who (age, gender, class) reads?**
-
-Only 2.9% of Americans were illiterate in 1940,
-11.5% of African Americans were illiterate in 1940,
-
-Most people could read during this time. Hurston's target audience was African Americans and (more specifically) African American women. 
+### Images of Reading in the Novel
 
 “The common critical portrait of Zora Neale Hurston is that of a romantic elitist separated from the day-to-day life of most of her black contemporaries. In the context of this picture, Their Eyes Were Watching God provides an emblem of Hurston's withdrawal from political concerns in favor of personal relationships. Originating in Hurston's abrasive personality and in the first readings of her work, this view has become the premise supporting-and reinforced by-sexist assumptions concerning Janie, her heroine of Their Eyes Were Watching God. These assumptions obscure Janie's role as the heroine of a successful quest and reinforce the distortion of Hurston's view of the black artist's relationship to his or her community”
 
-[http://www.jstor.org/stable/pdf/2904333.pdf?refreqid=excelsior%3Aaf2762cb13e54db817b26d277d896c22](http://www.jstor.org/stable/pdf/2904333.pdf?refreqid=excelsior%3Aaf2762cb13e54db817b26d277d896c22) 
-
-
-**Where and how?** 
-
-Eatonville, Florida
-
-An all black city. A place where Janie went to thinking she had found her natural love and where she would fit in with people of her kind, she got neither. Eatonville seems like a symbol of false hope in the story for Janie. She goes there thinking things will be perfect and thinking that she has found what she has been in search of. In reality going to Eatonville leaves Janie feeling as if she will never end her quest for his true natural connection. In a place where she would seem to be so close to completing this quest, she was still so distant and it seems as if she will give up on her search after being discouraged by this false happiness. 
-
-**What were the practices of reading?**
-
-*Quote*: > "She was stretched on her back beneath the pear tree soaking in
+*Quote*: 
+> "She was stretched on her back beneath the pear tree soaking in
 > the alto chant of the visiting bees, the gold of the sun and the panting
 > breath of the breeze when the inaudible voice of it all came to
 > her. She saw a dust-bearing bee sink into the sanctum of a bloom;
@@ -110,10 +68,14 @@ An all black city. A place where Janie went to thinking she had found her natura
 > length, the glory was there. 
 
 *Explanation*: Here Janie has gained freedom. Most of the time a woman would be distraught if they lost their husband but Janie here seems to be relieved. She lets her hair down symbolizing her freedom and lack of need to be woman-like for anyone. Jody passes and she now has no responsibilities to be a perfect wife. This quote represents the pressures of women in marriage at the time. Women were constantly judged and challenged to be perfect and to fit the image of what a woman was supposed to be like, Janie letting her hair down shows how women at the time were in a way set free when they no longer had this pressure to be a perfect lady or wife. 
-<sup>1</sup> https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
 
-<sup>2</sup> https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
 
-<sup>3</sup> https://en.wikipedia.org/wiki/Jim_Crow_laws
+### Foot Notes
 
-<sup>4</sup> 
+<a name="footnote1">1</a>. https://nccs.net/blogs/americas-founding-documents/united-states-constitution-amendments-11-27
+
+<a name="footnote1">2</a>. https://www.theatlantic.com/politics/archive/2016/12/second-klan/509468/
+
+<a name="footnote1">3</a>. https://en.wikipedia.org/wiki/Jim_Crow_laws
+
+<a name="footnote1">4</a>. https://nces.ed.gov/naal/lit_history.asp
