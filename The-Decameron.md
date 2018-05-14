@@ -64,9 +64,7 @@ _The Decameron_ shows that reading/storytelling and its interpretation are much 
 Acocella, Joan. “Renaissance Man.” The New Yorker. Nov. 11, 2013. 
    https://www.newyorker.com/magazine/2013/11/11/renaissance-man-4.
 
-“Literacy and Education of the Later Medieval Italian Laity.” All Empires, last modified Sep. 26,2007. 
-   http://www.allempires.com/article/index.php? 
-   q=literacy_education_later_medieval_italian_laity#reference_list_56.
+“Literacy and Education of the Later Medieval Italian Laity.” All Empires, last modified Sep. 26, 2007. http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity#reference_list_56.
 
 Ortiz-Ospina, Esteban and Max Roser. “Literacy.” Our World in Data. Accessed May 13, 2018. 
    http://www.ourworldindata.org/literacy#measurement-and-estimation-of-historical-literacy-rates.
@@ -75,7 +73,7 @@ Rickel, Rachel D. “The Black Death and Giovanni Boccaccio’s The Decameron’
 
 Robins, William. “The Case of the Court Entertainer: Popular Culture, Intertextual Dialogue, and the Early Circulation of Boccaccio’s Decameron.” Speculum 92, no. 1 (2017): 1-35.
 
-Roser, Max. “Books.” Our World in Data. Accessed May 13, 2018. http://						www.ourworldindata.org/books#production-of-manuscripts-and-books-from-500-to-1800.
+Roser, Max. “Books.” Our World in Data. Accessed May 13, 2018. http://www.ourworldindata.org/books#production-of-manuscripts-and-books-from-500-to-1800.
 
 Simkin, John. “Education in the Middle Ages.” Spartacus Educational. Accessed May 13, 2018. 			http://www.spartacus-educational.com/YALDeducation.htm.
 
