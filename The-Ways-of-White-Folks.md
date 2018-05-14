@@ -12,16 +12,18 @@ A close reading of the collection reveals the effectiveness of Hughes' conscious
 
 ### Social Context
 
-The book was written during a time of unprecedented economic and artistic self-determinism for African Americans. Many of the black writers who came before this period were more concerned with the notion of minimizing the perception of African Americans as other by drawing attention away from their blackness and towards their American-ness. This idea was largely rejected by the members of the Harlem Renaissance, who sought to reconcile blackness with American-ness, and thereby bring an end to the double consciousness which W. E. B. DuBois writes about in _Souls of Black Folks_
+The book was written during a time of unprecedented economic and artistic self-determinism for African Americans. Many of the black writers who came before this period were more concerned with the notion of minimizing the perception of African Americans as other by drawing attention away from their blackness and towards their American-ness. This idea was largely rejected by the members of the Harlem Renaissance, who sought to reconcile blackness with American-ness, and thereby bring an end to the double consciousness which W. E. B. DuBois writes about in _Souls of Black Folks_. 
 
-One thing that sets Hughes apart from his contemporaries was his focus on 'low-class' African Americans. This was in contrast with W. E. B. DuBois's idea of a Talented Tenth. 
+Hughes was criticized by some of his contemporaries for being too black. This was as a result of his incorporation of authentic colloquial voices. The objective of this message was to tell African Americans that they no longer needed to wear a mask. James Baldwin, however, criticized Hughes for not being black enough, and for providing too simple a reading of a richly complicated set of racial dynamics.
 
+One thing that sets Hughes apart from his contemporaries was his focus on 'low-class' African Americans. This was in contrast with W. E. B. DuBois's idea of a Talented Tenth. He despised capitalism and the racism that he argued came from it. He presented Europe as a more hospitable place towards people of color. Hughes grew more radically left after a visit to the Soviet Union. However, McCarthy's attempt to smear him caused Hughes to sever all ties with the radical left. His work began to take on a decidedly less political tone.
 
 ### Images of Reading
 
+In _The Ways of White Folks_<sup>[6](#footnote1)</sup> 
 "Suddenly she screamed. "They killed you! And for nothin'…. They killed your child…. They took you away from here in the Springtime of your life, and now you'se gone, gone, gone!"
 Folks were paralyzed in their seats.
-Cora went on: "They preaches you a pretty sermon and they don't say nothin'. They sings you a song, and they don't say nothin'. But Cora's here, honey, and she's gone tell'em what they done to you. She's gonna tell'em why they took you to Kansas City."<sup>[6](#footnote1)</sup>(12) In this passage the importance of the church as a communal reading space is shown. 
+Cora went on: "They preaches you a pretty sermon and they don't say nothin'. They sings you a song, and they don't say nothin'. But Cora's here, honey, and she's gone tell'em what they done to you. She's gonna tell'em why they took you to Kansas City."(12) In this passage the importance of the church as a communal reading space is shown. 
 
 "Dear Ma,
 I felt like a dog, passing you downtown last night and not speaking to you...Since I've begun to pass for white, nobody has ever doubted that I am a white man...
