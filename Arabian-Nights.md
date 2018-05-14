@@ -1,6 +1,6 @@
 **A. Synthesis**
 
-_Preface _
+_Preface_
 
 The Arabian Nights tales were not compiled in the collective format known to contemporary readers until the early eighteenth century, when British and French Orientalists finished their first translations.  The stories originated in Persian and Indian oral traditions, gradually moving into the Arab literary scene from the ninth century onward, when they were translated and repurposed for Arab societies’ pleasure. The frame narrative, which was the nucleus of the stories, however remained undisturbed. Also, these stories were heavily sanitized in translation, though we are now fortunate to have texts closer to the originals. While this intended synthesis is not a study of European disfigurement of the Arabian Nights, an analysis of Orientalist representations of the tales' settings and peoples (all the way from North Africa to India) would be important.
 
