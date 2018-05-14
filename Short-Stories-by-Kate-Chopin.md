@@ -172,22 +172,18 @@ Now her bosom rose and fell tumultuously. She was beginning to recognize this th
 
 ## Footnotes
 
-<a name="footnote1">1</a>. 
+<a name="footnote1">1</a>. National Assessment of Adult Literacy (NAAL). 120 Years of Literacy. National Center for Education Statistics (NCES), n.d. https://nces.ed.gov/naal/lit_history.asp.
 
-<a name="footnote1">2</a>. 
+<a name="footnote1">2</a>. Ostman, Heather. "Kate Chopin in Vogue: Establishing a Textual Context for A Vocation and a Voice." In Kate Chopin in the Twenty-First Century: New Critical Essays, 53-72. Newcastle: Cambridge Scholars, 2008.
 
-<a name="footnote1">3</a>. 
+<a name="footnote1">3</a>. Toth, Emily. Unveiling Kate Chopin, 10. Jackson: University Press of Mississippi, 1999.
 
-<a name="footnote1">4</a>. 
+<a name="footnote1">4</a>. Cruea, Susan M. Changing Ideals of Womanhood During the Nineteenth-Century Woman Movement. General Studies Writing Faculty Publications, 2005. https://pdfs.semanticscholar.org/78a3/4b180d4d91559fdcb46b44275d52ca387e16.pdf.
 
-<a name="footnote1">5</a>. 
+<a name="footnote1">5</a>. Gibbs, Beverly Jean. "Impressionism as a Literary Movement." The Modern Language Journal 36, no. 4 (1952): 175-83. http://www.jstor.org/stable/318123.
 
-<a name="footnote1">6</a>. 
+<a name="footnote1">6</a>. Abrams, M. H. A Glossary of Literary Terms, 7th ed. Fort Worth: Harcourt College Publishers, 1999.
 
-<a name="footnote1">7</a>. 
+<a name="footnote1">7</a>. Klages, Mary. "Postmodernism." In Literary Theory: A Guide for the Perplexed, 164-177. London; New York: Continuum International Publishing Group, 2006.
  
-<a name="footnote1">8</a>. 
-
-<a name="footnote1">9</a>. 
-
-<a name="footnote1">10</a>. 
+<a name="footnote1">8</a>. Bogan, Louise. "Modernism in American Literature." American Quarterly 2, no. 2 (1950): 99-111. doi:10.2307/3031447.
