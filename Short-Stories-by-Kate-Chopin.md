@@ -3,7 +3,7 @@
 5-7 paragraphs synthesizing the material in the following sections. Do this part 
 last, in the second stage of the project, after the midterm.
 
-## B. Social Context
+## B. Secondary Sources
 
 "The Story of An Hour" was written in 1894 in Louisiana, USA and first published in Vogue as "The Dream of An Hour," then published in St. Louis Life the next year as "The Story of An Hour."
 
@@ -70,7 +70,7 @@ with men," and "the hope of doing something splendid" (253)"
 
 Cruea, Susan M. Changing Ideals of Womanhood During the Nineteenth-Century Woman Movement. General Studies Writing Faculty Publications, 2005. https://pdfs.semanticscholar.org/78a3/4b180d4d91559fdcb46b44275d52ca387e16.pdf.
 
-## C. Images of Reading
+## Images of Reading/Storytelling in the Text
 
 >It was her sister Josephine who told her, in broken sentences; veiled hints that revealed in half concealing. Her husband's friend Richards was there, too, near her. It was he who had been in the newspaper office when intelligence of the railroad disaster was received, with Brently Mallard's name leading the list of 'killed.' He had only taken the time to assure himself of its truth by a second telegram, and had hastened to forestall any less careful, less tender friend in bearing the sad message.
 
