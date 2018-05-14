@@ -24,13 +24,13 @@ Gibbs, Beverly Jean. "Impressionism as a Literary Movement." The Modern Language
 Modernism began in the late 19th and early 20th centuries, mainly in Europe and North America, and is characterized by a very self-conscious break with traditional ways of writing, motivated by a loss of innocence and a strong disillusionment with tradition.
 
 >From a literary perspective, the main characteristics of modernism include:
-1. an emphasis on impressionism and subjectivity in writing (and in visual arts as well); an emphasis on HOW seeing (or reading or perception itself) takes place, rather than on WHAT is perceived. An example of this would be stream-of-consciousness writing.
-2. a movement away from the apparent objectivity provided by omniscient third-person narrators, fixed narrative points of view, and clear-cut moral positions. Faulkner's multiply-narrated stories are an example of this aspect of modernism.
-3. a blurring of distinctions between genres, so that poetry seems more documentary (as in T.S. Eliot or ee cummings) and prose seems more poetic (as in Woolf or Joyce).
-4. an emphasis on fragmented forms, discontinuous narratives, and random-seeming collages of different materials.
-5. a tendency toward reflexivity, or self-consciousness, about the production of the work of art, so that each piece calls attention to its own status as a production, as something constructed and consumed in particular ways.
-6. a rejection of elaborate formal aesthetics in favor of minimalist designs (as in the poetry of William Carlos Williams) and a rejection, in large part, of formal aesthetic theories, in favor of spontaneity and discovery in creation.
-7. A rejection of the distinction between "high" and "low" or popular culture, both in choice of materials used to produce art and in methods of displaying, distributing, and consuming art.
+* an emphasis on impressionism and subjectivity in writing (and in visual arts as well); an emphasis on HOW seeing (or reading or perception itself) takes place, rather than on WHAT is perceived. An example of this would be stream-of-consciousness writing.
+* a movement away from the apparent objectivity provided by omniscient third-person narrators, fixed narrative points of view, and clear-cut moral positions. Faulkner's multiply-narrated stories are an example of this aspect of modernism.
+* a blurring of distinctions between genres, so that poetry seems more documentary (as in T.S. Eliot or ee cummings) and prose seems more poetic (as in Woolf or Joyce).
+* an emphasis on fragmented forms, discontinuous narratives, and random-seeming collages of different materials.
+* a tendency toward reflexivity, or self-consciousness, about the production of the work of art, so that each piece calls attention to its own status as a production, as something constructed and consumed in particular ways.
+* a rejection of elaborate formal aesthetics in favor of minimalist designs (as in the poetry of William Carlos Williams) and a rejection, in large part, of formal aesthetic theories, in favor of spontaneity and discovery in creation.
+* A rejection of the distinction between "high" and "low" or popular culture, both in choice of materials used to produce art and in methods of displaying, distributing, and consuming art.
 
 Klages, Mary. "Postmodernism." In Literary Theory: A Guide for the Perplexed, 164-177. London; New York: Continuum International Publishing Group, 2006.
 
