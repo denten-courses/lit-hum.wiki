@@ -12,7 +12,8 @@ However, the proliferation of newspapers and advertisements begged the question 
 
 
 <h2>B. Social Context</h2>
-The Metamorphosis was published in the German literary magazine "Die Weißen Blätter in 1915, which is relatively modern compared to most other works in this course. By this time, literacy was no longer exclusive to the upper class/clergy or men, with literacy rates in Germany surpassing 90% by 1900<sup>[6](#footnote6)</sup> and being almost 100% by the time of The Metamorphosis' publication<sup>[7](#footnote7)</sup>.
+The Metamorphosis was published in the German literary magazine "Die Weißen Blätter in 1915, which is relatively modern compared to most other works in this course. By this time, literacy was no longer exclusive to the upper class/clergy or men, with literacy rates in Germany surpassing 90% by 1900<sup>[5]</sup> and being almost 100% by the time of The Metamorphosis' publication<sup>[6]</sup>. To naturally mirror this trend, the number of publications, whether newspapers, journals, magazines, or pulp novels rapidly grew to satiate the demand from their dramatically expanded audiences. Put more concretely, "In the span of one hundred years there occurred a 19-fold increase in the number of magazines and newspapers, from 371 in 1826 to 7,303 in 1930"<sup>[8]</sup>, with other types of print media experiencing similarly large expansions. 
+
 
 <h3>How many books / manuscripts were published in this period?</h3>
 Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
@@ -76,11 +77,11 @@ technological media (Mediengründerzeit).” It was at this historical moment, 
 
 Both explicit images of reading that appear in Kafka's Metamorphosis depict the reading of newspapers/magazines by Gregor or his family. This is consistent with the explosion of newspaper/print media that had happened prior to The Metamorphosis's publication (notably in a literary journal) as explained prior. Showing the range of the new media that was circulating, Gregor's father is often shown reading a newspaper, a very practical and purposeful publication, while to contrast it is noted that Gregor feels some infatuation towards a picture he had cut out and framed from a magazine (a much less practical publication mostly created for pure enjoyment). Gregor's father is characterized as a very pragmatic and somewhat selfish, being disappointed in Gregor's newfound inability to work or provide for the family as he had been doing prior to the novella's main story. Gregor's fixation on the magazine cutout, in comparison, seems fairly representative of his lost utility to the family. Moreover these images show the extent to which these forms of media had spread throughout society at the time/place Kafka depicts it. Both newspapers and magazines are both accepted as commonplace and have enough reach to appear in a fairly average working-class household such as the Samsas. It is notable as well that the women in the Samsa family also have access to and read the newspapers (and assumably the magazines as well), showing them to be primary consumers of this media as well. This confirms trends noted prior in secondary sources indicating that the intended audiences of newspapers and magazines had expanded into both of the genders as well as a generally larger slice of society.
 
-> "Above the table, on which an unpacked collection of sample cloth goods was spread out (Samsa was a traveling salesman)  hung  the  picture  which  he  had  cut  out  of  an  il-lustrated magazine a little while ago and set in a pretty gilt frame. It was a picture of a woman with a fur hat and a fur boa.  She  sat  erect  there,  lifting  up  in  the  direction  of  the viewer  a  solid  fur  muff  into  which  her  entire  forearm  dis-appeared.Gregor’s glance then turned to the window."<sup>[5](#footnote5)</sup> (Page 3)
+> "Above the table, on which an unpacked collection of sample cloth goods was spread out (Samsa was a traveling salesman)  hung  the  picture  which  he  had  cut  out  of  an  il-lustrated magazine a little while ago and set in a pretty gilt frame. It was a picture of a woman with a fur hat and a fur boa.  She  sat  erect  there,  lifting  up  in  the  direction  of  the viewer  a  solid  fur  muff  into  which  her  entire  forearm  dis-appeared.Gregor’s glance then turned to the window."<sup>[7](#footnote7)</sup> (Page 3)
 
-> "In the living room, as Gregor saw through the crack in the door, the gas was lit, but where on other occasions at this time of day the father was accustomed to read the afternoon newspaper in a loud voice to his mother and sometimes also to his sister, at the moment not a sound was audible. Now, perhaps  this  reading  aloud,  about  which  his  sister  always spoken and written to him, had recently fallen out of their general routine."<sup>[5](#footnote5)</sup> (Page 28)
+> "In the living room, as Gregor saw through the crack in the door, the gas was lit, but where on other occasions at this time of day the father was accustomed to read the afternoon newspaper in a loud voice to his mother and sometimes also to his sister, at the moment not a sound was audible. Now, perhaps  this  reading  aloud,  about  which  his  sister  always spoken and written to him, had recently fallen out of their general routine."<sup>[7](#footnote7)</sup> (Page 28)
 
-> "On  this  very  evening  (Gregor  didn’t  remember  hear-ing the violin all through this period) it sounded from the kitchen. The lodgers had already ended their night meal, the middle one had pulled out a newspaper and had given each of  the  other  two  a  page,  and  they  were  now  leaning  back, reading and smoking."<sup>[5](#footnote5)</sup> (Page 62)
+> "On  this  very  evening  (Gregor  didn’t  remember  hear-ing the violin all through this period) it sounded from the kitchen. The lodgers had already ended their night meal, the middle one had pulled out a newspaper and had given each of  the  other  two  a  page,  and  they  were  now  leaning  back, reading and smoking."<sup>[7](#footnote7)</sup> (Page 62)
 
 <h3>Footnotes</h3>
 
@@ -93,8 +94,10 @@ Both explicit images of reading that appear in Kafka's Metamorphosis depict the 
 
 <a name="footnote1">4</a>. Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
 
-<a name="footnote5">5</a>. Kafka, Franz. The Metamorphosis. New York: Bantam Books, 1986.
+<a name="fn5">5</a>. Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
 
-<a name="footnote6">6</a>. Aselmeyer, Norman. 2016. “The Lazy Reader: Labor, Books, and Disease in Nineteenth-Century Germany.” Literature and Medicine 34 (2): 440–67.
+<a name="fn6">6</a>. Twarog, Sophia. "Heights and Living Standards in Germany, 1850-1939: The Case of Wurttemberg." Health and Welfare during Industrialization, January 1997, 285-330. 
 
-<a name="footnote7">7</a>. Twarog, Sophia. "Heights and Living Standards in Germany, 1850-1939: The Case of Wurttemberg." Health and Welfare during Industrialization, January 1997, 285-330. 
+<a name="footnote7">7</a>. Kafka, Franz. The Metamorphosis. New York: Bantam Books, 1986.
+
+<a name="footnote8">8</a>. Führer, K., and C. Ross. 2006. Mass Media, Culture and Society in Twentieth-Century Germany. Springer.
