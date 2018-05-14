@@ -16,7 +16,7 @@ The book was written during a time of unprecedented economic and artistic self-d
 
 Hughes was criticized by some of his contemporaries for being too black. This was as a result of his incorporation of authentic colloquial voices. The objective of this message was to tell African Americans that they no longer needed to wear a mask. James Baldwin, however, criticized Hughes for not being black enough, and for providing too simple a reading of a richly complicated set of racial dynamics.
 
-One thing that sets Hughes apart from his contemporaries was his focus on 'low-class' African Americans. This was in contrast with W. E. B. DuBois's idea of a Talented Tenth. He despised capitalism and the racism that he argued came from it. He presented Europe as a more hospitable place towards people of color. Hughes grew more radically left after a visit to the Soviet Union.<sup>[4](#footnote1)</sup> However, McCarthy's attempt to smear him caused Hughes to sever all ties with the radical left. His work began to take on a decidedly less political tone.
+One thing that sets Hughes apart from his contemporaries was his focus on 'low-class' African Americans. This was in contrast with W. E. B. DuBois's idea of a Talented Tenth. He despised capitalism and the racism that he argued came from it. He presented Europe as a more hospitable place towards people of color. Hughes grew more radically left after a visit to the Soviet Union.<sup>[5](#footnote1)</sup> However, McCarthy's attempt to smear him caused Hughes to sever all ties with the radical left. His work began to take on a decidedly less political tone.
 
 ### Images of Reading
 
