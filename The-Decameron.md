@@ -1,6 +1,4 @@
-The Decameron Wiki Page
-
-Social Context
+### Social Context
 
 The Decameron was composed sometime between 1353 and 1361 in Italy (https://www-journals-uchicago-edu.ezproxy.cul.columbia.edu/doi/10.1086/689996). During this period, books were traditionally produced in the scriptoria of monasteries, meeting the everlasting demand fo Bibles, patristic works and liturgies. However, the demand for other types of books grew and consequently a new market to satisfy these needs emerged. For example, in universities, books on Law and Medicine were highly desired. Furthermore, the change in technique which employed differently cut pens facilitated the process of writing by allowing fractured gothic letter types of appear. (http://www.allempires.com/article/index.php?q=literacy_education_later_medieval_italian_laity). 
 
