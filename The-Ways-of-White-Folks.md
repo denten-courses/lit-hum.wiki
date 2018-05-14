@@ -6,7 +6,9 @@ _The Ways of White Folks_ is a collection of short stories by Langston Hughes. I
 
 James Mercer Langston Hughes (February 1, 1902 – May 22, 1967), from Joplin, Missouri, was one of the most highly regarded African American authors of his time. He captured the culture, the music, and the inequity of 1930's New York through his use of jazz poetry and short fiction. His style is simple, unadorned, bold and poignant. He deals with issues of class, gender, sexuality, and race. 
 
-"The young Langston Hughes, intent on making a living through his writing, ventured in 1933 into what was for him a relatively new genre, "and once started," Hughes recalls, "I wrote almost nothing but short stories."' The resulting collection, The Ways of White Folks, serves two important purposes for the critic of Black American literature. First, it offers stories which deal truthfully, ironically, and (often times) humorously with "some nuance of the race relation.'2 Second, the collection offers a unique opportunity for the study of numerous different narrative points of view in a single volume. While the first purpose has intrigued readers for years, the second has been ignored. A close reading of the collection reveals the effectiveness of Hughes' conscious or subconscious experimentation with narrative perspective, and a review of formalistic critical theory further illuminates these techniques. Hughes' strategies include three first person narratives: a well-crafted oral monologue ("A Good Job Gone"), a disappointing epistle ("Passing"), and a beautifully constructed stream-of-consciousness/ internal monologue ("Red-Headed Baby"). An omniscient narrator convincingly probes the minds of three main characters in the only story to use this difficult perspective ("Father and Son"). The more numerous third-person narratives range from a straightforward character sketch ("Berry") to a psychological central intelligence study ("Little Dog"). The final strategy, one rarely attempted by authors, is a dramatic monologue with an effaced narrator ("Mother and Child"). Here Hughes moves away from the egocentric and nosy narrators to one who seemingly does not exist. This incredible variety of perspectives makes the study of The Ways of White Folks both enjoyable and enlightening."<sup>[1](#footnote1)</sup> 
+"The young Langston Hughes, intent on making a living through his writing, ventured in 1933 into what was for him a relatively new genre, "and once started," Hughes recalls, "I wrote almost nothing but short stories."' The resulting collection, The Ways of White Folks, serves two important purposes for the critic of Black American literature. First, it offers stories which deal truthfully, ironically, and (often times) humorously with "some nuance of the race relation.'2 Second, the collection offers a unique opportunity for the study of numerous different narrative points of view in a single volume. While the first purpose has intrigued readers for years, the second has been ignored."
+
+A close reading of the collection reveals the effectiveness of Hughes' conscious or subconscious experimentation with narrative perspective, and a review of formalistic critical theory further illuminates these techniques. Hughes' strategies include three first person narratives: a well-crafted oral monologue ("A Good Job Gone"), a disappointing epistle ("Passing"), and a beautifully constructed stream-of-consciousness/ internal monologue ("Red-Headed Baby"). An omniscient narrator convincingly probes the minds of three main characters in the only story to use this difficult perspective ("Father and Son"). The more numerous third-person narratives range from a straightforward character sketch ("Berry") to a psychological central intelligence study ("Little Dog"). The final strategy, one rarely attempted by authors, is a dramatic monologue with an effaced narrator ("Mother and Child"). Here Hughes moves away from the egocentric and nosy narrators to one who seemingly does not exist. This incredible variety of perspectives makes the study of The Ways of White Folks both enjoyable and enlightening."<sup>[1](#footnote1)</sup>
 
 ### Social Context
 
@@ -19,7 +21,7 @@ One thing that sets Hughes apart from his contemporaries was his focus on 'low-c
 
 "Suddenly she screamed. "They killed you! And for nothin'…. They killed your child…. They took you away from here in the Springtime of your life, and now you'se gone, gone, gone!"
 Folks were paralyzed in their seats.
-Cora went on: "They preaches you a pretty sermon and they don't say nothin'. They sings you a song, and they don't say nothin'. But Cora's here, honey, and she's gone tell'em what they done to you. She's gonna tell'em why they took you to Kansas City."(12) In this passage the importance of the church as a communal reading space is shown. 
+Cora went on: "They preaches you a pretty sermon and they don't say nothin'. They sings you a song, and they don't say nothin'. But Cora's here, honey, and she's gone tell'em what they done to you. She's gonna tell'em why they took you to Kansas City."<sup>[6](#footnote1)</sup>(12) In this passage the importance of the church as a communal reading space is shown. 
 
 "Dear Ma,
 I felt like a dog, passing you downtown last night and not speaking to you...Since I've begun to pass for white, nobody has ever doubted that I am a white man...
@@ -44,9 +46,16 @@ Old Aunt Tobie, the grandma, before she died, used to keep on saying that the Le
 ### Footnotes
 
 <a name="footnote1">1</a>. Nifong, David Michael. "Narrative Technique and Theory in The Ways of White Folks." Black American Literature Forum 15, no. 3 (1981): 93-96. doi:10.2307/2904255.
+
 <a name="footnote1">2</a>. National Assessment of Adult Literacy. 2017. "120 Years Of Literacy". Nces.Ed.Gov. https://nces.ed.gov/naal/lit_history.asp. 
+
 <a name="footnote1">3</a>. Rampersad, Arnold, ed. _The Collected Poems of Langston Hughes_. New York: Vintage Books, 1995. 
+
 <a name="footnote1">4</a>. Rampersad, Arnold. _The Life of Langston Hughes_. 2 vols. Oxford: Oxford University Press, 2002.
+
 <a name="footnote1">5</a>. Hughes, Langston. _I wonder as I wander: An autobiographical journey_. Macmillan, 1993.
+
 <a name="footnote1">6</a>. Hughes, Langston. _The Ways of White Folks: Stories_. Vintage, 2011.
+
 <a name="footnote1">7</a>. Rummel, Jack, and Coretta Scott King. 1988. _Langston Hughes_. New York: Chelsea House Publishers. http://LJ3LE7ZK2E.search.serialssolutions.com/?V=1.0&L=LJ3LE7ZK2E&S=JCs&C=TC0000082566&T=marc. 
+
