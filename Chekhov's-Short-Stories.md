@@ -5,11 +5,17 @@ Chekhov is the unequivocal 19th century Russian master of the short story. He wr
 Chekhov began publishing stories and sketches in Russian literary journals, such as Oskolki and Novoye Vremya. Literary journals dominated the reading circles of Russia and Chekhov gained fame and popularity across Russia. He won the famous Pushkin Prize for his efforts and started inspiring the world of literature with his innovative style and breakthroughs in realistic storytelling. He drew inspiration from the evnts of his life, including his travels, relationships, and family members. 
 
 Sources
+
 (http://www.jstor.org.ezproxy.cul.columbia.edu/stable/41044408?pq-origsite=summon&seq=4#page_scan_tab_contents)
+
 Borny, Geoffrey, Interpreting Chekhov, ANU Press, 2006, ISBN 1-920942-68-8, free download
+
 Chekhov, Anton, Letters of Anton Chekhov to His Family and Friends with Biographical Sketch, translated by Constance Garnett, Macmillan, 1920. Full text at Gutenberg.. Retrieved 16 February 2007.
+
 Finke, Michael C., Seeing Chekhov: Life and Art, Cornell UP, 2005, ISBN 978-0-8014-4315-2
+
 Wood, James (2000) [1999]. "What Chekhov Meant by Life". The Broken Estate: Essays in Literature and Belief. New York, NY: Modern Library. ISBN 9780804151900. OCLC 863217943.
+
 Klawans, Harold L., Chekhov's Lie, 1997, ISBN 1-888799-12-9. About the challenges of combining writing with the medical life.
 
 **Chekhov's Letters**
