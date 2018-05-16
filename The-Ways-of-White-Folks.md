@@ -20,6 +20,13 @@ The book was written during a time of unprecedented economic and artistic self-d
 
 Hughes was criticized by some of his contemporaries for being too black. This was as a result of his incorporation of authentic colloquial voices. The objective of this message was to tell African Americans that they no longer needed to wear a mask. James Baldwin, however, criticized Hughes for not being black enough, and for providing too simple a reading of a richly complicated set of racial dynamics.<sup>[7](#footnote1)</sup>
 
+"Every time I read Langston Hughes I am amazed all over again by his genuine gifts--and depressed that he has done so little with them...[One feels that] in a poem like "Third Degree"--which is about the beating up of a Negro boy in a police station--that Hughes has had to hold the experience outside him in order to be able to write at all. And certainly this is understandable. Nevertheless, the poetic trick, so to speak, is to be within the experience and outside it at the same time--and the poem fails. 
+Mr. Hughes is at his best in brief, sardonic asides, or in lyrics like "Mother to Son," and "The Negro Speaks of Rivers." Or "Dream Variations".
+I do not like all of "The Weary Blues," which copies, rather than exploits, the cadence of the blues, but it comes to a remarkable end.
+Hughes, in his sermons, blues and prayers, has working for him the power and the beat of Negro speech and Negro music. Negro speech is vivid largely because it is private. It is a kind of emotional shorthand--or sleight-of-hand--by means of which Negroes express, not only their relationship to each other, but their judgment of the white world. And, as the white world takes over this vocabulary--without the faintest notion of what it really means--the vocabulary is forced to change. The same thing is true of Negro music, which has had to become more and more complex in order to continue to express any of the private or collective experience. 
+Hughes knows the bitter truth behind these hieroglyphics: what they are designed to protect, what they are designed to convey. But he has not forced them into of the realm of art where their meaning would become clear and overwhelming. "Hey, pop!/Re-bop!/Mop!" conveys much more on Lenox Avenue than it does in this book, which is not the way it ought to be. 
+Hughes is an American Negro poet and has no choice but to be acutely aware of it. He is not the first American Negro to find the war between his social and artistic responsibilities all but irreconcilable."<sup>[9](#footnote1)</sup>
+
 One thing that sets Hughes apart from his contemporaries was his focus on 'low-class' African Americans. This was in contrast with W. E. B. DuBois's idea of a Talented Tenth. He despised capitalism and the racism that he argued came from it. He presented Europe as a more hospitable place towards people of color. Hughes grew more radically left after a visit to the Soviet Union.<sup>[5](#footnote1)</sup> However, McCarthy's attempt to smear him caused Hughes to sever all ties with the radical left. His work began to take on a decidedly less political tone.
 
 ### Images of Reading
@@ -65,4 +72,6 @@ Old Aunt Tobie, the grandma, before she died, used to keep on saying that the Le
 
 <a name="footnote1">7</a>. Rummel, Jack, and Coretta Scott King. 1988. _Langston Hughes_. New York: Chelsea House Publishers. http://LJ3LE7ZK2E.search.serialssolutions.com/?V=1.0&L=LJ3LE7ZK2E&S=JCs&C=TC0000082566&T=marc. 
 
-<a name="footnote1">8</a>. Wintz, Cary D., and Paul Finkelman. Encyclopedia of the Harlem Renaissance. Routledge, 2012.
+<a name="footnote1">8</a>. Wintz, Cary D., and Paul Finkelman. _Encyclopedia of the Harlem Renaissance_. Routledge, 2012.
+
+<a name="footnote1">9</a>. Baldwin, James. "Sermons and blues." _New York Times_ 29 (1959). https://archive.nytimes.com/www.nytimes.com/books/98/03/29/specials/baldwin-hughes.html
